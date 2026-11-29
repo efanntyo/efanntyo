@@ -4,6 +4,18 @@ Compare one, two and three technicians using identical synthetic failure arrival
 
 ![Synthetic maintenance queue comparison](comparison.svg)
 
+## Try and verify
+
+```bash
+git clone https://github.com/efanntyo/efanntyo.git efanntyo-portfolio
+cd efanntyo-portfolio
+python3 experiments/maintenance/demo.py
+```
+
+On Windows, use `py experiments/maintenance/demo.py`. The script uses no external packages, compares the computed seed-42 result with the committed JSON and prints `checks_passed: true`. It can also be launched using an absolute script path from another directory.
+
+Expected mean waits for one, two and three technicians: **207.07, 25.05 and 6.29 minutes**. These are synthetic results for one specified workload. [Engineering notes](ENGINEERING.md) explain the model and contribution boundary.
+
 ```bash
 cd experiments/maintenance
 python simulate.py --seed 42
