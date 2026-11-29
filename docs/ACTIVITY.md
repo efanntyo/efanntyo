@@ -13,3 +13,15 @@
 - Daily development and community task is enabled for approximately 08:00, 13:00 and 19:00 Asia/Jakarta, starting 30 November 2026. Each run should record actual work and verified outcomes; useful contributions take priority over forced activity.
 
 Remote GitHub Actions checks were also verified as completed successfully for all three runnable repositories during this session: Gymflex run 46283853386, LMS run 46284140683, and profile/simulation run 46284115828.
+
+## 30 November 2026 — repository review and discoverability
+
+- Rechecked all 12 repositories against README, contribution guidance, editor settings, ignore rules and bug-template requirements; all required paths are present.
+- Checked relative README links against each current repository tree: no missing local targets. No tracked .env, virtual environment, node_modules, Python bytecode or cache paths were found by the path-based check. This is not a full secret-content scan.
+- Filled the missing About descriptions and project-planning topics for all nine planning repositories. Added relevant technical topics to the three working showcase repositories.
+- Removed unrelated Gymflex links from six other project READMEs; retained links for the Gymflex family.
+- Added live test-workflow badges to the runnable project READMEs and brought the existing synthetic simulation graphic into the profile README.
+- Confirmed successful remote test workflows for all three runnable repositories before these documentation updates. No application source code changed in this review.
+- Extended the existing scheduled task with daily repository hygiene review and weekly evidence-based engagement assessment, preserving its existing schedule.
+
+See REVIEW.md for maturity gaps, next milestones and measurement definitions.
