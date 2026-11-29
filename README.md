@@ -4,7 +4,7 @@
 
 I build web applications, backend services and automation, and work on applied AI projects. My independent part-time software development experience dates to 2018. I have an electrical engineering background and experience collaborating remotely with international clients.
 
-Based in Tangerang, Indonesia (UTC+7). Available for remote opportunities requiring 40 hours per week.
+Based in Tangerang, Indonesia (UTC+7). Open to scoped remote freelance collaborations alongside my primary role; availability is agreed per engagement.
 
 ## Technical focus
 
@@ -13,6 +13,16 @@ Based in Tangerang, Indonesia (UTC+7). Available for remote opportunities requir
 - **Applied AI:** NLP, LangChain, RAG, PyTorch and computer vision.
 - **Software quality:** debugging, black-box testing, regression testing, UI validation and technical handover.
 - **Other development:** Unreal Engine C++, MetaTrader 5/MQL5, React Native and Flutter.
+
+## Runnable portfolio labs
+
+| Project | Demonstration | Run locally |
+| --- | --- | --- |
+| [Gymflex API Lab](https://github.com/efanntyo/gymflex-server-) | Node HTTP booking API, validation and concurrent capacity tests | `npm test` |
+| [LMS Retrieval Lab](https://github.com/efanntyo/LMS-laravel-) | BM25 evidence retrieval, citation IDs and input edge cases | `python -m unittest -v` |
+| [Maintenance Queue Simulation](experiments/maintenance) | Seeded repair queue comparison with documented assumptions | `python simulate.py --seed 42` |
+
+These are new portfolio demonstrations using synthetic data. [Full repository index](docs/PROJECTS.md) · [Development roadmap](docs/ROADMAP.md) · [Source and contribution policy](CONTRIBUTING.md)
 
 ## Selected client engagements
 

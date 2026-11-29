@@ -1,0 +1,31 @@
+{
+  "seed": 42,
+  "horizon_minutes": 480,
+  "synthetic": true,
+  "scenarios": [
+    {
+      "technicians": 1,
+      "arrivals": 40,
+      "completed_in_shift": 20,
+      "unfinished_at_shift_end": 20,
+      "mean_wait_minutes_all_arrivals": 207.07,
+      "utilization_in_shift": 0.9535
+    },
+    {
+      "technicians": 2,
+      "arrivals": 40,
+      "completed_in_shift": 33,
+      "unfinished_at_shift_end": 7,
+      "mean_wait_minutes_all_arrivals": 25.05,
+      "utilization_in_shift": 0.8287
+    },
+    {
+      "technicians": 3,
+      "arrivals": 40,
+      "completed_in_shift": 38,
+      "unfinished_at_shift_end": 2,
+      "mean_wait_minutes_all_arrivals": 6.29,
+      "utilization_in_shift": 0.6139
+    }
+  ]
+}
