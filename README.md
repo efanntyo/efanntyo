@@ -20,7 +20,7 @@ Based in Tangerang, Indonesia (UTC+7). Open to scoped remote freelance collabora
 | --- | --- | --- |
 | [Gymflex API Lab](https://github.com/efanntyo/gymflex-server-) | Node HTTP booking API, validation and concurrent capacity tests | `npm test` |
 | [LMS Retrieval Lab](https://github.com/efanntyo/LMS-laravel-) | BM25 evidence retrieval, citation IDs and input edge cases | `python -m unittest -v` |
-| [Maintenance Queue Simulation](experiments/maintenance) | Seeded repair queue comparison with documented assumptions | `python simulate.py --seed 42` |
+| [Maintenance Queue Simulation](https://github.com/efanntyo/efanntyo/tree/main/experiments/maintenance) | Seeded repair queue comparison with documented assumptions | `python simulate.py --seed 42` |
 
 These are new portfolio demonstrations using synthetic data. [Full repository index](docs/PROJECTS.md) · [Development roadmap](docs/ROADMAP.md) · [Source and contribution policy](CONTRIBUTING.md)
 
