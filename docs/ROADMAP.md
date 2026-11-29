@@ -16,6 +16,8 @@ An update should add a working feature, fix a reproduced defect, improve a simul
 
 Read the complete issue and its existing comments. Reproduce the reported behavior locally before claiming reproduction. Comment only when adding a new test case, diagnosis, verified result or actionable question. Skip duplicates and threads where no useful contribution is available. Avoid promotional links and automatic follow/unfollow behavior.
 
+Target at least five substantive technical comments per WIB date across the existing daily sessions, normally 2/2/1. Count verified interactive-session comments too; consult COMMUNITY_LOG.json before posting. Once the daily target is reached, prioritize substantive replies and implementation work rather than extra quota messages. Follow up on upstream PR #67 and respond to maintainer feedback; submission is not acceptance. Contribution forks retain upstream structure and should be reviewed separately from original portfolio repositories.
+
 ## Measurement
 
 Record dated, observable follower counts and repository engagement only when accessible. Compare substantive contributions and working-project adoption over time. Do not infer traffic or guarantee follower growth.

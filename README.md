@@ -28,7 +28,7 @@ Based in Tangerang, Indonesia (UTC+7). Open to scoped remote freelance collabora
 
 Open each project for its clone/setup instructions, a self-checking walkthrough and an engineering contribution map.
 
-These are new portfolio demonstrations using synthetic data. [Full repository index](docs/PROJECTS.md) · [Development roadmap](docs/ROADMAP.md) · [Source and contribution policy](CONTRIBUTING.md)
+These are new portfolio demonstrations using synthetic data. [Full repository index](docs/PROJECTS.md) · [Development roadmap](docs/ROADMAP.md) · [Source and contribution policy](CONTRIBUTING.md) · [Community contributions](docs/COMMUNITY.md)
 
 ## Selected client engagements
 

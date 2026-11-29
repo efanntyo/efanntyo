@@ -25,3 +25,12 @@ Remote GitHub Actions checks were also verified as completed successfully for al
 - Extended the existing scheduled task with daily repository hygiene review and weekly evidence-based engagement assessment, preserving its existing schedule.
 
 See REVIEW.md for maturity gaps, next milestones and measurement definitions.
+
+## 30 November 2026 — runnable walkthroughs and community work
+
+- Published self-checking demo commands for Gymflex, LMS Retrieval and Maintenance Simulation. Added quickstarts, actual generated output examples, engineering contribution maps and CI smoke steps.
+- Local validation passed: 4 Node regression tests, 6 retrieval regression tests, 5 simulation regression tests and all three demo walkthroughs. Successful CI runs were also verified at the published demo commits.
+- Published and verified five new technical comments across rank_bm25, nodejs/node and python/cpython. Exact timestamps, topics and URLs are in COMMUNITY_LOG.json and COMMUNITY.md.
+- Submitted upstream documentation PR https://github.com/dorianbrown/rank_bm25/pull/67; it remains open and is not yet merged.
+- Created the attribution-preserving rank_bm25 contribution fork, listed separately from original portfolio work in PROJECTS.md.
+- Updated the existing task to target at least five meaningful comments per WIB date, normally split 2/2/1, and to include interactive-session comments in the daily count.

@@ -17,4 +17,12 @@ Audit date: 29 November 2026. Status describes published contents, not historica
 | [PHP-PDF-processing-](https://github.com/efanntyo/PHP-PDF-processing-) | Planning; no application source |
 | [efanntyo](https://github.com/efanntyo/efanntyo) | Profile, case studies + simulation |
 
-All repositories include a README, contribution guidance, editor settings, ignore rules and a bug-report template. Keep the working labs as the primary entry points. Planning repositories should be promoted only when a runnable implementation and evidence have been published.
+The 12 portfolio repositories above include a README, contribution guidance, editor settings, ignore rules and a bug-report template. Keep the working labs as the primary entry points. Planning repositories should be promoted only when a runnable implementation and evidence have been published.
+
+## Open-source contribution forks
+
+| Repository | Purpose and origin |
+| --- | --- |
+| [rank_bm25](https://github.com/efanntyo/rank_bm25) | Fork of dorianbrown/rank_bm25 for [documentation PR #67](https://github.com/dorianbrown/rank_bm25/pull/67); open, not yet merged |
+
+This contribution fork was added on 30 November 2026. Its upstream layout, copyright and license are retained; it is separate from the original portfolio labs and planning repositories.

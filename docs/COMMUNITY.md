@@ -1,0 +1,23 @@
+# Community contribution record
+
+## 30 November 2026 (Asia/Jakarta)
+
+Five distinct technical comments were published and verified as authored by efanntyo. The previous comment on rank_bm25 PR #45 was posted on 29 November WIB and is recorded separately; it is not included in this daily count.
+
+| Time WIB | Discussion | Technical contribution |
+| --- | --- | --- |
+| 01:23 | [dorianbrown/rank_bm25 #50](https://github.com/dorianbrown/rank_bm25/issues/50#issuecomment-7260448954) | Exact zero-IDF diagnosis |
+| 01:24 | [dorianbrown/rank_bm25 #38](https://github.com/dorianbrown/rank_bm25/issues/38#issuecomment-7260458358) | Tokenizer API compatibility |
+| 01:25 | [dorianbrown/rank_bm25 #49](https://github.com/dorianbrown/rank_bm25/issues/49#issuecomment-7260466710) | JSON corpus persistence |
+| 01:25 | [nodejs/node #66860](https://github.com/nodejs/node/issues/66860#issuecomment-7260472115) | Coverage merge and serial execution |
+| 01:25 | [python/cpython #144191](https://github.com/python/cpython/issues/144191#issuecomment-7260476934) | Dataclass ordering compatibility |
+
+## Upstream pull request
+
+[rank_bm25 #67: JSON corpus persistence and index rebuilding](https://github.com/dorianbrown/rank_bm25/pull/67) is open and awaiting maintainer review. It adds a tested README example; it does not change the runtime API or provide a serialized-index format. The example was executed with Python 3.12.14 and NumPy 2.3.5; score equality passed and the expected document ID was returned.
+
+The [contribution fork](https://github.com/efanntyo/rank_bm25) retains its upstream attribution and Apache-2.0 license. It is not represented as an original application.
+
+## Ongoing routine
+
+Aim for at least five useful technical comments per WIB date across the three existing sessions, normally two, two and one. Count verified comments from interactive sessions too. Once the daily target is reached, further messages should respond to substantive discussion rather than fill a quota. Read complete threads, avoid duplicates, verify technical claims and record the exact permalink in COMMUNITY_LOG.json. Report any actual shortfall rather than claiming unsent comments.

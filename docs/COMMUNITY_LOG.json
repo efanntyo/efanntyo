@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "timezone": "Asia/Jakarta",
+  "daily_target": 5,
+  "entries": [
+    {
+      "comment_id": 7258944613,
+      "repository": "dorianbrown/rank_bm25",
+      "issue_or_pr_number": 45,
+      "url": "https://github.com/dorianbrown/rank_bm25/pull/45#issuecomment-7258944613",
+      "posted_at_utc": "2026-11-29T16:29:29Z",
+      "posted_at_wib": "2026-11-29T23:29:29+07:00",
+      "date_wib": "2026-11-29",
+      "topic": "Empty corpus and iterator boundaries",
+      "status": "published_verified",
+      "verification": "Reproduced PR-head empty/all-empty corpus and generator cases; see the 29 November activity entry."
+    },
+    {
+      "comment_id": 7260448954,
+      "repository": "dorianbrown/rank_bm25",
+      "issue_or_pr_number": 50,
+      "url": "https://github.com/dorianbrown/rank_bm25/issues/50#issuecomment-7260448954",
+      "posted_at_utc": "2026-11-29T18:23:47Z",
+      "posted_at_wib": "2026-11-30T01:23:47+07:00",
+      "date_wib": "2026-11-30",
+      "topic": "Exact zero-IDF diagnosis",
+      "status": "published_verified",
+      "verification": "Reproduced exact zero average-IDF cancellation and explained why positive BM25Plus scores are not a match test."
+    },
+    {
+      "comment_id": 7260458358,
+      "repository": "dorianbrown/rank_bm25",
+      "issue_or_pr_number": 38,
+      "url": "https://github.com/dorianbrown/rank_bm25/issues/38#issuecomment-7260458358",
+      "posted_at_utc": "2026-11-29T18:24:29Z",
+      "posted_at_wib": "2026-11-30T01:24:29+07:00",
+      "date_wib": "2026-11-30",
+      "topic": "Tokenizer API compatibility",
+      "status": "published_verified",
+      "verification": "Checked token-list double-tokenization failure and suggested a backward-compatible raw-text interface."
+    },
+    {
+      "comment_id": 7260466710,
+      "repository": "dorianbrown/rank_bm25",
+      "issue_or_pr_number": 49,
+      "url": "https://github.com/dorianbrown/rank_bm25/issues/49#issuecomment-7260466710",
+      "posted_at_utc": "2026-11-29T18:25:06Z",
+      "posted_at_wib": "2026-11-30T01:25:06+07:00",
+      "date_wib": "2026-11-30",
+      "topic": "JSON corpus persistence",
+      "status": "published_verified",
+      "verification": "Verified JSON token-corpus reconstruction with allclose; documented metadata and index-building limitations."
+    },
+    {
+      "comment_id": 7260472115,
+      "repository": "nodejs/node",
+      "issue_or_pr_number": 66860,
+      "url": "https://github.com/nodejs/node/issues/66860#issuecomment-7260472115",
+      "posted_at_utc": "2026-11-29T18:25:31Z",
+      "posted_at_wib": "2026-11-30T01:25:31+07:00",
+      "date_wib": "2026-11-30",
+      "topic": "Coverage merge and serial execution",
+      "status": "published_verified",
+      "verification": "Reproduced 80% versus incorrect 100% branch coverage across process isolation settings on Node 24.22.3."
+    },
+    {
+      "comment_id": 7260476934,
+      "repository": "python/cpython",
+      "issue_or_pr_number": 144191,
+      "url": "https://github.com/python/cpython/issues/144191#issuecomment-7260476934",
+      "posted_at_utc": "2026-11-29T18:25:54Z",
+      "posted_at_wib": "2026-11-30T01:25:54+07:00",
+      "date_wib": "2026-11-30",
+      "topic": "Dataclass ordering compatibility",
+      "status": "published_verified",
+      "verification": "Verified tuple-versus-direct ordering difference for equal complex-valued dataclass fields on Python 3.12.14."
+    }
+  ],
+  "pull_requests": [
+    {
+      "repository": "dorianbrown/rank_bm25",
+      "number": 67,
+      "url": "https://github.com/dorianbrown/rank_bm25/pull/67",
+      "head": "efanntyo:docs/persist-tokenized-corpus",
+      "state": "open",
+      "merged": false,
+      "status_verified_date_wib": "2026-11-30",
+      "validation": "Complete README example executed on Python 3.12.14 and NumPy 2.3.5; allclose passed and doc-2 was returned."
+    }
+  ]
+}
