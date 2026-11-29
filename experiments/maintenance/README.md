@@ -2,10 +2,13 @@
 
 Compare one, two and three technicians using identical synthetic failure arrivals and repair durations. This connects Python automation and an electrical-engineering background without exposing company data.
 
+![Synthetic maintenance queue comparison](comparison.svg)
+
 ```bash
 cd experiments/maintenance
 python simulate.py --seed 42
 python -m unittest -v
+python render_results.py
 ```
 
 Python 3.11+; standard library only. `sample_results.json` contains the actual seed-42 output.

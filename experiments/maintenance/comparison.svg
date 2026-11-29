@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460" role="img" aria-labelledby="title desc">
+<title id="title">Synthetic maintenance queue comparison</title>
+<desc id="desc">Seed 42, 40 synthetic jobs over 480 minutes. Mean waiting times for one, two and three technicians.</desc>
+<rect width="960" height="460" rx="24" fill="#102032"/>
+<g font-family="Arial, sans-serif" fill="#edf5ff">
+<text x="44" y="58" font-size="28" font-weight="700">What changes when repair capacity increases?</text>
+<text x="44" y="92" font-size="17" fill="#a7bbce">Synthetic maintenance queue · seed 42 · 40 jobs · 480-minute shift</text>
+<text x="44" y="140" font-size="15" fill="#a7bbce">TECHNICIANS</text>
+<text x="218" y="140" font-size="15" fill="#a7bbce">MEAN WAIT / MINUTES</text>
+<text x="740" y="140" font-size="15" fill="#a7bbce">FINISHED IN SHIFT</text>
+<text x="44" y="200" font-size="24">1</text>
+<rect x="218" y="178" width="370.00" height="32" rx="6" fill="#4ed9bc"/>
+<text x="600.00" y="201" font-size="21">207.07</text>
+<text x="740" y="201" font-size="23">20 / 40</text>
+<text x="44" y="264" font-size="24">2</text>
+<rect x="218" y="242" width="44.76" height="32" rx="6" fill="#4ed9bc"/>
+<text x="274.76" y="265" font-size="21">25.05</text>
+<text x="740" y="265" font-size="23">33 / 40</text>
+<text x="44" y="328" font-size="24">3</text>
+<rect x="218" y="306" width="11.24" height="32" rx="6" fill="#4ed9bc"/>
+<text x="241.24" y="329" font-size="21">6.29</text>
+<text x="740" y="329" font-size="23">38 / 40</text>
+<text x="44" y="408" font-size="16" fill="#a7bbce">Identical arrivals and durations across scenarios. Mean wait includes service after shift end.</text>
+<text x="44" y="434" font-size="16" fill="#a7bbce">Illustrative assumptions, not measured factory results or a staffing recommendation.</text>
+</g></svg>
