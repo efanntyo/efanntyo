@@ -1,16 +1,41 @@
-## Hi there 👋
+# Efanntyo
 
-<!--
-**efanntyo/efanntyo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Software development and applied AI
 
-Here are some ideas to get you started:
+I build web applications, backend services and automation, and work on applied AI projects. My independent part-time software development experience dates to 2018. I have an electrical engineering background and experience collaborating remotely with international clients.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Based in Tangerang, Indonesia (UTC+7). Available for remote opportunities requiring 40 hours per week.
+
+## Technical focus
+
+- **Programming:** Python, JavaScript, TypeScript, PHP, C++, SQL and Java.
+- **Backend and web:** Node.js, Express.js, React, Vue.js, Next.js, Laravel, MySQL and MongoDB.
+- **Applied AI:** NLP, LangChain, RAG, PyTorch and computer vision.
+- **Software quality:** debugging, black-box testing, regression testing, UI validation and technical handover.
+- **Other development:** Unreal Engine C++, MetaTrader 5/MQL5, React Native and Flutter.
+
+## Selected client engagements
+
+| Engagement | My work | Reference |
+| --- | --- | --- |
+| Unreal Engine C++ Feature Implementations | Scoped additions to an existing Unreal Engine codebase | [Case study](docs/case-studies/unreal-engine-cpp.md) |
+| Advanced MT5 Trading EA | Trading automation engagement using MetaTrader 5 | [Case study](docs/case-studies/mt5-trading-automation.md) |
+| AI Strategy for LMS | Generative AI roadmap and architecture consulting | [Case study](docs/case-studies/lms-ai-strategy.md) |
+
+These case studies document client engagements. They are separate from runnable software repositories; client source code is not included here.
+
+## Client feedback
+
+My [Freelancer profile](https://www.freelancer.com/u/efanntyo) shows a 4.9/5 rating across 28 reviews and 8 recommendations, with Preferred Freelancer and Verified by Freelancer badges. Figures checked on 29 November 2026.
+
+## Education and research
+
+- Bachelor of Electrical Engineering, Universitas Pelita Harapan, 2019-2022.
+- Diploma III in Electrical Engineering, Politeknik Gajah Tunggal, 2014-2017.
+- Research experience includes masked-face recognition using SSD/ResNet, CNN-based attendance and neural networks for industrial training software.
+
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/efanntyo)
+- [Freelancer](https://www.freelancer.com/u/efanntyo)
+- Email: efantyo@gmail.com
