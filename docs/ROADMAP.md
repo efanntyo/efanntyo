@@ -3,7 +3,7 @@
 ## Priority order
 
 1. Gymflex: optional SQLite transactions and two-process capacity tests are implemented. Next: TypeScript, auth/ownership checks and migrations beyond schema version 1; keep memory and persistent demos reproducible.
-2. LMS: labeled retrieval evaluation, recall at k, unknown-query cases, embedding comparison and a service adapter.
+2. LMS: labeled 16-case development evaluation with recall@k and unknown-query analysis is implemented. Next: independently judged held-out questions, a pinned embedding comparison and a service adapter.
 3. Maintenance: multi-seed runs, uncertainty intervals and preventive/reactive policy comparison.
 4. Expand one existing mobile/admin repository only after its backend contract and user workflow are defined.
 5. Add a reproducible computer-vision research demo using a redistributable dataset after dataset rights and evaluation protocol are verified.
@@ -17,6 +17,8 @@ An update should add a working feature, fix a reproduced defect, improve a simul
 Read the complete issue and its existing comments. Reproduce the reported behavior locally before claiming reproduction. Comment only when adding a new test case, diagnosis, verified result or actionable question. Skip duplicates and threads where no useful contribution is available. Avoid promotional links and automatic follow/unfollow behavior.
 
 Target at least five substantive technical comments per WIB date across the existing daily sessions, normally 2/2/1. Count verified interactive-session comments too; consult COMMUNITY_LOG.json before posting. Once the daily target is reached, prioritize substantive replies and implementation work rather than extra quota messages. Follow up on upstream PR #67 and respond to maintainer feedback; submission is not acceptance. Contribution forks retain upstream structure and should be reviewed separately from original portfolio repositories.
+
+New community topics must have a verified original creation date within the past month. Prioritize portfolio relevance and actual current activity/trend signals; total historical stars or a recent update to an old thread are insufficient. Log the thread creation date, check time in WIB and observed priority signal for future comments. Preserve historical comments.
 
 ## Measurement
 

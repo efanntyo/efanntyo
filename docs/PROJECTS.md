@@ -1,10 +1,10 @@
 # Repository index
 
-Audit date: 29 November 2026. Status describes published contents, not historical client delivery.
+Inventory audited: 30 November 2026; LMS evaluation entry updated after the midday milestone. Status describes published contents, not historical client delivery.
 
 | Repository | Current status |
 | --- | --- |
-| [LMS-laravel-](https://github.com/efanntyo/LMS-laravel-) | Working demo + tests |
+| [LMS-laravel-](https://github.com/efanntyo/LMS-laravel-) | Working demo + 10 tests; 16-case synthetic recall/abstention evaluation |
 | [gymflex-server-](https://github.com/efanntyo/gymflex-server-) | Working demo + tests |
 | [gymfelx-Mobile-](https://github.com/efanntyo/gymfelx-Mobile-) | Planning; no application source |
 | [gymflex-admin-panel-](https://github.com/efanntyo/gymflex-admin-panel-) | Planning; no application source |
