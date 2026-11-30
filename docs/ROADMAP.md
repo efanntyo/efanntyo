@@ -2,7 +2,7 @@
 
 ## Priority order
 
-1. Gymflex: TypeScript, transactional database, auth and ownership checks; demonstrate overbooking prevention with concurrent integration tests.
+1. Gymflex: optional SQLite transactions and two-process capacity tests are implemented. Next: TypeScript, auth/ownership checks and migrations beyond schema version 1; keep memory and persistent demos reproducible.
 2. LMS: labeled retrieval evaluation, recall at k, unknown-query cases, embedding comparison and a service adapter.
 3. Maintenance: multi-seed runs, uncertainty intervals and preventive/reactive policy comparison.
 4. Expand one existing mobile/admin repository only after its backend contract and user workflow are defined.

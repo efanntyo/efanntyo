@@ -1,0 +1,350 @@
+{
+  "observed_at_utc": "2026-11-30T01:02:32.475294+00:00",
+  "date_wib": "2026-11-30",
+  "followers": 0,
+  "previous_followers": {
+    "date_wib": "2026-11-29",
+    "count": 0
+  },
+  "merged_external_prs_found": 0,
+  "open_external_prs": [
+    {
+      "url": "https://github.com/dorianbrown/rank_bm25/pull/67",
+      "merged": false,
+      "new_comments": 0
+    }
+  ],
+  "traffic": {
+    "status": "not_available",
+    "reason": "No authenticated Traffic endpoint is exposed by the connected GitHub tools. No visitors or clones claimed.",
+    "window": "GitHub rolling 14 days, UTC; overlapping windows must not be added."
+  },
+  "repositories": [
+    {
+      "repo": "efanntyo",
+      "head": "119105fa3933bd711a9964e06348db7541a8d2ec",
+      "fork": false,
+      "stars": 0,
+      "forks": 0,
+      "description": true,
+      "topics": [
+        "applied-ai",
+        "automation",
+        "portfolio",
+        "python",
+        "software-development"
+      ],
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "broken_readme_links": [],
+      "suspect_paths": [],
+      "credential_pattern_matches": [],
+      "workflows": [
+        ".github/workflows/tests.yml"
+      ],
+      "recent_runs": [
+        {
+          "head_sha": "119105fa3933bd711a9964e06348db7541a8d2ec",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/efanntyo/efanntyo/actions/runs/46295761054"
+        },
+        {
+          "head_sha": "6f340849999150f114699c4920c36664f3b74c03",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/efanntyo/efanntyo/actions/runs/46294762156"
+        },
+        {
+          "head_sha": "587cc62a89e5d854b31c66438b81e8057fe1b33a",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/efanntyo/efanntyo/actions/runs/46293998021"
+        },
+        {
+          "head_sha": "e67236c0cec89a2c9747a0ff64c91f1d0b304fea",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/efanntyo/efanntyo/actions/runs/46284664373"
+        },
+        {
+          "head_sha": "42b3711cb3656c38313fecec9a3a595123d3e347",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/efanntyo/efanntyo/actions/runs/46284115828"
+        }
+      ]
+    },
+    {
+      "repo": "gymfelx-Mobile-",
+      "head": "32451c03b96343e880824178ca44dd954f074fe3",
+      "fork": false,
+      "stars": 0,
+      "forks": 0,
+      "description": true,
+      "topics": [
+        "project-planning"
+      ],
+      "license": null,
+      "broken_readme_links": [],
+      "suspect_paths": [],
+      "credential_pattern_matches": [],
+      "workflows": []
+    },
+    {
+      "repo": "gymflex-admin-panel-",
+      "head": "a1e9db5a6812f9ad0e680ed2ce31acce7505f4da",
+      "fork": false,
+      "stars": 0,
+      "forks": 0,
+      "description": true,
+      "topics": [
+        "project-planning"
+      ],
+      "license": null,
+      "broken_readme_links": [],
+      "suspect_paths": [],
+      "credential_pattern_matches": [],
+      "workflows": []
+    },
+    {
+      "repo": "gymflex-localadminpanel-",
+      "head": "b4f6e6a777584546b270c18ba3f9665037b67d0b",
+      "fork": false,
+      "stars": 0,
+      "forks": 0,
+      "description": true,
+      "topics": [
+        "project-planning"
+      ],
+      "license": null,
+      "broken_readme_links": [],
+      "suspect_paths": [],
+      "credential_pattern_matches": [],
+      "workflows": []
+    },
+    {
+      "repo": "gymflex-server-",
+      "head": "4d8d5feb355a00d2f55fb31375290ec301ce9897",
+      "fork": false,
+      "stars": 0,
+      "forks": 0,
+      "description": true,
+      "topics": [
+        "nodejs",
+        "rest-api",
+        "software-testing"
+      ],
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "broken_readme_links": [],
+      "suspect_paths": [],
+      "credential_pattern_matches": [],
+      "workflows": [
+        ".github/workflows/tests.yml"
+      ],
+      "recent_runs": [
+        {
+          "head_sha": "4d8d5feb355a00d2f55fb31375290ec301ce9897",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/efanntyo/gymflex-server-/actions/runs/46294708566"
+        },
+        {
+          "head_sha": "9adde92a64c10b424072cb1f2e0ed9b70ed35daf",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/efanntyo/gymflex-server-/actions/runs/46293566118"
+        },
+        {
+          "head_sha": "7919e08fa74dd5d931c4a5b465aceff6799fab88",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/efanntyo/gymflex-server-/actions/runs/46283853386"
+        }
+      ]
+    },
+    {
+      "repo": "Laundry-flutter-",
+      "head": "6f13398648dcf0f87adc49f251071d575c081b79",
+      "fork": false,
+      "stars": 0,
+      "forks": 0,
+      "description": true,
+      "topics": [
+        "project-planning"
+      ],
+      "license": null,
+      "broken_readme_links": [],
+      "suspect_paths": [],
+      "credential_pattern_matches": [],
+      "workflows": []
+    },
+    {
+      "repo": "LMS-laravel-",
+      "head": "972d07b96a05ecb2c93707479ba9af6f086d937c",
+      "fork": false,
+      "stars": 0,
+      "forks": 0,
+      "description": true,
+      "topics": [
+        "bm25",
+        "information-retrieval",
+        "python"
+      ],
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "broken_readme_links": [],
+      "suspect_paths": [],
+      "credential_pattern_matches": [],
+      "workflows": [
+        ".github/workflows/tests.yml"
+      ],
+      "recent_runs": [
+        {
+          "head_sha": "972d07b96a05ecb2c93707479ba9af6f086d937c",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/efanntyo/LMS-laravel-/actions/runs/46294737089"
+        },
+        {
+          "head_sha": "dba82c1a8116ab71e87eb4e53a42b32d1109fd62",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/efanntyo/LMS-laravel-/actions/runs/46293559283"
+        },
+        {
+          "head_sha": "4bae65df1484d7c147a76b7865dfbd5ae2e4c774",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/efanntyo/LMS-laravel-/actions/runs/46284140683"
+        },
+        {
+          "head_sha": "b9fe363539ab7fa6977fe38b1d32942adc29af97",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/efanntyo/LMS-laravel-/actions/runs/46283590343"
+        }
+      ]
+    },
+    {
+      "repo": "PHP-PDF-processing-",
+      "head": "0f802ecf408648c51a03169ec169037ddf517e05",
+      "fork": false,
+      "stars": 0,
+      "forks": 0,
+      "description": true,
+      "topics": [
+        "project-planning"
+      ],
+      "license": null,
+      "broken_readme_links": [],
+      "suspect_paths": [],
+      "credential_pattern_matches": [],
+      "workflows": []
+    },
+    {
+      "repo": "rank_bm25",
+      "head": "47aa3ddf8dc1ebeb7ef4e65f2b4536af44594099",
+      "fork": true,
+      "stars": 0,
+      "forks": 0,
+      "description": true,
+      "topics": [],
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "broken_readme_links": [],
+      "suspect_paths": [],
+      "credential_pattern_matches": [],
+      "workflows": [
+        ".github/workflows/pytest.yml",
+        ".github/workflows/python-publish.yml"
+      ],
+      "recent_runs": []
+    },
+    {
+      "repo": "Videbuck-mobile-",
+      "head": "ebc44697fb8410df8cffc35f0320088576da167f",
+      "fork": false,
+      "stars": 0,
+      "forks": 0,
+      "description": true,
+      "topics": [
+        "project-planning"
+      ],
+      "license": null,
+      "broken_readme_links": [],
+      "suspect_paths": [],
+      "credential_pattern_matches": [],
+      "workflows": []
+    },
+    {
+      "repo": "videbuck-web-",
+      "head": "1897cc82206407123687cc81dc5658326c26eb80",
+      "fork": false,
+      "stars": 0,
+      "forks": 0,
+      "description": true,
+      "topics": [
+        "project-planning"
+      ],
+      "license": null,
+      "broken_readme_links": [],
+      "suspect_paths": [],
+      "credential_pattern_matches": [],
+      "workflows": []
+    },
+    {
+      "repo": "videbucks-admin-",
+      "head": "a32decf2bfd38dc2bf632054730608b2c9a1da62",
+      "fork": false,
+      "stars": 0,
+      "forks": 0,
+      "description": true,
+      "topics": [
+        "project-planning"
+      ],
+      "license": null,
+      "broken_readme_links": [],
+      "suspect_paths": [],
+      "credential_pattern_matches": [],
+      "workflows": []
+    },
+    {
+      "repo": "videbucks-server-",
+      "head": "a5afb70cd9e782cf04678eb1734df7a121dea172",
+      "fork": false,
+      "stars": 0,
+      "forks": 0,
+      "description": true,
+      "topics": [
+        "project-planning"
+      ],
+      "license": null,
+      "broken_readme_links": [],
+      "suspect_paths": [],
+      "credential_pattern_matches": [],
+      "workflows": []
+    }
+  ]
+}
