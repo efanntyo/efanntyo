@@ -27,4 +27,34 @@ Python 3.11+; standard library only. `sample_results.json` contains the actual s
 
 Model: 40 jobs with uniform arrival times during a 480-minute shift, uniform 10–40 minute service times, one shared first-come-first-served queue and identical technicians. Jobs are scheduled to completion even when service extends past shift end. Mean wait covers all admitted arrivals; utilization and completion counts are clipped to the shift. One job is not a full machine reliability model.
 
-These are illustrative assumptions, not measured factory performance or a staffing recommendation. No preventive maintenance, travel, skills, spares, repeat failures or stochastic confidence intervals are modeled. Next milestone: multiple seeds, uncertainty intervals and a priority policy comparison.
+These are illustrative assumptions, not measured factory performance or a staffing recommendation. No preventive maintenance, travel, skills, spares or repeat failures are modeled. The original seed-42 walkthrough remains unchanged; the separate multi-seed experiment below estimates simulation uncertainty. Priority and preventive/reactive policies remain planned.
+
+## Multi-seed experiment
+
+From the repository root:
+
+```bash
+python3 experiments/maintenance/batch.py
+python3 -m unittest discover -s experiments/maintenance -v
+```
+
+The batch uses 30 distinct workload seeds (0–29), identical jobs across technician counts within each seed and 2,000 bootstrap resamples. It outputs every run plus aggregate and paired-difference intervals. No dependency installation is needed.
+
+![Multi-seed mean waits and bootstrap intervals](batch_comparison.svg)
+
+| Technicians | Mean wait, minutes | 95% bootstrap interval for the mean |
+| --- | --- | --- |
+| 1 | 266.0710 | 251.9207–281.8429 |
+| 2 | 36.7290 | 30.0262–44.4231 |
+| 3 | 5.7063 | 4.3447–7.1304 |
+
+[Full generated JSON](batch_results.json) · [Method, paired comparisons and limitations](MULTISEED.md). These intervals concern the mean under the synthetic model, not the range of individual jobs or a real factory forecast.
+
+To draw the chart, install the optional plotting dependency in a virtual environment and run:
+
+```bash
+python3 -m pip install -r experiments/maintenance/requirements-plot.txt
+python3 experiments/maintenance/plot_batch.py
+```
+
+The simulation and CI snapshot checks remain standard-library only. This is a development milestone, not a production planning application.

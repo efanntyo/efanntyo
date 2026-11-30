@@ -24,7 +24,7 @@ The three labs are early demonstrations. Their existing tests are useful evidenc
 | --- | --- | --- |
 | Gymflex API | TypeScript and ownership/auth; optional SQLite v1 transactions now implemented | Two-process capacity tests pass; add auth tests and upgrade migrations |
 | LMS Retrieval | Independently judged held-out questions and a pinned embedding comparison; labeled development evaluation now implemented | 16 synthetic cases, macro recall@1 0.8182 / @3 0.9091, unknown abstention 3/5; 10 tests and CI snapshot reproduction |
-| Maintenance | Multi-seed comparisons and uncertainty estimates | Scripted result generation, assumptions and error bars |
+| Maintenance | Arrival/service sensitivity and explicit policy comparisons; multi-seed milestone implemented | 30 paired seeds, 2,000 bootstrap resamples, plotted intervals, full run JSON and 10 tests |
 
 Each showcase should explain the problem, implemented scope, personal changes, exact run commands, architecture, test results, limitations and next milestone. Add a screenshot, short demo or generated output. Publish a versioned release only when its milestone is implemented and verified. Keep original contributions distinct from licensed upstream material.
 

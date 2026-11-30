@@ -4,7 +4,7 @@
 
 1. Gymflex: optional SQLite transactions and two-process capacity tests are implemented. Next: TypeScript, auth/ownership checks and migrations beyond schema version 1; keep memory and persistent demos reproducible.
 2. LMS: labeled 16-case development evaluation with recall@k and unknown-query analysis is implemented. Next: independently judged held-out questions, a pinned embedding comparison and a service adapter.
-3. Maintenance: multi-seed runs, uncertainty intervals and preventive/reactive policy comparison.
+3. Maintenance: 30-seed paired runs, bootstrap mean-wait intervals and a reproducible chart are implemented. Next: arrival/service sensitivity checks and an explicit preventive/reactive or priority policy comparison.
 4. Expand one existing mobile/admin repository only after its backend contract and user workflow are defined.
 5. Add a reproducible computer-vision research demo using a redistributable dataset after dataset rights and evaluation protocol are verified.
 

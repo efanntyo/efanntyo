@@ -1,6 +1,6 @@
 # Repository index
 
-Inventory audited: 30 November 2026; LMS evaluation entry updated after the midday milestone. Status describes published contents, not historical client delivery.
+Inventory audited: 30 November 2026; LMS evaluation and maintenance entries updated after their measured milestones. Status describes published contents, not historical client delivery.
 
 | Repository | Current status |
 | --- | --- |
@@ -15,7 +15,7 @@ Inventory audited: 30 November 2026; LMS evaluation entry updated after the midd
 | [videbuck-web-](https://github.com/efanntyo/videbuck-web-) | Planning; no application source |
 | [Laundry-flutter-](https://github.com/efanntyo/Laundry-flutter-) | Planning; no application source |
 | [PHP-PDF-processing-](https://github.com/efanntyo/PHP-PDF-processing-) | Planning; no application source |
-| [efanntyo](https://github.com/efanntyo/efanntyo) | Profile, case studies + simulation |
+| [efanntyo](https://github.com/efanntyo/efanntyo) | Profile, case studies + 30-seed simulation, bootstrap intervals and 10 tests |
 
 The 12 portfolio repositories above include a README, contribution guidance, editor settings, ignore rules and a bug-report template. Keep the working labs as the primary entry points. Planning repositories should be promoted only when a runnable implementation and evidence have been published.
 
