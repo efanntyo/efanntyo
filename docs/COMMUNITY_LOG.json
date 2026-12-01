@@ -106,6 +106,22 @@
       "priority_signal": "Directly relevant to LMS lexical retrieval; November release-verification request. Higher-activity Node candidate retained as draft due automation policy, and recent pytest PR was already closed. No Trending or star-growth claim.",
       "verification": "Read issue64 and PR53 full returned discussion/diff; pinned head05248aa and base47aa3dd. Actual optional C path:512 recognized tokens pass,513 IndexError; fallback513 matches base;600unknown tokens succeed. Browser reload and comment API verified publication, with AI assistance disclosed.",
       "evidence_path": "docs/community/reproductions/BM25_64.md"
+    },
+    {
+      "comment_id": 7310693421,
+      "repository": "python/cpython",
+      "issue_or_pr_number": 162757,
+      "url": "https://github.com/python/cpython/issues/162757#issuecomment-7310693421",
+      "posted_at_utc": "2026-12-01T12:07:53Z",
+      "posted_at_wib": "2026-12-01T19:07:53+07:00",
+      "date_wib": "2026-12-01",
+      "topic": "Custom rotator destination contract in temporary-file rollover reference sketch",
+      "status": "published_verified",
+      "thread_created_at": "2026-11-27T18:09:04Z",
+      "checked_at_wib": "2026-12-01T19:10:04+07:00",
+      "priority_signal": "New Nov27 Python logging issue; Nov28 triage into logging project and a Nov28 investigation comment. Relevant to Python automation and regression tests; no Trending or star-growth claim.",
+      "verification": "Read complete issue source and existing discussion; checked CPython contribution/AI guidance. On Python3.12.14/Linux, original probe found stdlib callback dst app.log.1.gz versus reference sketch app.log.rolling. No Windows-lock or current-main runtime reproduction claim. AI assistance disclosed; browser reload and comment API verified published efanntyo comment.",
+      "evidence_path": "docs/community/reproductions/CPYTHON_162757.md"
     }
   ],
   "pull_requests": [

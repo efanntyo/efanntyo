@@ -5,7 +5,7 @@ Inventory audited: 1 December 2026; see the dated review for commit-specific che
 | Repository | Current status |
 | --- | --- |
 | [LMS-laravel-](https://github.com/efanntyo/LMS-laravel-) | Working demo + 10 tests; 16-case synthetic recall/abstention evaluation |
-| [gymflex-server-](https://github.com/efanntyo/gymflex-server-) | Strict TypeScript + transactional SQLite; 10 runtime tests, compiler contracts and busy-error recovery |
+| [gymflex-server-](https://github.com/efanntyo/gymflex-server-) | Strict TypeScript + transactional SQLite; memory/restart demos, 10 runtime tests and compiler contracts |
 | [gymfelx-Mobile-](https://github.com/efanntyo/gymfelx-Mobile-) | Planning; no application source |
 | [gymflex-admin-panel-](https://github.com/efanntyo/gymflex-admin-panel-) | Planning; no application source |
 | [gymflex-localadminpanel-](https://github.com/efanntyo/gymflex-localadminpanel-) | Planning; no application source |
