@@ -1,0 +1,10 @@
+const assert = require('node:assert/strict');
+const { DatabaseSync } = require('node:sqlite');
+const db = new DatabaseSync(':memory:');
+const row = db.prepare('SELECT :0 AS a, :1 AS b').get([7, 9]);
+assert.deepEqual({...row}, {a:7,b:9});
+assert.throws(()=>db.prepare('SELECT :0 AS a, :1 AS b').get(...[7,9]), e=>e.errcode===25);
+const blobs=db.prepare('SELECT typeof(?) AS type, hex(?) AS bytes').get(Buffer.from([7,9]),new Uint8Array([7,9]));
+assert.deepEqual({...blobs},{type:'blob',bytes:'0709'});
+console.log(JSON.stringify({node:process.version,numericNamed:Array.from(Object.values(row)),spreadErrorCode:25,blobs}));
+db.close();

@@ -90,6 +90,22 @@
       "priority_signal": "Relevant to bundled Node SQLite transaction work; new Nov 28 issue with an existing Nov 29 technical reproduction. Recent activity, not a claim of GitHub Trending or star growth.",
       "verification": "Read full issue and prior comment, reproduced outer-transaction/savepoint boundary on Node 24.22.3; original Error identity and outer rollback verified. Published via signed-in efanntyo browser after connector 403; verified after reload and with GitHub comment API.",
       "evidence_path": "docs/community/reproductions/node-67841.cjs"
+    },
+    {
+      "comment_id": 7302520883,
+      "repository": "dorianbrown/rank_bm25",
+      "issue_or_pr_number": 64,
+      "url": "https://github.com/dorianbrown/rank_bm25/issues/64#issuecomment-7302520883",
+      "posted_at_utc": "2026-12-01T06:08:10Z",
+      "posted_at_wib": "2026-12-01T13:08:10+07:00",
+      "date_wib": "2026-12-01",
+      "topic": "Recognized-token buffer boundary in PR53 optional C acceleration",
+      "status": "published_verified",
+      "thread_created_at": "2026-11-06T18:41:32Z",
+      "checked_at_wib": "2026-12-01T13:10:36+07:00",
+      "priority_signal": "Directly relevant to LMS lexical retrieval; November release-verification request. Higher-activity Node candidate retained as draft due automation policy, and recent pytest PR was already closed. No Trending or star-growth claim.",
+      "verification": "Read issue64 and PR53 full returned discussion/diff; pinned head05248aa and base47aa3dd. Actual optional C path:512 recognized tokens pass,513 IndexError; fallback513 matches base;600unknown tokens succeed. Browser reload and comment API verified publication, with AI assistance disclosed.",
+      "evidence_path": "docs/community/reproductions/BM25_64.md"
     }
   ],
   "pull_requests": [
@@ -102,6 +118,17 @@
       "merged": false,
       "status_verified_date_wib": "2026-12-01",
       "validation": "Complete README example executed on Python 3.12.14 and NumPy 2.3.5; allclose passed and doc-2 was returned."
+    }
+  ],
+  "drafts": [
+    {
+      "repository": "nodejs/node",
+      "issue_or_pr_number": 67353,
+      "thread_created_at": "2026-11-08T22:55:33Z",
+      "status": "not_submitted_repository_automation_policy",
+      "draft_path": "docs/community/drafts/node-67353.md",
+      "evidence_path": "docs/community/reproductions/node-67353.cjs",
+      "checked_at_wib": "2026-12-01T13:10:36+07:00"
     }
   ]
 }
