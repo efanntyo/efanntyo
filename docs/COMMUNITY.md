@@ -21,3 +21,9 @@ The [contribution fork](https://github.com/efanntyo/rank_bm25) retains its upstr
 ## Ongoing routine
 
 Aim for at least five useful technical comments per WIB date across the three existing sessions, normally two, two and one. Count verified comments from interactive sessions too. Once the daily target is reached, further messages should respond to substantive discussion rather than fill a quota. Read complete threads, avoid duplicates, verify technical claims and record the exact permalink in COMMUNITY_LOG.json. Report any actual shortfall rather than claiming unsent comments.
+
+## 1 December 2026
+
+- [nodejs/node #67841 — savepoint regression boundary](https://github.com/nodejs/node/issues/67841#issuecomment-7296990453): verified that changeset rollback preserves an unrelated outer-transaction write and the original Error object on Node 24.22.3. [Runnable reproduction](community/reproductions/node-67841.cjs). Posted 08:00:49 WIB; original issue created 28 November 2026. The full discussion and existing diagnosis were reviewed first.
+- One new verified comment in this morning session, one below the normal morning allocation; four remain toward the daily target of five. The pytest #15483 candidate was read (created 28 November), but no distinct verified contribution was ready, so no quota comment was posted. Future sessions should inspect current discussions before completing the deficit.
+- PR rank_bm25 #67 remains open/unmerged with no new feedback. Integration rejected an external comment with 403; the verified browser session successfully published it. No unsent comment is counted.
