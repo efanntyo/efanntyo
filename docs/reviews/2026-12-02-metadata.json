@@ -1,0 +1,144 @@
+[
+  {
+    "name": "efanntyo",
+    "description": "Software development and applied AI portfolio with selected client engagements, technical background and professional links.",
+    "topics": [
+      "applied-ai",
+      "automation",
+      "portfolio",
+      "python",
+      "software-development"
+    ],
+    "fork": false,
+    "license": "MIT",
+    "workflow": {
+      "sha": "b48dfb53826cd4b445a10a5c17c57bd7111a1987",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/efanntyo/efanntyo/actions/runs/46643891893"
+    }
+  },
+  {
+    "name": "gymflex-server-",
+    "description": "Gymflex API Lab: runnable Node.js booking API with request validation, capacity limits and concurrent regression tests. Synthetic portfolio demo.",
+    "topics": [
+      "nodejs",
+      "rest-api",
+      "software-testing"
+    ],
+    "fork": false,
+    "license": "MIT",
+    "workflow": {
+      "sha": "c1be0a3ee775ec9d2eed2c6e9c13275e5b8417be",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/efanntyo/gymflex-server-/actions/runs/46643352834"
+    }
+  },
+  {
+    "name": "LMS-laravel-",
+    "description": "LMS Retrieval Lab: offline Python BM25 lesson search with source citations, input validation and regression tests. Laravel application source remains unpublished.",
+    "topics": [
+      "bm25",
+      "information-retrieval",
+      "python"
+    ],
+    "fork": false,
+    "license": "MIT",
+    "workflow": {
+      "sha": "878a0ac836d439eeb6f5d74e6ebc4e0425759b64",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/efanntyo/LMS-laravel-/actions/runs/46363264526"
+    }
+  },
+  {
+    "name": "gymfelx-Mobile-",
+    "description": "Gymflex Mobile: planned class discovery and booking interface. Planning documentation only; application source is not yet published.",
+    "topics": [
+      "project-planning"
+    ],
+    "fork": false,
+    "workflow": null
+  },
+  {
+    "name": "gymflex-admin-panel-",
+    "description": "Gymflex Admin Panel: planned class, capacity and booking administration. Planning documentation only; application source is not yet published.",
+    "topics": [
+      "project-planning"
+    ],
+    "fork": false,
+    "workflow": null
+  },
+  {
+    "name": "gymflex-localadminpanel-",
+    "description": "Gymflex Local Admin Panel: planned branch attendance and capacity workflows. Planning documentation only; application source is not yet published.",
+    "topics": [
+      "project-planning"
+    ],
+    "fork": false,
+    "workflow": null
+  },
+  {
+    "name": "Videbuck-mobile-",
+    "description": "Videbuck Mobile: planned video-content mobile client. Planning documentation only; application source is not yet published.",
+    "topics": [
+      "project-planning"
+    ],
+    "fork": false,
+    "workflow": null
+  },
+  {
+    "name": "videbucks-admin-",
+    "description": "Videbucks Administration: planned content and account management interface. Planning documentation only; application source is not yet published.",
+    "topics": [
+      "project-planning"
+    ],
+    "fork": false,
+    "workflow": null
+  },
+  {
+    "name": "videbucks-server-",
+    "description": "Videbucks Backend: planned content metadata and account API. Planning documentation only; application source is not yet published.",
+    "topics": [
+      "project-planning"
+    ],
+    "fork": false,
+    "workflow": null
+  },
+  {
+    "name": "videbuck-web-",
+    "description": "Videbuck Web: planned browser interface for video-content discovery. Planning documentation only; application source is not yet published.",
+    "topics": [
+      "project-planning"
+    ],
+    "fork": false,
+    "workflow": null
+  },
+  {
+    "name": "Laundry-flutter-",
+    "description": "Laundry Flutter: planned order intake and laundry-status mobile workflow. Planning documentation only; application source is not yet published.",
+    "topics": [
+      "project-planning"
+    ],
+    "fork": false,
+    "workflow": null
+  },
+  {
+    "name": "PHP-PDF-processing-",
+    "description": "PHP PDF Processing: planned input-validation and document-generation tools. Planning documentation only; application source is not yet published.",
+    "topics": [
+      "project-planning"
+    ],
+    "fork": false,
+    "workflow": null
+  },
+  {
+    "name": "rank_bm25",
+    "description": "Contribution fork of dorianbrown/rank_bm25 for documentation examples and regression verification.",
+    "topics": [],
+    "fork": true,
+    "license": "Apache-2.0",
+    "workflow": null
+  }
+]

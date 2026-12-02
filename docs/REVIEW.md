@@ -22,7 +22,7 @@ The three labs are early demonstrations. Their existing tests are useful evidenc
 
 | Showcase | Next implementation | Reviewable evidence |
 | --- | --- | --- |
-| Gymflex API | Ownership/auth; strict TypeScript and optional SQLite v1 transactions now implemented | Two-process capacity tests pass; add auth tests and upgrade migrations |
+| Gymflex API | Credential lifecycle and schema upgrades; member-token auth, strict TypeScript and SQLite v1 now implemented | Two-process capacity tests pass; add auth tests and upgrade migrations |
 | LMS Retrieval | Independently judged held-out questions and a pinned embedding comparison; labeled development evaluation now implemented | 16 synthetic cases, macro recall@1 0.8182 / @3 0.9091, unknown abstention 3/5; 10 tests and CI snapshot reproduction |
 | Maintenance | Arrival/service sensitivity and explicit policy comparisons; multi-seed milestone implemented | 30 paired seeds, 2,000 bootstrap resamples, plotted intervals, full run JSON and 10 tests |
 
@@ -48,3 +48,5 @@ Official references:
 The existing three daily sessions continue at approximately 08:00, 13:00 and 19:00 Asia/Jakarta. Review the touched repository each session, audit the complete inventory in the morning, and compare observed engagement each Monday. Make changes for identified problems or real milestones; skip empty activity.
 
 Latest detailed review: [30 November morning audit and measurement snapshot](reviews/2026-11-30.md).
+
+Latest inventory and implementation review: [2 December morning review](reviews/2026-12-02.md).
