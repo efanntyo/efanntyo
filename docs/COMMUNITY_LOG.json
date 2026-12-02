@@ -138,6 +138,22 @@
       "priority_signal": "Opened the same morning with type-bug triage; directly relevant to Python CLI automation/testing. No Trending or star-growth claim.",
       "verification": "Full thread read, no prior comments; CPython contribution/AI guidance reviewed. On installed Python3.12.16/Linux, required and optional groups format as (a|b)/[a|b]; parsing controls verified. Explicitly not a 3.15/Windows reproduction. AI assistance disclosed, verified after browser reload and via comment API.",
       "evidence_path": "docs/community/reproductions/cpython-162972-argparse.py"
+    },
+    {
+      "comment_id": 7336568748,
+      "repository": "python/cpython",
+      "issue_or_pr_number": 162972,
+      "url": "https://github.com/python/cpython/issues/162972#issuecomment-7336568748",
+      "posted_at_utc": "2026-12-02T06:02:24Z",
+      "posted_at_wib": "2026-12-02T13:02:24+07:00",
+      "date_wib": "2026-12-02",
+      "topic": "Follow up on author version evidence with pinned 3.14 formatter-method probe",
+      "status": "published_verified",
+      "thread_created_at": "2026-12-02T00:12:38Z",
+      "checked_at_wib": "2026-12-02T13:04:00+07:00",
+      "priority_signal": "Same-day author reply confirms Linux 3.13/3.14 boundary; current argparse/stdlib triage and direct CLI testing relevance. Recent conversation, no Trending or star-growth claim.",
+      "verification": "Read full thread and new author response; pinned v3.14.10 source commit and license. Extracted unchanged formatter method on Python3.12.16 with explicit compatibility shims: parts [-h]/[a]/[b], positional split1. Not a full3.14 interpreter run or patch claim. AI assistance disclosed; signed-in browser publication reloaded and comment API verified efanntyo author/time.",
+      "evidence_path": "docs/community/reproductions/CPYTHON_162972_FOLLOWUP.md"
     }
   ],
   "pull_requests": [
@@ -148,7 +164,7 @@
       "head": "efanntyo:docs/persist-tokenized-corpus",
       "state": "open",
       "merged": false,
-      "status_verified_date_wib": "2026-12-01",
+      "status_verified_date_wib": "2026-12-02",
       "validation": "Complete README example executed on Python 3.12.14 and NumPy 2.3.5; allclose passed and doc-2 was returned."
     }
   ],

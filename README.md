@@ -22,11 +22,13 @@ Based in Tangerang, Indonesia (UTC+7). Open to scoped remote freelance collabora
 | --- | --- | --- |
 | [Gymflex API Lab](https://github.com/efanntyo/gymflex-server-) | Strict TypeScript booking API, SQLite, member-token ownership and runnable demos | `npm run demo` |
 | [LMS Retrieval Lab](https://github.com/efanntyo/LMS-laravel-) | BM25 evidence retrieval, citation IDs and labeled recall/abstention evaluation | `python demo.py` |
-| [Maintenance Queue Simulation](https://github.com/efanntyo/efanntyo/tree/main/experiments/maintenance) | 30-seed paired repair queue comparison with bootstrap intervals | `python3 experiments/maintenance/demo.py` |
+| [Maintenance Queue Simulation](https://github.com/efanntyo/efanntyo/tree/main/experiments/maintenance) | 30-seed repair queue comparison, job-count sensitivity and bootstrap intervals | `python3 experiments/maintenance/demo.py` |
 
 ![Synthetic multi-seed maintenance queue comparison](experiments/maintenance/batch_comparison.svg)
 
 Open each project for its clone/setup instructions, a self-checking walkthrough and an engineering contribution map.
+
+The maintenance lab also includes a [270-scenario workload evaluation](experiments/maintenance/SENSITIVITY.md) with reproducible results and a chart.
 
 These are new portfolio demonstrations using synthetic data. [Full repository index](docs/PROJECTS.md) · [Development roadmap](docs/ROADMAP.md) · [Source and contribution policy](CONTRIBUTING.md) · [Community contributions](docs/COMMUNITY.md)
 

@@ -16,3 +16,5 @@ The model ignores preventive maintenance, machine dependence, skills, travel and
 
 
 The batch runner, bootstrap implementation, labeled chart and metric tests are new portfolio contributions by Efanntyo. No upstream simulation code or company measurements were added. The batch preserves the existing simulation interface and its 0.01-minute wait rounding. Paired differences resample entire seed-level differences so each capacity comparison retains the same workload. The optional Matplotlib renderer consumes committed JSON; it is separate from the dependency-free simulation path.
+
+The [job-count sensitivity runner](SENSITIVITY.md) extends this protocol to 20/40/60 jobs without changing the queue or generator. Reusing RNG draw prefixes nests workload sets across loads; sharing jobs within each seed/load isolates capacity comparisons. Load differences pair seed means across differing cohorts, not fixed individual repairs. Four new regression tests and an exact CI snapshot check protect this boundary. Distribution and priority-policy sensitivity remain future work.

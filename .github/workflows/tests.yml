@@ -16,3 +16,7 @@ jobs:
         run: |
           python experiments/maintenance/batch.py > /tmp/maintenance-batch.json
           diff -u experiments/maintenance/batch_results.json /tmp/maintenance-batch.json
+      - name: Reproduce workload sensitivity
+        run: |
+          python experiments/maintenance/sensitivity.py > /tmp/maintenance-sensitivity.json
+          diff -u experiments/maintenance/sensitivity_results.json /tmp/maintenance-sensitivity.json
