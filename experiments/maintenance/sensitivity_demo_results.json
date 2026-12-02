@@ -1,0 +1,68 @@
+{
+  "checks_passed": true,
+  "synthetic": true,
+  "scenario_count": 270,
+  "baseline_jobs": 40,
+  "baseline_matches_batch": true,
+  "two_technician_results": [
+    {
+      "job_count": 20,
+      "technicians": 2,
+      "wait_minutes": {
+        "mean": 4.298,
+        "bootstrap_percentile_95": [
+          3.217,
+          5.4767
+        ]
+      }
+    },
+    {
+      "job_count": 40,
+      "technicians": 2,
+      "wait_minutes": {
+        "mean": 36.729,
+        "bootstrap_percentile_95": [
+          30.0262,
+          44.4231
+        ]
+      }
+    },
+    {
+      "job_count": 60,
+      "technicians": 2,
+      "wait_minutes": {
+        "mean": 139.8013,
+        "bootstrap_percentile_95": [
+          130.1395,
+          149.9697
+        ]
+      }
+    }
+  ],
+  "two_technician_load_changes": [
+    {
+      "job_count": 20,
+      "baseline_job_count": 40,
+      "technicians": 2,
+      "mean_wait_change_minutes": {
+        "mean": -32.431,
+        "bootstrap_percentile_95": [
+          -39.7715,
+          -25.868
+        ]
+      }
+    },
+    {
+      "job_count": 60,
+      "baseline_job_count": 40,
+      "technicians": 2,
+      "mean_wait_change_minutes": {
+        "mean": 103.0723,
+        "bootstrap_percentile_95": [
+          95.2238,
+          110.5761
+        ]
+      }
+    }
+  ]
+}

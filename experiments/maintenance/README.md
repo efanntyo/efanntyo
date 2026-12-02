@@ -67,4 +67,6 @@ Compare 20, 40 and 60 synthetic jobs with the same 30 seeds and three capacities
 python3 experiments/maintenance/sensitivity.py
 ```
 
-This adds 270 scenario results, seed-paired changes relative to 40 jobs, and 95% bootstrap intervals. For two technicians, mean wait rises from 36.7290 to 139.8013 minutes between 40 and 60 jobs; the paired increase is 103.0723 minutes [95.2238, 110.5761]. The original 40-job baseline is unchanged. [Quick verification, chart, full results and limitations](SENSITIVITY.md). All 14 maintenance tests pass; arrival/service-distribution changes and policy comparisons remain planned.
+This adds 270 scenario results, seed-paired changes relative to 40 jobs, and 95% bootstrap intervals. For two technicians, mean wait rises from 36.7290 to 139.8013 minutes between 40 and 60 jobs; the paired increase is 103.0723 minutes [95.2238, 110.5761]. The original 40-job baseline is unchanged. [Quick verification, chart, full results and limitations](SENSITIVITY.md). All 18 maintenance tests pass; arrival/service-distribution changes and policy comparisons remain planned.
+
+To recompute and verify the complete evaluation with a compact result, run `python3 experiments/maintenance/demo_sensitivity.py` from the repository root (Windows: `py`). It checks all scenario traces and the independent 40-job baseline, then prints `checks_passed: true`, 270 scenarios and the two-technician results. It needs no external dependency or Unix command. [Expected output](sensitivity_demo_results.json).

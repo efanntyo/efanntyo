@@ -15,7 +15,7 @@ Inventory audited: 2 December 2026; see the dated review for commit-specific che
 | [videbuck-web-](https://github.com/efanntyo/videbuck-web-) | Planning; no application source |
 | [Laundry-flutter-](https://github.com/efanntyo/Laundry-flutter-) | Planning; no application source |
 | [PHP-PDF-processing-](https://github.com/efanntyo/PHP-PDF-processing-) | Planning; no application source |
-| [efanntyo](https://github.com/efanntyo/efanntyo) | Profile, case studies + 30-seed simulation, 20/40/60-job sensitivity, bootstrap intervals and 14 tests |
+| [efanntyo](https://github.com/efanntyo/efanntyo) | Profile, case studies + 30-seed simulation, 20/40/60-job sensitivity, portable verification demos and 18 tests |
 
 The 12 portfolio repositories above include a README, contribution guidance, editor settings, ignore rules and a bug-report template. Keep the working labs as the primary entry points. Planning repositories should be promoted only when a runnable implementation and evidence have been published.
 

@@ -28,7 +28,7 @@ Based in Tangerang, Indonesia (UTC+7). Open to scoped remote freelance collabora
 
 Open each project for its clone/setup instructions, a self-checking walkthrough and an engineering contribution map.
 
-The maintenance lab also includes a [270-scenario workload evaluation](experiments/maintenance/SENSITIVITY.md) with reproducible results and a chart.
+The maintenance lab also includes a [270-scenario workload evaluation](experiments/maintenance/SENSITIVITY.md) with a chart and a one-command verification walkthrough: `python3 experiments/maintenance/demo_sensitivity.py`.
 
 These are new portfolio demonstrations using synthetic data. [Full repository index](docs/PROJECTS.md) · [Development roadmap](docs/ROADMAP.md) · [Source and contribution policy](CONTRIBUTING.md) · [Community contributions](docs/COMMUNITY.md)
 

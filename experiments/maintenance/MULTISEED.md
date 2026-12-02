@@ -37,4 +37,4 @@ The intervals describe finite-seed uncertainty for the mean of this synthetic mo
 
 Next compare reactive/preventive or priority policies with explicit assumptions and a fixed paired workload protocol. No release tag or complete application claim is attached to this development milestone.
 
-The separate [2 December job-count evaluation](SENSITIVITY.md) now adds 20/40/60-job sensitivity and four more tests (14 total). This original 40-job batch and its published snapshots remain unchanged; arrival/service-distribution and policy changes are still future work.
+The separate [2 December job-count evaluation](SENSITIVITY.md) now adds 20/40/60-job sensitivity and four sensitivity tests. The portable verification walkthrough adds four further checks (18 total). This original 40-job batch and its published snapshots remain unchanged; arrival/service-distribution and policy changes are still future work.

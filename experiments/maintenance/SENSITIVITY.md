@@ -7,12 +7,22 @@ This development evaluation extends the existing synthetic FCFS repair queue wit
 Python 3.11+ is required; verified locally on Python 3.12.16/Linux. From the repository root:
 
 ```bash
+python3 experiments/maintenance/demo_sensitivity.py
+```
+
+On Windows use `py experiments/maintenance/demo_sensitivity.py`. No packages, shell redirection or Unix `diff` are needed. The command recomputes all 270 scenarios, compares the entire parsed report with the committed result and independently checks its 40-job summaries and run traces against `batch_results.json`. It resolves files beside the script, so an absolute script path also works from another directory. Any mismatch exits nonzero without printing a success report.
+
+Expected output starts with `"checks_passed": true`, `"scenario_count": 270` and `"baseline_matches_batch": true`, followed by the two-technician results (mean waits 4.2980, 36.7290 and 139.8013 minutes) and paired load changes. [Complete compact walkthrough output](sensitivity_demo_results.json). This walkthrough does not validate factory assumptions or render a chart.
+
+For the full experiment output and exact-byte snapshot check on a Unix shell:
+
+```bash
 python3 experiments/maintenance/sensitivity.py > /tmp/maintenance-sensitivity.json
 diff -u experiments/maintenance/sensitivity_results.json /tmp/maintenance-sensitivity.json
 python3 -m unittest discover -s experiments/maintenance -v
 ```
 
-An empty diff and 14 passing tests are expected. CI runs these commands along with the original batch snapshot and seed-42 walkthrough. The simulation uses only the standard library. On Windows, use `py` and compare the parsed JSON objects instead of the Unix `diff` command.
+An empty diff and 18 passing tests are expected. CI runs both walkthroughs and both exact-byte experiment checks. The simulation and walkthroughs use only the standard library; the portable walkthrough compares parsed JSON, while CI also checks serialization bytes.
 
 For a smaller alternative experiment:
 
@@ -54,7 +64,7 @@ The existing bootstrap routine takes 2,000 resamples with seed `20261130`, inter
 
 ## Validation and limits
 
-Four new tests cover hand-calculated means and paired changes, workload reuse across capacities, unchanged 40-job outputs, nested generator draws, order invariance and invalid configurations. Together with the existing queue and bootstrap checks, all 14 tests pass. Both original snapshots and the seed-42 demo remain unchanged.
+Four sensitivity tests cover hand-calculated means and paired changes, workload reuse across capacities, unchanged 40-job outputs, nested generator draws, order invariance and invalid configurations. Four walkthrough checks add real CLI execution from another directory, rejection of a changed per-run value with unchanged aggregates, independent baseline drift and a nonzero CLI failure without false success output. Together with the existing queue and bootstrap checks, all 18 tests pass. Both original snapshots and the seed-42 demo remain unchanged.
 
 This is job-count sensitivity, not a change to the arrival-time or service-duration distributions. Fixed counts are not a Poisson failure process; nested samples are synthetic, not longitudinal factory measurements. No calibration, repeat failures, preventive maintenance, priorities, skills, travel, spares or technician heterogeneity is modeled. High loads produce waiting beyond shift end. These results are not a staffing recommendation or a completed planning application.
 

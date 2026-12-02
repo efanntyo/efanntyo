@@ -1,0 +1,139 @@
+{
+  "python": "3.12.16",
+  "platform": "Linux",
+  "patched_runtime": false,
+  "cases": [
+    {
+      "newline": "\r",
+      "strict": false,
+      "continuation": "empty",
+      "input": [
+        "a^\r",
+        "",
+        "b"
+      ],
+      "rows": [
+        [
+          "a\rb"
+        ]
+      ]
+    },
+    {
+      "newline": "\r",
+      "strict": false,
+      "continuation": "delimiter",
+      "input": [
+        "a^\r",
+        ",b",
+        "c,d"
+      ],
+      "rows": [
+        [
+          "a\r",
+          "b"
+        ],
+        [
+          "c",
+          "d"
+        ]
+      ]
+    },
+    {
+      "newline": "\r",
+      "strict": true,
+      "continuation": "empty",
+      "input": [
+        "a^\r",
+        "",
+        "b"
+      ],
+      "error": "unexpected end of data"
+    },
+    {
+      "newline": "\r",
+      "strict": true,
+      "continuation": "delimiter",
+      "input": [
+        "a^\r",
+        ",b",
+        "c,d"
+      ],
+      "rows": [
+        [
+          "a\r",
+          "b"
+        ],
+        [
+          "c",
+          "d"
+        ]
+      ]
+    },
+    {
+      "newline": "\n",
+      "strict": false,
+      "continuation": "empty",
+      "input": [
+        "a^\n",
+        "",
+        "b"
+      ],
+      "rows": [
+        [
+          "a\nb"
+        ]
+      ]
+    },
+    {
+      "newline": "\n",
+      "strict": false,
+      "continuation": "delimiter",
+      "input": [
+        "a^\n",
+        ",b",
+        "c,d"
+      ],
+      "rows": [
+        [
+          "a\n",
+          "b"
+        ],
+        [
+          "c",
+          "d"
+        ]
+      ]
+    },
+    {
+      "newline": "\n",
+      "strict": true,
+      "continuation": "empty",
+      "input": [
+        "a^\n",
+        "",
+        "b"
+      ],
+      "error": "unexpected end of data"
+    },
+    {
+      "newline": "\n",
+      "strict": true,
+      "continuation": "delimiter",
+      "input": [
+        "a^\n",
+        ",b",
+        "c,d"
+      ],
+      "rows": [
+        [
+          "a\n",
+          "b"
+        ],
+        [
+          "c",
+          "d"
+        ]
+      ]
+    }
+  ]
+}

@@ -154,6 +154,22 @@
       "priority_signal": "Same-day author reply confirms Linux 3.13/3.14 boundary; current argparse/stdlib triage and direct CLI testing relevance. Recent conversation, no Trending or star-growth claim.",
       "verification": "Read full thread and new author response; pinned v3.14.10 source commit and license. Extracted unchanged formatter method on Python3.12.16 with explicit compatibility shims: parts [-h]/[a]/[b], positional split1. Not a full3.14 interpreter run or patch claim. AI assistance disclosed; signed-in browser publication reloaded and comment API verified efanntyo author/time.",
       "evidence_path": "docs/community/reproductions/CPYTHON_162972_FOLLOWUP.md"
+    },
+    {
+      "comment_id": 7344731386,
+      "repository": "python/cpython",
+      "issue_or_pr_number": 162902,
+      "url": "https://github.com/python/cpython/pull/162902#issuecomment-7344731386",
+      "posted_at_utc": "2026-12-02T12:01:23Z",
+      "posted_at_wib": "2026-12-02T19:01:23+07:00",
+      "date_wib": "2026-12-02",
+      "topic": "CSV empty-continuation regression coverage before synthetic EOL state check",
+      "status": "published_verified",
+      "thread_created_at": "2026-12-01T01:09:35Z",
+      "checked_at_wib": "2026-12-02T19:02:00+07:00",
+      "priority_signal": "New Dec1 PR with two commits, awaiting-review status and 60 successful checks visible Dec2; directly relevant to Python data automation and regression testing. No Trending or star-growth claim.",
+      "verification": "Read issue162901 and full returned PR discussion/files/reviews; pinned head241c20c and base6a663aa. Original eight-case Python3.12.16/Linux probe checks CR/LF and strict modes for empty versus delimiter continuation. No PR build or patched-runtime claim. AI assistance disclosed; signed-in efanntyo browser reload and comment API verified author/time.",
+      "evidence_path": "docs/community/reproductions/CPYTHON_162902.md"
     }
   ],
   "pull_requests": [
