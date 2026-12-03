@@ -202,6 +202,38 @@
       "priority_signal": "New focused profiling/testing PR with one commit,53 successful checks and1skip observed. No prior comments/reviews; no Trending/star-growth claim.",
       "verification": "Read full issue/thread and relevant PR diff/reviews; ran original Python3.12.16/Linux controls. Main/PR builds untested, no patch-passing claim. AI assistance disclosed; browser reload and comment API verified efanntyo author/time.",
       "evidence_path": "docs/community/reproductions/cpython-163015-two-level.py"
+    },
+    {
+      "comment_id": 7369387527,
+      "repository": "python/cpython",
+      "issue_or_pr_number": 163005,
+      "url": "https://github.com/python/cpython/pull/163005#issuecomment-7369387527",
+      "posted_at_utc": "2026-12-03T06:02:26Z",
+      "posted_at_wib": "2026-12-03T13:02:26+07:00",
+      "date_wib": "2026-12-03",
+      "topic": "Quiet/verbose mixed-order interaction in pinned unittest parser methods",
+      "status": "published_verified",
+      "thread_created_at": "2026-12-02T12:00:29Z",
+      "checked_at_wib": "2026-12-03T13:04:00+07:00",
+      "priority_signal": "New Dec2 testing PR, one commit,53 checks successful/1skipped and awaiting review. No prior discussion; no Trending/star-growth claim.",
+      "verification": "Read full issue/PR patch and returned comments/reviews. Original Python3.12.16/Linux controls executed; unittest uses hash-checked exact pinned methods with host argparse. No full main/PR build or patch-passing claim. AI assistance disclosed, verified browser reload and comment API author/time.",
+      "evidence_path": "docs/community/reproductions/cpython-163005-order.py"
+    },
+    {
+      "comment_id": 7369409558,
+      "repository": "python/cpython",
+      "issue_or_pr_number": 163052,
+      "url": "https://github.com/python/cpython/pull/163052#issuecomment-7369409558",
+      "posted_at_utc": "2026-12-03T06:03:35Z",
+      "posted_at_wib": "2026-12-03T13:03:35+07:00",
+      "date_wib": "2026-12-03",
+      "topic": "Constructor-time trailing empty ShareableList and attached-view controls",
+      "status": "published_verified",
+      "thread_created_at": "2026-12-03T02:39:24Z",
+      "checked_at_wib": "2026-12-03T13:04:00+07:00",
+      "priority_signal": "Same-day shared-memory PR with four commits and53successful/1skipped checks. Direct Python automation/testing relevance; no Trending/star-growth claim.",
+      "verification": "Read full issue/PR patch and returned comments/reviews. Original Python3.12.16/Linux controls executed; unittest uses hash-checked exact pinned methods with host argparse. No full main/PR build or patch-passing claim. AI assistance disclosed, verified browser reload and comment API author/time.",
+      "evidence_path": "docs/community/reproductions/cpython-163052-trailing.py"
     }
   ],
   "pull_requests": [

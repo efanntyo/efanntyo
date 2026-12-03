@@ -3,7 +3,7 @@
 ## Priority order
 
 1. Gymflex: strict TypeScript implementations, shared store contracts, optional SQLite transactions, two-process capacity tests, retryable busy-error recovery and a one-command SQLite restart walkthrough are implemented. Optional pre-provisioned member auth and atomic cancellation ownership are now implemented. Next: credential lifecycle/identity-provider adapter and migrations beyond schema version 1; keep memory and persistent demos reproducible.
-2. LMS: labeled 16-case development evaluation with recall@k and unknown-query analysis is implemented. Next: independently judged held-out questions, a pinned embedding comparison and a service adapter.
+2. LMS: labeled 16-case development evaluation with recall@k and unknown-query analysis, plus a read-only localhost HTTP adapter and real-process demo, are implemented. Next: independently judged held-out questions, a pinned embedding comparison and an authenticated Laravel consumer; no Laravel application is currently published.
 3. Maintenance: 30-seed paired runs, bootstrap mean-wait intervals and reproducible charts are implemented, including 20/40/60-job sensitivity (270 scenarios). Next: arrival-time/service-duration distribution sensitivity and an explicit preventive/reactive or priority policy comparison.
 4. Expand one existing mobile/admin repository only after its backend contract and user workflow are defined.
 5. Add a reproducible computer-vision research demo using a redistributable dataset after dataset rights and evaluation protocol are verified.
