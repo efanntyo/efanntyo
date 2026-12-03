@@ -232,8 +232,24 @@
       "thread_created_at": "2026-12-03T02:39:24Z",
       "checked_at_wib": "2026-12-03T13:04:00+07:00",
       "priority_signal": "Same-day shared-memory PR with four commits and53successful/1skipped checks. Direct Python automation/testing relevance; no Trending/star-growth claim.",
-      "verification": "Read full issue/PR patch and returned comments/reviews. Original Python3.12.16/Linux controls executed; unittest uses hash-checked exact pinned methods with host argparse. No full main/PR build or patch-passing claim. AI assistance disclosed, verified browser reload and comment API author/time.",
+      "verification": "Read full issue/PR patch and returned comments/reviews. Original Python3.12.16/Linux constructor-time trailing-empty controls verify mutation, format metadata and attached-by-name views with cleanup. No 3.16/main/PR build or patch-passing claim. AI assistance disclosed; browser reload and comment API verified efanntyo author/time.",
       "evidence_path": "docs/community/reproductions/cpython-163052-trailing.py"
+    },
+    {
+      "comment_id": 7377726890,
+      "repository": "python/cpython",
+      "issue_or_pr_number": 163065,
+      "url": "https://github.com/python/cpython/pull/163065#issuecomment-7377726890",
+      "posted_at_utc": "2026-12-03T12:09:50Z",
+      "posted_at_wib": "2026-12-03T19:09:50+07:00",
+      "date_wib": "2026-12-03",
+      "topic": "Preserve user-generator AttributeError identity around the new reuse catch",
+      "status": "published_verified",
+      "thread_created_at": "2026-12-03T09:02:09Z",
+      "checked_at_wib": "2026-12-03T19:10:00+07:00",
+      "priority_signal": "Same-day focused contextlib PR with one commit, awaiting-review status and53successful/1skipped checks; directly relevant to Python automation/regression tests. No Trending/star-growth claim.",
+      "verification": "Full issue/PR patch/discussion/reviews read and AttributeError mentions checked in both full test modules. Four sync/async user-error identity controls pass on installed Python3.12.16/Linux and with hash-checked exact entry-method substitution. Full PR/main build untested. AI assistance disclosed; browser reload and comment API verify efanntyo author/time.",
+      "evidence_path": "docs/community/reproductions/CPYTHON_163065.md"
     }
   ],
   "pull_requests": [
