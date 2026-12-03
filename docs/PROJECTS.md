@@ -1,11 +1,11 @@
 # Repository index
 
-Inventory audited: 2 December 2026; see the dated review for commit-specific checks. Status describes published contents, not historical client delivery.
+Inventory audited: 3 December 2026; see the dated review for commit-specific checks. Status describes published contents, not historical client delivery.
 
 | Repository | Current status |
 | --- | --- |
 | [LMS-laravel-](https://github.com/efanntyo/LMS-laravel-) | Working demo + 10 tests; 16-case synthetic recall/abstention evaluation |
-| [gymflex-server-](https://github.com/efanntyo/gymflex-server-) | Strict TypeScript + SQLite + optional member-token auth; 14 runtime tests and three walkthroughs |
+| [gymflex-server-](https://github.com/efanntyo/gymflex-server-) | Strict TypeScript + SQLite + optional member-token auth; database setup guard, 16 runtime tests and three walkthroughs |
 | [gymfelx-Mobile-](https://github.com/efanntyo/gymfelx-Mobile-) | Planning; no application source |
 | [gymflex-admin-panel-](https://github.com/efanntyo/gymflex-admin-panel-) | Planning; no application source |
 | [gymflex-localadminpanel-](https://github.com/efanntyo/gymflex-localadminpanel-) | Planning; no application source |

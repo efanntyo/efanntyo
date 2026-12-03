@@ -1,0 +1,162 @@
+[
+  {
+    "name": "LMS-laravel-",
+    "description": "LMS Retrieval Lab: offline Python BM25 lesson search with source citations, input validation and regression tests. Laravel application source remains unpublished.",
+    "topics": [
+      "bm25",
+      "information-retrieval",
+      "python"
+    ],
+    "fork": false,
+    "default_branch": "main",
+    "workflow_runs": [
+      {
+        "id": 46363264526,
+        "head": "878a0ac836d439eeb6f5d74e6ebc4e0425759b64",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/efanntyo/LMS-laravel-/actions/runs/46363264526"
+      }
+    ]
+  },
+  {
+    "name": "gymflex-server-",
+    "description": "Gymflex API Lab: runnable Node.js booking API with request validation, capacity limits and concurrent regression tests. Synthetic portfolio demo.",
+    "topics": [
+      "nodejs",
+      "rest-api",
+      "software-testing"
+    ],
+    "fork": false,
+    "default_branch": "main",
+    "workflow_runs": [
+      {
+        "id": 46784170924,
+        "head": "055fde9256786ce825ab1826679daaf8e0eed4aa",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/efanntyo/gymflex-server-/actions/runs/46784170924"
+      }
+    ]
+  },
+  {
+    "name": "gymfelx-Mobile-",
+    "description": "Gymflex Mobile: planned class discovery and booking interface. Planning documentation only; application source is not yet published.",
+    "topics": [
+      "project-planning"
+    ],
+    "fork": false,
+    "default_branch": "main",
+    "workflow_runs": []
+  },
+  {
+    "name": "gymflex-admin-panel-",
+    "description": "Gymflex Admin Panel: planned class, capacity and booking administration. Planning documentation only; application source is not yet published.",
+    "topics": [
+      "project-planning"
+    ],
+    "fork": false,
+    "default_branch": "main",
+    "workflow_runs": []
+  },
+  {
+    "name": "gymflex-localadminpanel-",
+    "description": "Gymflex Local Admin Panel: planned branch attendance and capacity workflows. Planning documentation only; application source is not yet published.",
+    "topics": [
+      "project-planning"
+    ],
+    "fork": false,
+    "default_branch": "main",
+    "workflow_runs": []
+  },
+  {
+    "name": "Videbuck-mobile-",
+    "description": "Videbuck Mobile: planned video-content mobile client. Planning documentation only; application source is not yet published.",
+    "topics": [
+      "project-planning"
+    ],
+    "fork": false,
+    "default_branch": "main",
+    "workflow_runs": []
+  },
+  {
+    "name": "videbucks-admin-",
+    "description": "Videbucks Administration: planned content and account management interface. Planning documentation only; application source is not yet published.",
+    "topics": [
+      "project-planning"
+    ],
+    "fork": false,
+    "default_branch": "main",
+    "workflow_runs": []
+  },
+  {
+    "name": "videbucks-server-",
+    "description": "Videbucks Backend: planned content metadata and account API. Planning documentation only; application source is not yet published.",
+    "topics": [
+      "project-planning"
+    ],
+    "fork": false,
+    "default_branch": "main",
+    "workflow_runs": []
+  },
+  {
+    "name": "videbuck-web-",
+    "description": "Videbuck Web: planned browser interface for video-content discovery. Planning documentation only; application source is not yet published.",
+    "topics": [
+      "project-planning"
+    ],
+    "fork": false,
+    "default_branch": "main",
+    "workflow_runs": []
+  },
+  {
+    "name": "Laundry-flutter-",
+    "description": "Laundry Flutter: planned order intake and laundry-status mobile workflow. Planning documentation only; application source is not yet published.",
+    "topics": [
+      "project-planning"
+    ],
+    "fork": false,
+    "default_branch": "main",
+    "workflow_runs": []
+  },
+  {
+    "name": "PHP-PDF-processing-",
+    "description": "PHP PDF Processing: planned input-validation and document-generation tools. Planning documentation only; application source is not yet published.",
+    "topics": [
+      "project-planning"
+    ],
+    "fork": false,
+    "default_branch": "main",
+    "workflow_runs": []
+  },
+  {
+    "name": "efanntyo",
+    "description": "Software development and applied AI portfolio with selected client engagements, technical background and professional links.",
+    "topics": [
+      "applied-ai",
+      "automation",
+      "portfolio",
+      "python",
+      "software-development"
+    ],
+    "fork": false,
+    "default_branch": "main",
+    "workflow_runs": [
+      {
+        "id": 46877502401,
+        "head": "8140eedf148fc68f2eaf9dfe7f70f3559f705afb",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/efanntyo/efanntyo/actions/runs/46877502401"
+      }
+    ]
+  },
+  {
+    "name": "rank_bm25",
+    "description": "Contribution fork of dorianbrown/rank_bm25 for documentation examples and regression verification.",
+    "topics": [],
+    "fork": true,
+    "default_branch": "master",
+    "workflow_runs": []
+  }
+]

@@ -170,6 +170,38 @@
       "priority_signal": "New Dec1 PR with two commits, awaiting-review status and 60 successful checks visible Dec2; directly relevant to Python data automation and regression testing. No Trending or star-growth claim.",
       "verification": "Read issue162901 and full returned PR discussion/files/reviews; pinned head241c20c and base6a663aa. Original eight-case Python3.12.16/Linux probe checks CR/LF and strict modes for empty versus delimiter continuation. No PR build or patched-runtime claim. AI assistance disclosed; signed-in efanntyo browser reload and comment API verified author/time.",
       "evidence_path": "docs/community/reproductions/CPYTHON_162902.md"
+    },
+    {
+      "comment_id": 7363851802,
+      "repository": "python/cpython",
+      "issue_or_pr_number": 163030,
+      "url": "https://github.com/python/cpython/issues/163030#issuecomment-7363851802",
+      "posted_at_utc": "2026-12-03T01:00:58Z",
+      "posted_at_wib": "2026-12-03T08:00:58+07:00",
+      "date_wib": "2026-12-03",
+      "topic": "Correlation NaN-preserving regression controls",
+      "status": "published_verified",
+      "thread_created_at": "2026-12-02T18:53:38Z",
+      "checked_at_wib": "2026-12-03T08:03:00+07:00",
+      "priority_signal": "Same-day author reply at07:48 WIB and recent contributor/member participation; numerical simulation/evaluation relevance. No Trending/star-growth claim.",
+      "verification": "Read full issue/thread and relevant PR diff/reviews; ran original Python3.12.16/Linux controls. Main/PR builds untested, no patch-passing claim. AI assistance disclosed; browser reload and comment API verified efanntyo author/time.",
+      "evidence_path": "docs/community/reproductions/cpython-163030-nan.py"
+    },
+    {
+      "comment_id": 7363870992,
+      "repository": "python/cpython",
+      "issue_or_pr_number": 163015,
+      "url": "https://github.com/python/cpython/pull/163015#issuecomment-7363870992",
+      "posted_at_utc": "2026-12-03T01:01:55Z",
+      "posted_at_wib": "2026-12-03T08:01:55+07:00",
+      "date_wib": "2026-12-03",
+      "topic": "Two-level caller/target collisions in profiling summaries",
+      "status": "published_verified",
+      "thread_created_at": "2026-12-02T15:15:17Z",
+      "checked_at_wib": "2026-12-03T08:03:00+07:00",
+      "priority_signal": "New focused profiling/testing PR with one commit,53 successful checks and1skip observed. No prior comments/reviews; no Trending/star-growth claim.",
+      "verification": "Read full issue/thread and relevant PR diff/reviews; ran original Python3.12.16/Linux controls. Main/PR builds untested, no patch-passing claim. AI assistance disclosed; browser reload and comment API verified efanntyo author/time.",
+      "evidence_path": "docs/community/reproductions/cpython-163015-two-level.py"
     }
   ],
   "pull_requests": [
@@ -180,7 +212,7 @@
       "head": "efanntyo:docs/persist-tokenized-corpus",
       "state": "open",
       "merged": false,
-      "status_verified_date_wib": "2026-12-02",
+      "status_verified_date_wib": "2026-12-03",
       "validation": "Complete README example executed on Python 3.12.14 and NumPy 2.3.5; allclose passed and doc-2 was returned."
     }
   ],

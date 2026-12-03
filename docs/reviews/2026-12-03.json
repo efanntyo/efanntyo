@@ -1,0 +1,206 @@
+[
+  {
+    "repository": "https://github.com/efanntyo/efanntyo",
+    "head": "8140eedf148fc68f2eaf9dfe7f70f3559f705afb",
+    "broken_readme_links": [],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "license_paths": [
+      "LICENSE"
+    ],
+    "source_paths": [
+      "docs/community/reproductions/bm25-64-buffer-boundary.py",
+      "docs/community/reproductions/cpython-162757-rotator.py",
+      "docs/community/reproductions/cpython-162902-csv.py",
+      "docs/community/reproductions/cpython-162972-argparse.py",
+      "docs/community/reproductions/cpython-162972-formatter314.py",
+      "experiments/maintenance/batch.py",
+      "experiments/maintenance/demo.py",
+      "experiments/maintenance/demo_sensitivity.py",
+      "experiments/maintenance/plot_batch.py",
+      "experiments/maintenance/plot_sensitivity.py",
+      "experiments/maintenance/render_results.py",
+      "experiments/maintenance/sensitivity.py",
+      "experiments/maintenance/simulate.py",
+      "experiments/maintenance/test_batch.py",
+      "experiments/maintenance/test_demo_sensitivity.py",
+      "experiments/maintenance/test_sensitivity.py",
+      "experiments/maintenance/test_simulate.py"
+    ],
+    "setup_commands": []
+  },
+  {
+    "repository": "https://github.com/efanntyo/gymflex-server-",
+    "head": "055fde9256786ce825ab1826679daaf8e0eed4aa",
+    "broken_readme_links": [],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "license_paths": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.md"
+    ],
+    "source_paths": [
+      "scripts/demo-auth.mjs",
+      "scripts/demo-sqlite.mjs",
+      "scripts/demo.mjs",
+      "src/auth.mts",
+      "src/contracts.ts",
+      "src/server.mjs",
+      "src/server.mts",
+      "src/sqlite-store.mjs",
+      "src/sqlite-store.mts",
+      "test/api.test.mjs",
+      "test/auth.test.mjs",
+      "test/sqlite.test.mjs",
+      "type-tests/store-contract.mts"
+    ],
+    "setup_commands": [
+      "git clone https://github.com/efanntyo/gymflex-server-.git gymflex-api-lab",
+      "npm run demo",
+      "npm ci",
+      "npm run typecheck",
+      "npm test",
+      "npm start",
+      "npm run demo:sqlite",
+      "GYMFLEX_DB=./bookings.sqlite npm start"
+    ]
+  },
+  {
+    "repository": "https://github.com/efanntyo/LMS-laravel-",
+    "head": "878a0ac836d439eeb6f5d74e6ebc4e0425759b64",
+    "broken_readme_links": [],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "license_paths": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.md",
+      "vendor/LICENSE.rank_bm25"
+    ],
+    "source_paths": [
+      "demo.py",
+      "evaluate.py",
+      "search.py",
+      "test_evaluate.py",
+      "test_search.py",
+      "vendor/__init__.py",
+      "vendor/rank_bm25.py"
+    ],
+    "setup_commands": [
+      "git clone https://github.com/efanntyo/LMS-laravel-.git lms-retrieval-lab",
+      "python3 -m venv .venv",
+      "python -m venv .venv",
+      "python -m pip install -r requirements.txt",
+      "python search.py \"HTTP 409 capacity\"",
+      "python -m unittest -v",
+      "python evaluate.py",
+      "python evaluate.py --k 1 2 3"
+    ]
+  },
+  {
+    "repository": "https://github.com/efanntyo/Laundry-flutter-",
+    "head": "6f13398648dcf0f87adc49f251071d575c081b79",
+    "broken_readme_links": [],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "license_paths": [],
+    "source_paths": [],
+    "setup_commands": []
+  },
+  {
+    "repository": "https://github.com/efanntyo/PHP-PDF-processing-",
+    "head": "0f802ecf408648c51a03169ec169037ddf517e05",
+    "broken_readme_links": [],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "license_paths": [],
+    "source_paths": [],
+    "setup_commands": []
+  },
+  {
+    "repository": "https://github.com/efanntyo/Videbuck-mobile-",
+    "head": "ebc44697fb8410df8cffc35f0320088576da167f",
+    "broken_readme_links": [],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "license_paths": [],
+    "source_paths": [],
+    "setup_commands": []
+  },
+  {
+    "repository": "https://github.com/efanntyo/gymfelx-Mobile-",
+    "head": "32451c03b96343e880824178ca44dd954f074fe3",
+    "broken_readme_links": [],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "license_paths": [],
+    "source_paths": [],
+    "setup_commands": []
+  },
+  {
+    "repository": "https://github.com/efanntyo/gymflex-admin-panel-",
+    "head": "a1e9db5a6812f9ad0e680ed2ce31acce7505f4da",
+    "broken_readme_links": [],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "license_paths": [],
+    "source_paths": [],
+    "setup_commands": []
+  },
+  {
+    "repository": "https://github.com/efanntyo/gymflex-localadminpanel-",
+    "head": "b4f6e6a777584546b270c18ba3f9665037b67d0b",
+    "broken_readme_links": [],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "license_paths": [],
+    "source_paths": [],
+    "setup_commands": []
+  },
+  {
+    "repository": "https://github.com/efanntyo/rank_bm25",
+    "head": "47aa3ddf8dc1ebeb7ef4e65f2b4536af44594099",
+    "broken_readme_links": [],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "license_paths": [
+      "LICENSE"
+    ],
+    "source_paths": [
+      "rank_bm25.py",
+      "setup.py",
+      "tests/test_loading.py",
+      "version.py"
+    ],
+    "setup_commands": []
+  },
+  {
+    "repository": "https://github.com/efanntyo/videbuck-web-",
+    "head": "1897cc82206407123687cc81dc5658326c26eb80",
+    "broken_readme_links": [],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "license_paths": [],
+    "source_paths": [],
+    "setup_commands": []
+  },
+  {
+    "repository": "https://github.com/efanntyo/videbucks-admin-",
+    "head": "a32decf2bfd38dc2bf632054730608b2c9a1da62",
+    "broken_readme_links": [],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "license_paths": [],
+    "source_paths": [],
+    "setup_commands": []
+  },
+  {
+    "repository": "https://github.com/efanntyo/videbucks-server-",
+    "head": "a5afb70cd9e782cf04678eb1734df7a121dea172",
+    "broken_readme_links": [],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "license_paths": [],
+    "source_paths": [],
+    "setup_commands": []
+  }
+]
