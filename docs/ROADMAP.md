@@ -23,3 +23,26 @@ New community topics must have a verified original creation date within the past
 ## Measurement
 
 Record dated, observable follower counts and repository engagement only when accessible. Compare substantive contributions and working-project adoption over time. Do not infer traffic or guarantee follower growth.
+
+## Delivery cycle (effective 5 December 2026, Asia/Jakarta)
+
+Continue the existing daily implementation sessions. Review outcomes every three days, starting 8 December, and use each review to select and execute the next highest-value change. Develop one new runnable repository per week, with the first delivery target on 12 December. A new repository must contain working code, a reproducible quickstart, representative sample input/output, meaningful tests, CI and clear limitations before it is described as delivered.
+
+The new-project track runs alongside maintenance of the three existing showcases. A deadline missed because of failed validation or blocked access remains visibly pending; an empty skeleton or a contribution fork does not count as a new showcase.
+
+### First delivery candidate
+
+**Python Data Quality Lab**: a deterministic CSV validation and normalization CLI for synthetic industrial maintenance or inventory exports. Demonstrate schema checks, missing/duplicate records, numeric/date validation, a machine-readable error report and a repeatable clean/reject workflow. Keep raw input unchanged, make correction rules explicit and include malformed-input tests. This is proposed new portfolio work, not a historical client delivery and not a verified trending project.
+
+Evaluate later candidates against actual current signals from primary sources, portfolio relevance, a concrete user problem, differentiation from existing labs and a feasible runnable milestone. Record source URLs and observation dates; historical star totals alone do not establish a trend. Possible subsequent areas are retrieval evaluation, backend integrations and computer vision, subject to that evaluation and dataset/source rights.
+
+### Review baseline and decision rules
+
+Inventory checked on 5 December: 12 portfolio repositories (three runnable showcases, nine planning repositories), plus one upstream contribution fork. The latest returned Actions runs for [Gymflex](https://github.com/efanntyo/gymflex-server-/actions/runs/47008494307), [LMS](https://github.com/efanntyo/LMS-laravel-/actions/runs/47103195313) and [maintenance/profile](https://github.com/efanntyo/efanntyo/actions/runs/47331579542) concluded successfully. These are recorded CI results, not a fresh local test run or proof that every later commit is tested.
+
+At each review:
+- Compare the latest code/CI, runnable demos, evaluation quality, setup friction and observed adoption with the previous dated snapshot.
+- Fix reproduced defects or failing checks first; then improve a weak showcase or advance the weekly delivery.
+- Measure engagement only when available and keep missing data explicit. Judge usefulness and technical evidence rather than commit volume.
+- Record the finding, chosen action, actual changes, validation, commit/repository URLs and the next decision in a dated review under `docs/reviews/`.
+- Read current remote state before editing, coordinate through this roadmap and the activity log, and preserve concurrent changes.
