@@ -26,7 +26,7 @@ Record dated, observable follower counts and repository engagement only when acc
 
 ## Delivery cycle (effective 5 December 2026, Asia/Jakarta)
 
-Continue the existing daily implementation sessions. Review outcomes every three days, starting 8 December, and use each review to select and execute the next highest-value change. Develop one new runnable repository per week, The first new repository was delivered on 5 December; the next weekly delivery target is 12 December. A new repository must contain working code, a reproducible quickstart, representative sample input/output, meaningful tests, CI and clear limitations before it is described as delivered.
+Continue the existing daily implementation sessions. Review outcomes every three days, starting 8 December, and use each review to select and execute the next highest-value change. Develop one new runnable repository per week. The first new repository was delivered on 5 December; the next weekly delivery target is 12 December. A new repository must contain working code, a reproducible quickstart, representative sample input/output, meaningful tests, CI and clear limitations before it is described as delivered.
 
 The new-project track runs alongside maintenance of the three existing showcases. A deadline missed because of failed validation or blocked access remains visibly pending; an empty skeleton or a contribution fork does not count as a new showcase.
 
