@@ -4,6 +4,8 @@ Compare one, two and three technicians using identical synthetic failure arrival
 
 ![Synthetic maintenance queue comparison](comparison.svg)
 
+[Reviewer walkthrough: setup, result interpretation and safe failure checks](VERIFYING_RESULTS.md).
+
 ## Try and verify
 
 ```bash
