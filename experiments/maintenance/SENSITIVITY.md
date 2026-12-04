@@ -22,7 +22,7 @@ diff -u experiments/maintenance/sensitivity_results.json /tmp/maintenance-sensit
 python3 -m unittest discover -s experiments/maintenance -v
 ```
 
-An empty diff and 18 passing tests are expected. CI runs both walkthroughs and both exact-byte experiment checks. The simulation and walkthroughs use only the standard library; the portable walkthrough compares parsed JSON, while CI also checks serialization bytes.
+An empty diff and 22 passing tests are expected. CI runs both walkthroughs and both exact-byte experiment checks. The simulation and walkthroughs use only the standard library; the portable walkthrough compares parsed JSON, while CI also checks serialization bytes.
 
 For a smaller alternative experiment:
 
@@ -64,7 +64,7 @@ The existing bootstrap routine takes 2,000 resamples with seed `20261130`, inter
 
 ## Validation and limits
 
-Four sensitivity tests cover hand-calculated means and paired changes, workload reuse across capacities, unchanged 40-job outputs, nested generator draws, order invariance and invalid configurations. Four walkthrough checks add real CLI execution from another directory, rejection of a changed per-run value with unchanged aggregates, independent baseline drift and a nonzero CLI failure without false success output. Together with the existing queue and bootstrap checks, all 18 tests pass. Both original snapshots and the seed-42 demo remain unchanged.
+Four sensitivity tests cover hand-calculated means and paired changes, workload reuse across capacities, unchanged 40-job outputs, nested generator draws, order invariance and invalid configurations. Four walkthrough checks add real CLI execution from another directory, rejection of a changed per-run value with unchanged aggregates, independent baseline drift and a nonzero CLI failure without false success output. Together with the existing queue and bootstrap checks, all 22 tests pass. Both original snapshots and the seed-42 demo remain unchanged.
 
 This is job-count sensitivity, not a change to the arrival-time or service-duration distributions. Fixed counts are not a Poisson failure process; nested samples are synthetic, not longitudinal factory measurements. No calibration, repeat failures, preventive maintenance, priorities, skills, travel, spares or technician heterogeneity is modeled. High loads produce waiting beyond shift end. These results are not a staffing recommendation or a completed planning application.
 
@@ -78,3 +78,5 @@ python3 experiments/maintenance/plot_sensitivity.py
 ```
 
 Matplotlib is pinned to 3.10.8. The renderer reads committed JSON and writes the SVG beside the script plus a temporary PNG preview. Plotting is separate from the dependency-free simulation and CI snapshot path. Next work is explicit arrival/service-distribution sensitivity or a paired priority-policy experiment. No release tag is attached to this development milestone.
+
+The separate [4 December repair-duration evaluation](SERVICE_VARIABILITY.md) now compares uniform, constant and two-point service while preserving this original experiment. The full maintenance suite has 22 tests; arrival-process and policy comparisons remain future work.

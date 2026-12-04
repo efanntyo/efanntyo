@@ -250,6 +250,38 @@
       "priority_signal": "Same-day focused contextlib PR with one commit, awaiting-review status and53successful/1skipped checks; directly relevant to Python automation/regression tests. No Trending/star-growth claim.",
       "verification": "Full issue/PR patch/discussion/reviews read and AttributeError mentions checked in both full test modules. Four sync/async user-error identity controls pass on installed Python3.12.16/Linux and with hash-checked exact entry-method substitution. Full PR/main build untested. AI assistance disclosed; browser reload and comment API verify efanntyo author/time.",
       "evidence_path": "docs/community/reproductions/CPYTHON_163065.md"
+    },
+    {
+      "comment_id": 7397481931,
+      "repository": "python/cpython",
+      "issue_or_pr_number": 163111,
+      "url": "https://github.com/python/cpython/pull/163111#issuecomment-7397481931",
+      "posted_at_utc": "2026-12-04T01:06:26Z",
+      "posted_at_wib": "2026-12-04T08:06:26+07:00",
+      "date_wib": "2026-12-04",
+      "topic": "Redirect close-before-target failure and downstream exception identity",
+      "status": "published_verified",
+      "thread_created_at": "2026-12-03T20:54:21Z",
+      "checked_at_wib": "2026-12-04T08:08:00+07:00",
+      "priority_signal": "Recent Dec3 HTTP-client PR, active checks and CLA-bot discussion; one required check failing, not all-green. Relevant to transport/cleanup tests; no Trending/star-growth claim.",
+      "verification": "Read full issue/PR patch/comments/reviews and AI guidance. Hash-checked exact redirect method on Python3.12.16 preserves downstream OSError and closes unread body; host control fails at body EOFError. Method-level/no-network only, not full PR/main build. AI disclosed; browser reload/API author and time verified.",
+      "evidence_path": "docs/community/reproductions/cpython-163111-close-order.py"
+    },
+    {
+      "comment_id": 7397495633,
+      "repository": "python/cpython",
+      "issue_or_pr_number": 163095,
+      "url": "https://github.com/python/cpython/pull/163095#issuecomment-7397495633",
+      "posted_at_utc": "2026-12-04T01:07:14Z",
+      "posted_at_wib": "2026-12-04T08:07:14+07:00",
+      "date_wib": "2026-12-04",
+      "topic": "Restore nonzero doctest defaults after UnexpectedException",
+      "status": "published_verified",
+      "thread_created_at": "2026-12-03T14:51:58Z",
+      "checked_at_wib": "2026-12-04T08:08:00+07:00",
+      "priority_signal": "Recent testing PR with Dec3 substantive writer-callback discussion; current checks include failures. Distinct inverse-flag/exception route, no Trending/star-growth claim.",
+      "verification": "Read full issue/PR patch and prior writer-callback comment; installed Python3.12.16 UnexpectedException clears ELLIPSIS8 to0 and causes the next expected match to fail. No PR/main execution claim. AI disclosed; browser reload/API author and time verified.",
+      "evidence_path": "docs/community/reproductions/cpython-163095-nonzero-flags.py"
     }
   ],
   "pull_requests": [
@@ -260,7 +292,7 @@
       "head": "efanntyo:docs/persist-tokenized-corpus",
       "state": "open",
       "merged": false,
-      "status_verified_date_wib": "2026-12-03",
+      "status_verified_date_wib": "2026-12-04",
       "validation": "Complete README example executed on Python 3.12.14 and NumPy 2.3.5; allclose passed and doc-2 was returned."
     }
   ],
@@ -273,6 +305,18 @@
       "draft_path": "docs/community/drafts/node-67353.md",
       "evidence_path": "docs/community/reproductions/node-67353.cjs",
       "checked_at_wib": "2026-12-01T13:10:36+07:00"
+    }
+  ],
+  "feedback": [
+    {
+      "repository": "python/cpython",
+      "issue_or_pr_number": 163065,
+      "url": "https://github.com/python/cpython/pull/163065#issuecomment-7378086964",
+      "author": "aliysnm",
+      "posted_at_utc": "2026-12-03T12:21:36Z",
+      "verified_date_wib": "2026-12-04",
+      "source_comment_id": 7377726890,
+      "summary": "PR author acknowledged the sentinel suggestion and added sync/async AttributeError identity tests; inspected current diff at7c159f3a277657a92523feaec3f3b4d9f714bcfd. Author reports mutant check, not independently rerun here. PR open/unmerged; not an efanntyo-authored merged PR."
     }
   ]
 }

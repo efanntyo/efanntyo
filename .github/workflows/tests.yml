@@ -21,3 +21,7 @@ jobs:
         run: |
           python experiments/maintenance/sensitivity.py > /tmp/maintenance-sensitivity.json
           diff -u experiments/maintenance/sensitivity_results.json /tmp/maintenance-sensitivity.json
+      - name: Reproduce repair-duration sensitivity
+        run: |
+          python experiments/maintenance/service_variability.py > /tmp/maintenance-service-models.json
+          diff -u experiments/maintenance/service_variability_results.json /tmp/maintenance-service-models.json
