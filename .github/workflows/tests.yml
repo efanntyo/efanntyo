@@ -13,6 +13,7 @@ jobs:
       - run: python -m unittest discover -s experiments/maintenance -v
       - run: python experiments/maintenance/demo.py
       - run: python experiments/maintenance/demo_sensitivity.py
+      - run: python experiments/maintenance/demo_service_variability.py
       - name: Reproduce multi-seed results
         run: |
           python experiments/maintenance/batch.py > /tmp/maintenance-batch.json

@@ -30,7 +30,7 @@ Open each project for its clone/setup instructions, a self-checking walkthrough 
 
 The maintenance lab also includes a [270-scenario workload evaluation](experiments/maintenance/SENSITIVITY.md) with a chart and a one-command verification walkthrough: `python3 experiments/maintenance/demo_sensitivity.py`.
 
-A separate [repair-duration evaluation](experiments/maintenance/SERVICE_VARIABILITY.md) compares three equal-mean service models using paired workloads, realized repair totals and uncertainty intervals.
+A separate [repair-duration evaluation](experiments/maintenance/SERVICE_VARIABILITY.md) compares three equal-mean service models using paired workloads, realized repair totals and uncertainty intervals. Verify it with `python3 experiments/maintenance/demo_service_variability.py`.
 
 These are new portfolio demonstrations using synthetic data. [Full repository index](docs/PROJECTS.md) · [Development roadmap](docs/ROADMAP.md) · [Source and contribution policy](CONTRIBUTING.md) · [Community contributions](docs/COMMUNITY.md)
 

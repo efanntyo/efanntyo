@@ -2,7 +2,19 @@
 
 This new portfolio evaluation compares repair-duration distributions while retaining the existing 40 uniformly timed arrivals, FCFS queue and technician accounting. Efanntyo added the paired runner, tests, complete results and chart. No upstream simulation engine, client code or factory data is used. It is a development experiment, not a complete planning application.
 
-## Reproduce
+## Try and verify
+
+After cloning this repository, run from its root:
+
+```bash
+python3 experiments/maintenance/demo_service_variability.py
+```
+
+Windows: `py experiments/maintenance/demo_service_variability.py`. Python 3.11+, no installation or plotting dependency required. An absolute script path also works from another directory. The walkthrough recomputes all 270 scenarios, compares the full parsed report (including every trace and realized service total) with the committed snapshot, and independently compares the uniform summaries/scenarios against the earlier batch. Only then does it print `checks_passed: true`, `uniform_matches_batch: true`, the three realized-work summaries and compact two-technician results. [Exact expected output](service_variability_demo_results.json).
+
+A mismatch, missing file or malformed JSON exits nonzero without success output. This verifies reproducibility of the committed experiment, not the real-world validity of its assumptions. Four walkthrough regressions cover another working directory, per-run drift despite unchanged aggregates, independent baseline drift and a real failing CLI invocation.
+
+## Full report and tests
 
 Python 3.11+, standard library only. From the repository root:
 
@@ -12,7 +24,7 @@ diff -u experiments/maintenance/service_variability_results.json /tmp/service-mo
 python3 -m unittest discover -s experiments/maintenance -v
 ```
 
-Expect an empty diff and **22 passing tests**. On Windows use `py`; the script emits JSON, while `diff` is a Unix comparison command. The output contains configuration, realized service totals, nine summary rows, six paired changes and 90 seed/model records with three capacities each: **270 scenarios**. [Full generated output](service_variability_results.json). A smaller alternative is `python3 experiments/maintenance/service_variability.py --seeds 10 11 12 --technicians 2 3 --resamples 500`. At least two distinct nonnegative integer seeds, distinct positive capacities and 100 resamples are required.
+Expect an empty diff and **26 passing tests**. On Windows use `py`; the script emits JSON, while `diff` is a Unix comparison command. The walkthrough above performs the complete parsed comparison portably. The output contains configuration, realized service totals, nine summary rows, six paired changes and 90 seed/model records with three capacities each: **270 scenarios**. [Full generated output](service_variability_results.json). A smaller alternative is `python3 experiments/maintenance/service_variability.py --seeds 10 11 12 --technicians 2 3 --resamples 500`. At least two distinct nonnegative integer seeds, distinct positive capacities and 100 resamples are required.
 
 ## Protocol
 

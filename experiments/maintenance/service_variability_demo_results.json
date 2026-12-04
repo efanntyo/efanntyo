@@ -1,0 +1,87 @@
+{
+  "checks_passed": true,
+  "synthetic": true,
+  "scenario_count": 270,
+  "uniform_matches_batch": true,
+  "service_totals": [
+    {
+      "model": "uniform",
+      "mean_minutes": 1001.909085,
+      "minimum_minutes": 924.215843,
+      "maximum_minutes": 1113.235752
+    },
+    {
+      "model": "constant",
+      "mean_minutes": 1000.0,
+      "minimum_minutes": 1000.0,
+      "maximum_minutes": 1000.0
+    },
+    {
+      "model": "two_point",
+      "mean_minutes": 984.0,
+      "minimum_minutes": 790.0,
+      "maximum_minutes": 1120.0
+    }
+  ],
+  "two_technician_results": [
+    {
+      "model": "uniform",
+      "technicians": 2,
+      "wait_minutes": {
+        "mean": 36.729,
+        "bootstrap_percentile_95": [
+          30.0262,
+          44.4231
+        ]
+      }
+    },
+    {
+      "model": "constant",
+      "technicians": 2,
+      "wait_minutes": {
+        "mean": 33.349,
+        "bootstrap_percentile_95": [
+          28.2458,
+          38.8796
+        ]
+      }
+    },
+    {
+      "model": "two_point",
+      "technicians": 2,
+      "wait_minutes": {
+        "mean": 37.5593,
+        "bootstrap_percentile_95": [
+          30.458,
+          45.5435
+        ]
+      }
+    }
+  ],
+  "two_technician_model_changes": [
+    {
+      "model": "constant",
+      "baseline_model": "uniform",
+      "technicians": 2,
+      "wait_change_minutes": {
+        "mean": -3.38,
+        "bootstrap_percentile_95": [
+          -8.1471,
+          0.9707
+        ]
+      }
+    },
+    {
+      "model": "two_point",
+      "baseline_model": "uniform",
+      "technicians": 2,
+      "wait_change_minutes": {
+        "mean": 0.8303,
+        "bootstrap_percentile_95": [
+          -1.5609,
+          3.3024
+        ]
+      }
+    }
+  ]
+}

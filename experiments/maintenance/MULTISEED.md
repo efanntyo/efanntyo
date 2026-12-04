@@ -39,4 +39,4 @@ Next compare reactive/preventive or priority policies with explicit assumptions 
 
 The separate [2 December job-count evaluation](SENSITIVITY.md) now adds 20/40/60-job sensitivity and four sensitivity tests. The portable verification walkthrough adds four further checks (18 total). This original 40-job batch and its published snapshots remain unchanged; arrival/service-distribution and policy changes are still future work.
 
-The separate [4 December repair-duration evaluation](SERVICE_VARIABILITY.md) now compares uniform, constant and two-point service while preserving this original experiment. The full maintenance suite has 22 tests; arrival-process and policy comparisons remain future work.
+The separate [4 December repair-duration evaluation](SERVICE_VARIABILITY.md) now compares uniform, constant and two-point service while preserving this original experiment. The full maintenance suite has 26 tests; arrival-process and policy comparisons remain future work.

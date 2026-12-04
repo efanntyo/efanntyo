@@ -282,6 +282,38 @@
       "priority_signal": "Recent testing PR with Dec3 substantive writer-callback discussion; current checks include failures. Distinct inverse-flag/exception route, no Trending/star-growth claim.",
       "verification": "Read full issue/PR patch and prior writer-callback comment; installed Python3.12.16 UnexpectedException clears ELLIPSIS8 to0 and causes the next expected match to fail. No PR/main execution claim. AI disclosed; browser reload/API author and time verified.",
       "evidence_path": "docs/community/reproductions/cpython-163095-nonzero-flags.py"
+    },
+    {
+      "comment_id": 7403018712,
+      "repository": "python/cpython",
+      "issue_or_pr_number": 163113,
+      "url": "https://github.com/python/cpython/pull/163113#issuecomment-7403018712",
+      "posted_at_utc": "2026-12-04T06:03:07Z",
+      "posted_at_wib": "2026-12-04T13:03:07+07:00",
+      "date_wib": "2026-12-04",
+      "topic": "Preserve an armed deadline and callback when reschedule rejects NaN",
+      "status": "published_verified",
+      "thread_created_at": "2026-12-03T21:38:07Z",
+      "checked_at_wib": "2026-12-04T13:06:00+07:00",
+      "priority_signal": "Recent Dec3 timeout PR; Dec3 core-team discussion in issue163101, awaiting review and workflow approvals pending observed in browser. Direct Python automation/cancellation-testing relevance; no Trending/star-growth claim.",
+      "verification": "Read full issue/PR patch, tests, comments, inline comments and reviews. Python3.12.16/Linux control accepts NaN/cancels original handle; hash-checked exact method atda321791 preserves original deadline/handle and fires TimeoutError next yield. Isolated method substitution, not a full PR build. AI disclosed; browser reload and API verify author/time.",
+      "evidence_path": "docs/community/reproductions/cpython-163113-active-deadline.py"
+    },
+    {
+      "comment_id": 7403037269,
+      "repository": "python/cpython",
+      "issue_or_pr_number": 163108,
+      "url": "https://github.com/python/cpython/pull/163108#issuecomment-7403037269",
+      "posted_at_utc": "2026-12-04T06:04:11Z",
+      "posted_at_wib": "2026-12-04T13:04:11+07:00",
+      "date_wib": "2026-12-04",
+      "topic": "Direct SQLite changes versus trigger writes and zero-match reset",
+      "status": "published_verified",
+      "thread_created_at": "2026-12-03T20:51:19Z",
+      "checked_at_wib": "2026-12-04T13:06:00+07:00",
+      "priority_signal": "Recent Dec3 SQLite PR; seven commits, Dec4 author/member availability discussion and53success/1failure checks athead observed via API. Relevant to transactional-backend tests; no Trending/star-growth claim.",
+      "verification": "Read full issue/PR patch and all returned discussion/inline comments/reviews. Python3.12.16 SQLite3.53.1 SELECT changes() returns2 for two direct updates, total_changes delta4 with audit trigger, unmatched UPDATE resets0. Checked primary SQLite contract. New Connection.changes attribute/PR build not executed; AI disclosed, browser reload/API verified author/time.",
+      "evidence_path": "docs/community/reproductions/cpython-163108-trigger-changes.py"
     }
   ],
   "pull_requests": [
