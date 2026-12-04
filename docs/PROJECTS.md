@@ -1,11 +1,12 @@
 # Repository index
 
-Inventory audited: 4 December 2026; see the dated review for commit-specific checks. Status describes published contents, not historical client delivery.
+Inventory updated: 5 December 2026; see the dated review for commit-specific checks. Status describes published contents, not historical client delivery.
 
 | Repository | Current status |
 | --- | --- |
 | [LMS-laravel-](https://github.com/efanntyo/LMS-laravel-) | Offline retrieval + local HTTP success/error walkthrough, 16 tests and 16-case synthetic recall/abstention evaluation |
 | [gymflex-server-](https://github.com/efanntyo/gymflex-server-) | Strict TypeScript + SQLite + optional member-token auth; database setup guard, 16 runtime tests and three walkthroughs |
+| [python-data-quality-lab](https://github.com/efanntyo/python-data-quality-lab) | Runnable Python CSV validation CLI; inventory/maintenance schemas, clean/reject reports, 28 tests, reproducible demos and passing Python 3.11–3.13 CI |
 | [gymfelx-Mobile-](https://github.com/efanntyo/gymfelx-Mobile-) | Planning; no application source |
 | [gymflex-admin-panel-](https://github.com/efanntyo/gymflex-admin-panel-) | Planning; no application source |
 | [gymflex-localadminpanel-](https://github.com/efanntyo/gymflex-localadminpanel-) | Planning; no application source |
@@ -17,7 +18,7 @@ Inventory audited: 4 December 2026; see the dated review for commit-specific che
 | [PHP-PDF-processing-](https://github.com/efanntyo/PHP-PDF-processing-) | Planning; no application source |
 | [efanntyo](https://github.com/efanntyo/efanntyo) | Profile, case studies + 30-seed simulation, job-count/repair-duration sensitivity, bootstrap intervals and 26 tests |
 
-The 12 portfolio repositories above include a README, contribution guidance, editor settings, ignore rules and a bug-report template. Keep the working labs as the primary entry points. Planning repositories should be promoted only when a runnable implementation and evidence have been published.
+The 13 portfolio repositories above include a README, contribution guidance, editor settings, ignore rules and a bug-report template. Keep the working labs as the primary entry points. Planning repositories should be promoted only when a runnable implementation and evidence have been published.
 
 ## Open-source contribution forks
 
