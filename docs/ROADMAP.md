@@ -26,19 +26,19 @@ Record dated, observable follower counts and repository engagement only when acc
 
 ## Delivery cycle (effective 5 December 2026, Asia/Jakarta)
 
-Continue the existing daily implementation sessions. Review outcomes every three days, starting 8 December, and use each review to select and execute the next highest-value change. Develop one new runnable repository per week, with the first delivery target on 12 December. A new repository must contain working code, a reproducible quickstart, representative sample input/output, meaningful tests, CI and clear limitations before it is described as delivered.
+Continue the existing daily implementation sessions. Review outcomes every three days, starting 8 December, and use each review to select and execute the next highest-value change. Develop one new runnable repository per week, The first new repository was delivered on 5 December; the next weekly delivery target is 12 December. A new repository must contain working code, a reproducible quickstart, representative sample input/output, meaningful tests, CI and clear limitations before it is described as delivered.
 
 The new-project track runs alongside maintenance of the three existing showcases. A deadline missed because of failed validation or blocked access remains visibly pending; an empty skeleton or a contribution fork does not count as a new showcase.
 
-### First delivery candidate
+### First delivery — completed 5 December 2026
 
-**Python Data Quality Lab**: a deterministic CSV validation and normalization CLI for synthetic industrial maintenance or inventory exports. Demonstrate schema checks, missing/duplicate records, numeric/date validation, a machine-readable error report and a repeatable clean/reject workflow. Keep raw input unchanged, make correction rules explicit and include malformed-input tests. This is proposed new portfolio work, not a historical client delivery and not a verified trending project.
+**Python Data Quality Lab**: a deterministic CSV validation and normalization CLI for synthetic industrial maintenance or inventory exports. Demonstrate schema checks, missing/duplicate records, numeric/date validation, a machine-readable error report and a repeatable clean/reject workflow. Keep raw input unchanged, make correction rules explicit and include malformed-input tests. [Version 0.1.0 is now published](https://github.com/efanntyo/python-data-quality-lab): 28 test methods plus two subprocess CLI walkthroughs passed locally and in the Python 3.11/3.12/3.13 CI matrix. This is new independent portfolio work, not a historical client delivery or a verified trending project. Next: explicit cross-field business rules and measured scaling on larger synthetic exports. See [delivery review](reviews/2026-12-05-data-quality-delivery.md).
 
 Evaluate later candidates against actual current signals from primary sources, portfolio relevance, a concrete user problem, differentiation from existing labs and a feasible runnable milestone. Record source URLs and observation dates; historical star totals alone do not establish a trend. Possible subsequent areas are retrieval evaluation, backend integrations and computer vision, subject to that evaluation and dataset/source rights.
 
 ### Review baseline and decision rules
 
-Inventory checked on 5 December: 12 portfolio repositories (three runnable showcases, nine planning repositories), plus one upstream contribution fork. The latest returned Actions runs for [Gymflex](https://github.com/efanntyo/gymflex-server-/actions/runs/47008494307), [LMS](https://github.com/efanntyo/LMS-laravel-/actions/runs/47103195313) and [maintenance/profile](https://github.com/efanntyo/efanntyo/actions/runs/47331579542) concluded successfully. These are recorded CI results, not a fresh local test run or proof that every later commit is tested.
+Before this delivery, the inventory checked on 5 December contained 12 portfolio repositories (three runnable showcases, nine planning repositories), plus one upstream contribution fork. After this delivery there are 13 portfolio repositories (four runnable showcases, nine planning repositories), plus the contribution fork. The latest returned Actions runs for [Gymflex](https://github.com/efanntyo/gymflex-server-/actions/runs/47008494307), [LMS](https://github.com/efanntyo/LMS-laravel-/actions/runs/47103195313) and [maintenance/profile](https://github.com/efanntyo/efanntyo/actions/runs/47331579542) concluded successfully. These are recorded CI results, not a fresh local test run or proof that every later commit is tested.
 
 At each review:
 - Compare the latest code/CI, runnable demos, evaluation quality, setup friction and observed adoption with the previous dated snapshot.
