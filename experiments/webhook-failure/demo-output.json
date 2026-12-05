@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "event": {
+    "id": "synthetic-001",
+    "type": "work-order.closed"
+  },
+  "completed": [
+    "audit",
+    "notification"
+  ],
+  "failures": [
+    {
+      "handlerId": "null-rejection",
+      "message": "Handler rejected with null"
+    },
+    {
+      "handlerId": "known-error",
+      "message": "synthetic downstream unavailable"
+    }
+  ],
+  "nullCausePreserved": true,
+  "errorIdentityPreserved": true,
+  "successControl": true
+}

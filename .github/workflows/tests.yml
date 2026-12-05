@@ -26,3 +26,18 @@ jobs:
         run: |
           python experiments/maintenance/service_variability.py > /tmp/maintenance-service-models.json
           diff -u experiments/maintenance/service_variability_results.json /tmp/maintenance-service-models.json
+
+  webhook-dispatch:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: experiments/webhook-failure
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: experiments/webhook-failure/package-lock.json
+      - run: npm ci --ignore-scripts
+      - run: npm run verify

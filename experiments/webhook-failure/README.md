@@ -1,0 +1,65 @@
+# Webhook Failure Lab — dispatcher incubation
+
+A runnable first increment for the 12 December 2026 delivery candidate. This lives temporarily in the profile repository; it is **not a fifth delivered showcase repository**, a full webhook server or historical client work. All event data is synthetic.
+
+## Quickstart
+
+Requires Node 24 or newer. Runtime uses native TypeScript type stripping; no build or runtime dependency is needed for the demo.
+
+```sh
+git clone https://github.com/efanntyo/efanntyo.git
+cd efanntyo/experiments/webhook-failure
+node demo.mjs
+```
+
+The demo checks its outcomes before printing `status: "PASS"`. Two successful handlers complete even though sibling handlers fail. The report lists `null-rejection` and `known-error`, with `nullCausePreserved`, `errorIdentityPreserved` and `successControl` all true. [Complete actual output](demo-output.json).
+
+To install the pinned development compiler/types and reproduce all checks:
+
+```sh
+npm ci --ignore-scripts
+npm run verify
+```
+
+`verify` runs strict TypeScript checking, 12 Node tests and a real demo subprocess whose stdout must byte-match the committed output. The subprocess uses module-relative paths and a 10-second timeout. The CI job uses the same lockfile and command. Registry access is needed only to install development dependencies.
+
+## Dispatch contract
+
+`dispatch(event, handlers)` resolves when every handler succeeds. Otherwise, it rejects once, after all handlers settle, with a `DispatchFailure` extending `AggregateError`.
+
+| Behavior | Contract |
+| --- | --- |
+| Identity | Event id/type and handler IDs must be nonempty, unpadded strings; handler IDs must be unique |
+| Invocation | Registration order, independent Promise callbacks; synchronous throws cannot prevent later handlers starting |
+| Reporting | Failure list is in registration order, regardless of completion order |
+| Primitive rejection | Wrapped in Error with the original value in `cause` and `failures[].reason` |
+| Existing Error | Exact object identity retained, including frozen Errors; never annotated |
+| Other object/function | Wrapped without invoking its string coercion or reading a message getter; original retained as cause |
+| Context | Event metadata, handler descriptors and callback envelope are copied before callbacks; descriptor arrays/envelope are frozen |
+| Payload | Shared reference, not deep cloned/frozen; use trusted local callbacks and immutable payload conventions |
+| Repeated event | Runs handlers again; there is no deduplication or idempotency store yet |
+
+```mermaid
+flowchart TD
+    A["Validate and snapshot"] --> B["Schedule every handler"]
+    B --> C["Wait for all settlements"]
+    C --> D{"Any failure?"}
+    D -->|Yes| E["Aggregate with original causes"]
+    D -->|No| F["Resolve"]
+```
+
+A wait-all policy produces a complete failure report but cannot terminate a handler that never settles. Callback execution is concurrent cooperative JavaScript, not worker isolation. Error payloads remain local; a future HTTP adapter must define safe redaction. No network, authentication, signatures, delivery retries, cancellation, durability, idempotency or production throughput claim is included here. Proxies/hostile callbacks are outside the local trusted-callback contract.
+
+## Original work and primary-source context
+
+Efanntyo implemented this dispatcher, tests and synthetic walkthrough from scratch. The protocol is intentionally smaller than a real webhook SDK. No upstream implementation is bundled or adapted. The repository MIT license applies to original source.
+
+The problem selection was informed by recent [Octokit issue #1216](https://github.com/octokit/webhooks.js/issues/1216) and [Svix issue #2803](https://github.com/svix/svix-webhooks/issues/2803), checked on 5 December. Their reported results are upstream observations, not measurements of this lab; neither establishes a verified popularity trend. This implementation preserves failure context separately instead of attaching metadata to user-thrown objects.
+
+Development-only dependency licenses: TypeScript 5.9.3 (Apache-2.0), @types/node 24.10.1 and undici-types 7.16.0 (MIT). Versions, registry URLs and integrity hashes are in package-lock.json; no dependency source is vendored. Verify future upstream adaptations separately with source pins/notices.
+
+## Measured increment and next step
+
+5 December 2026, Node 24.22.3/Linux: strict typecheck, all 12 runtime tests and demo subprocess comparison passed. Tests include every primitive kind, frozen Error identity, object coercion, sync/async/thenable failures, deterministic gate-based completion, registration/event mutation, invalid input and repeated-event controls. These small correctness cases are not load measurements.
+
+Next: add explicit per-handler replay/idempotency semantics with a tested failure/recovery contract, then a loopback receiver. Move the complete candidate into its own repository only after the intended delivery checklist passes; do not count this incubator as a new weekly repository delivery. Data Quality Lab and existing showcases remain separate.
