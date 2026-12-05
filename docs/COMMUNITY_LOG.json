@@ -362,6 +362,38 @@
       "priority_signal": "New Dec4 PR with requested core reviews, active linked issue discussion and 56 successful checks/one failure observed. Direct date-validation/testing relevance. No Trending or star-growth claim.",
       "verification": "Full PR patch, issue and all returned discussion/reviews read. SHA256-checked helper source at6cad0c2; isolated exact parsing functions tested against calendar arithmetic:1462valid basic/extended century-year dates match and8invalid bounds reject. C parser/separator/full build not tested. AI disclosed; browser reload/API verify author/time.",
       "evidence_path": "docs/community/reproductions/cpython-163171-century.py"
+    },
+    {
+      "comment_id": 7433159561,
+      "repository": "python/cpython",
+      "issue_or_pr_number": 163191,
+      "url": "https://github.com/python/cpython/pull/163191#issuecomment-7433159561",
+      "posted_at_utc": "2026-12-05T06:10:41Z",
+      "posted_at_wib": "2026-12-05T13:10:41+07:00",
+      "date_wib": "2026-12-05",
+      "topic": "Partial-read remaining-size cap and wrong-CRC regression control",
+      "status": "published_verified",
+      "thread_created_at": "2026-12-05T05:32:21Z",
+      "checked_at_wib": "2026-12-05T13:12:00+07:00",
+      "priority_signal": "PR created Dec5 with same-day linked issue and fresh regression patch; direct Python/file-processing relevance. Ranked before TLS for immediate new reproducer. No GitHub Trending/star-growth claim.",
+      "verification": "Read full issue/PR patch and all returned comments/reviews (none prior to posting). Original bounded64KiB deflate probe with declared5000/read100+remainder: installed chunks4096/61440, hash-pinned PR method4096/4096; both preserve100+4900+EOF and wrong-CRC BadZipFile. Python3.12.16/Linux, no full PR build/other codecs/memory benchmark. AI disclosed; reload/API author/time verified.",
+      "evidence_path": "docs/community/reproductions/cpython-163191-partial-crc.py"
+    },
+    {
+      "comment_id": 7433165044,
+      "repository": "python/cpython",
+      "issue_or_pr_number": 163175,
+      "url": "https://github.com/python/cpython/pull/163175#issuecomment-7433165044",
+      "posted_at_utc": "2026-12-05T06:11:07Z",
+      "posted_at_wib": "2026-12-05T13:11:07+07:00",
+      "date_wib": "2026-12-05",
+      "topic": "Preserve pre-EOF buffered data when resuming without closing",
+      "status": "published_verified",
+      "thread_created_at": "2026-12-04T21:38:56Z",
+      "checked_at_wib": "2026-12-05T13:12:00+07:00",
+      "priority_signal": "PR created Dec4 with author coordination in linked issue, two core review requests and 53 successful/one skipped checks observed. Direct async-backend compatibility relevance. No repository-wide popularity trend claim.",
+      "verification": "Read full recent PR patch, original issue and all returned comments/reviews; source hash checked. Original mocked SSL/BIO control on Python3.12.16/Linux: installed and three exact PR methods deliver pre-FIN chunk once, EOF once, SHUTDOWN/close once; initial is_closing differs false/true. No TLS handshake/sendfile/full-build/suite validation. AI disclosed; reload/API author/time verified.",
+      "evidence_path": "docs/community/reproductions/cpython-163175-resume.py"
     }
   ],
   "pull_requests": [

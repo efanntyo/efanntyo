@@ -27,3 +27,7 @@ The 13 portfolio repositories above include a README, contribution guidance, edi
 | [rank_bm25](https://github.com/efanntyo/rank_bm25) | Fork of dorianbrown/rank_bm25 for [documentation PR #67](https://github.com/dorianbrown/rank_bm25/pull/67); open, not yet merged |
 
 This contribution fork was added on 30 November 2026. Its upstream layout, copyright and license are retained; it is separate from the original portfolio labs and planning repositories.
+
+## Weekly candidate incubation
+
+[Webhook Failure Lab dispatcher](../experiments/webhook-failure/README.md) is an implemented first increment inside the profile repository: strict TypeScript, 12 runtime tests and a self-checking synthetic-event demo. It is not yet a separate delivered repository and does not change the four-showcase count. Retry/idempotency and the loopback HTTP receiver remain pending for the 12 December candidate.
