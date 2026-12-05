@@ -330,6 +330,38 @@
       "priority_signal": "Recent Dec3 urllib optimization PR with three commits and a Dec4 18:47 WIB core-member reply. Relevant to Python backend compatibility/testing. Review requests changes and one required check failing; no Trending/star-growth claim.",
       "verification": "Read linked issue and full PR patch, comments, inline discussion and reviews. Python3.12.16/Linux original probe hash-checks source232bca0 blob55b136c; isolated quote/helper definitions bypass subclass encode in four cases, ordinary-str controls agree. Full PR build/benchmarks untested. AI disclosed; browser reload and comment API verify author/time.",
       "evidence_path": "docs/community/reproductions/cpython-163116-str-encode.py"
+    },
+    {
+      "comment_id": 7428920507,
+      "repository": "python/cpython",
+      "issue_or_pr_number": 163174,
+      "url": "https://github.com/python/cpython/pull/163174#issuecomment-7428920507",
+      "posted_at_utc": "2026-12-05T01:05:22Z",
+      "posted_at_wib": "2026-12-05T08:05:22+07:00",
+      "date_wib": "2026-12-05",
+      "topic": "Separate early-unpack and delegated-binding refcount controls",
+      "status": "published_verified",
+      "thread_created_at": "2026-12-04T21:14:48Z",
+      "checked_at_wib": "2026-12-05T08:07:00+07:00",
+      "priority_signal": "New Dec4 PR with same-day core reviewer/author discussion, resolved ownership thread and 55 successful checks/one failure observed. Direct Python/backend failure-path relevance. No Trending or star-growth claim.",
+      "verification": "Full PR patch, issue and returned inline/review discussion read. Installed Python3.12.16/Linux matrix: 1000 invalid-key nonoptimized calls add1000 globals refs; seven controls delta0. Source ownership paths inspected atafabe1f. No patched-build or allocation-failure test claim. AI disclosed; browser reload and API verify author/time.",
+      "evidence_path": "docs/community/reproductions/cpython-163174-refcounts.py"
+    },
+    {
+      "comment_id": 7428929824,
+      "repository": "python/cpython",
+      "issue_or_pr_number": 163171,
+      "url": "https://github.com/python/cpython/pull/163171#issuecomment-7428929824",
+      "posted_at_utc": "2026-12-05T01:05:58Z",
+      "posted_at_wib": "2026-12-05T08:05:58+07:00",
+      "date_wib": "2026-12-05",
+      "topic": "Century-boundary ordinal-date regression cases",
+      "status": "published_verified",
+      "thread_created_at": "2026-12-04T20:53:06Z",
+      "checked_at_wib": "2026-12-05T08:07:00+07:00",
+      "priority_signal": "New Dec4 PR with requested core reviews, active linked issue discussion and 56 successful checks/one failure observed. Direct date-validation/testing relevance. No Trending or star-growth claim.",
+      "verification": "Full PR patch, issue and all returned discussion/reviews read. SHA256-checked helper source at6cad0c2; isolated exact parsing functions tested against calendar arithmetic:1462valid basic/extended century-year dates match and8invalid bounds reject. C parser/separator/full build not tested. AI disclosed; browser reload/API verify author/time.",
+      "evidence_path": "docs/community/reproductions/cpython-163171-century.py"
     }
   ],
   "pull_requests": [
@@ -340,7 +372,7 @@
       "head": "efanntyo:docs/persist-tokenized-corpus",
       "state": "open",
       "merged": false,
-      "status_verified_date_wib": "2026-12-04",
+      "status_verified_date_wib": "2026-12-05",
       "validation": "Complete README example executed on Python 3.12.14 and NumPy 2.3.5; allclose passed and doc-2 was returned."
     }
   ],
