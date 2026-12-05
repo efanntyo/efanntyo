@@ -429,6 +429,41 @@
       "verified_date_wib": "2026-12-04",
       "source_comment_id": 7377726890,
       "summary": "PR author acknowledged the sentinel suggestion and added sync/async AttributeError identity tests; inspected current diff at7c159f3a277657a92523feaec3f3b4d9f714bcfd. Author reports mutant check, not independently rerun here. PR open/unmerged; not an efanntyo-authored merged PR."
+    },
+    {
+      "repository": "python/cpython",
+      "issue_or_pr_number": 163175,
+      "url": "https://github.com/python/cpython/pull/163175#issuecomment-7435064410",
+      "author": "dzakat",
+      "posted_at_utc": "2026-12-05T08:40:23Z",
+      "verified_date_wib": "2026-12-05",
+      "source_comment_id": 7433165044,
+      "summary": "Author acknowledged the suggested non-closing resume control and added test_resume_reading_after_eof. Inspected the full current PR diff at b11186f102c803ed1e16225a17136177d6fff843: buffered delivery once, EOF once, initial changed is_closing and close once are asserted. PR remains open/unmerged. Author reports main fails only the is_closing assertion; not independently run on an upstream build. No reply sent after repository posting pause."
+    }
+  ],
+  "posting_restrictions": [
+    {
+      "repository": "python/cpython",
+      "scope": "All automated public review comments, replies and automated contribution PRs",
+      "status": "paused_maintainer_request",
+      "effective_at_utc": "2026-12-05T11:34:41Z",
+      "effective_at_wib": "2026-12-05T18:34:41+07:00",
+      "source_url": "https://github.com/python/cpython/pull/163171#issuecomment-7437284972",
+      "source_comment_id": 7437284972,
+      "author": "picnixz",
+      "verified_date_wib": "2026-12-05",
+      "reason": "Maintainer requested an end to repeated automated reviews and warned of an account ban. No further automated acknowledgement or quota comment sent.",
+      "resume_condition": "Do not resume automated posting without explicit maintainer permission and a human review of the contribution approach. Daily targets do not override recipient opt-outs; do not switch accounts or channels to bypass this restriction."
+    }
+  ],
+  "daily_outcomes": [
+    {
+      "date_wib": "2026-12-05",
+      "verified_comments": 4,
+      "target": 5,
+      "shortfall": 1,
+      "evening_new_comments": 0,
+      "reason": "Honored CPython maintainer request to stop automated reviews. No quota replacement or acknowledgement posted. Continue portfolio implementation and read-only feedback checks."
     }
   ]
 }

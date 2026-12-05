@@ -18,7 +18,7 @@ Inventory updated: 5 December 2026; see the dated review for commit-specific che
 | [PHP-PDF-processing-](https://github.com/efanntyo/PHP-PDF-processing-) | Planning; no application source |
 | [efanntyo](https://github.com/efanntyo/efanntyo) | Profile, case studies + 30-seed simulation, job-count/repair-duration sensitivity, bootstrap intervals and 26 tests |
 
-The 13 portfolio repositories above include a README, contribution guidance, editor settings, ignore rules and a bug-report template. Keep the working labs as the primary entry points. Planning repositories should be promoted only when a runnable implementation and evidence have been published.
+The 13 portfolio repositories above are indexed by their published contents; shared documentation conventions do not establish application readiness. Keep the working labs as the primary entry points. Planning repositories should be promoted only when a runnable implementation and evidence have been published.
 
 ## Open-source contribution forks
 
@@ -30,4 +30,4 @@ This contribution fork was added on 30 November 2026. Its upstream layout, copyr
 
 ## Weekly candidate incubation
 
-[Webhook Failure Lab dispatcher](../experiments/webhook-failure/README.md) is an implemented first increment inside the profile repository: strict TypeScript, 12 runtime tests and a self-checking synthetic-event demo. It is not yet a separate delivered repository and does not change the four-showcase count. Retry/idempotency and the loopback HTTP receiver remain pending for the 12 December candidate.
+[Webhook Failure Lab dispatcher](../experiments/webhook-failure/README.md) is an implemented first increment inside the profile repository: strict TypeScript, 12 dispatcher tests plus three walkthrough regressions, and two self-checking synthetic-event/replay demos. It is not yet a separate delivered repository and does not change the four-showcase count. Retry/idempotency and the loopback HTTP receiver remain pending for the 12 December candidate.

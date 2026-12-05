@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "eventId": "synthetic-replay-001",
+  "first": {
+    "outcome": "rejected",
+    "failedHandlers": [
+      "notification"
+    ],
+    "executions": {
+      "audit": 1,
+      "notification": 1
+    }
+  },
+  "manualReplay": {
+    "outcome": "resolved",
+    "executions": {
+      "audit": 2,
+      "notification": 2
+    }
+  },
+  "repeatedSuccessfulHandler": true,
+  "limitation": "Manual replay reruns successful handlers; no idempotency store is implemented."
+}

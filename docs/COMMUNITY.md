@@ -1,5 +1,14 @@
 # Community contribution record
 
+## Active posting restriction — 5 December 2026
+
+**Automated public contributions to python/cpython are paused.** A [maintainer requested that repeated automated reviews stop and warned of an account ban](https://github.com/python/cpython/pull/163171#issuecomment-7437284972). Do not post another automated comment, acknowledgement, apology or contribution PR there. Do not bypass this through another account, channel or an issue/PR opened elsewhere. Resumption requires explicit maintainer permission and human review of the contribution approach. Historical comments and evidence remain recorded; the account is not claimed to be banned.
+
+Daily quotas never override a recipient's opt-out. The 5 December total remains **4/5**, with one unfilled; no fifth quota message was sent. Read-only feedback review and portfolio development continue. Check COMMUNITY_LOG.json posting_restrictions before selecting any future destination, along with current contribution/automation rules.
+
+There was also [specific positive feedback on the TLS control](https://github.com/python/cpython/pull/163175#issuecomment-7435064410): the author added `test_resume_reading_after_eof`. The current diff at `b11186f102c803ed1e16225a17136177d6fff843` was inspected, confirming the test assertions. This is adoption of a test suggestion in someone else's open PR, not a merged or efanntyo-authored PR. No automatic acknowledgement was sent.
+
+
 ## 30 November 2026 (Asia/Jakarta)
 
 Five distinct technical comments were published and verified as authored by efanntyo. The previous comment on rank_bm25 PR #45 was posted on 29 November WIB and is recorded separately; it is not included in this daily count.

@@ -21,7 +21,15 @@ npm ci --ignore-scripts
 npm run verify
 ```
 
-`verify` runs strict TypeScript checking, 12 Node tests and a real demo subprocess whose stdout must byte-match the committed output. The subprocess uses module-relative paths and a 10-second timeout. The CI job uses the same lockfile and command. Registry access is needed only to install development dependencies.
+`verify` runs strict TypeScript checking, 15 Node tests and two real demo subprocesses whose stdout must byte-match the committed outputs. Each subprocess uses module-relative paths and a 10-second timeout. The CI job uses the same lockfile and command. Registry access is needed only to install development dependencies.
+
+## Inspect the replay limitation
+
+```sh
+node demo-replay.mjs
+```
+
+The first dispatch fails its notification handler. Explicitly replaying the same event succeeds, but the audit handler has now executed twice. This is a checked demonstration of the current missing idempotency behavior, not an automatic-retry feature. [Walkthrough, actual counters and failure drills](VERIFYING_REPLAY.md).
 
 ## Dispatch contract
 
@@ -62,4 +70,4 @@ Development-only dependency licenses: TypeScript 5.9.3 (Apache-2.0), @types/node
 
 5 December 2026, Node 24.22.3/Linux: strict typecheck, all 12 runtime tests and demo subprocess comparison passed. Tests include every primitive kind, frozen Error identity, object coercion, sync/async/thenable failures, deterministic gate-based completion, registration/event mutation, invalid input and repeated-event controls. These small correctness cases are not load measurements.
 
-Next: add explicit per-handler replay/idempotency semantics with a tested failure/recovery contract, then a loopback receiver. Move the complete candidate into its own repository only after the intended delivery checklist passes; do not count this incubator as a new weekly repository delivery. Data Quality Lab and existing showcases remain separate.
+The evening increment adds an actual manual-replay limitation demo and three verifier regressions (15 tests in the configured full suite). [Evidence and contract decisions](VERIFYING_REPLAY.md). Next: add explicit per-handler replay/idempotency semantics with a tested failure/recovery contract, then a loopback receiver. Move the complete candidate into its own repository only after the intended delivery checklist passes; do not count this incubator as a new weekly repository delivery. Data Quality Lab and existing showcases remain separate.
