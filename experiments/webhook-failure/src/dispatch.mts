@@ -38,8 +38,8 @@ export class DispatchFailure extends AggregateError {
   }
 }
 
-/** Snapshot registrations, invoke every handler, settle all, then report in registration order. */
-export async function dispatch(event: SyntheticEvent, handlers: readonly Handler[]): Promise<void> {
+/** Shared synchronous validation and registration snapshot; invokes no callbacks. */
+export function prepare(event: SyntheticEvent, handlers: readonly Handler[]): { event: SyntheticEvent; handlers: Handler[] } {
   if (!event || !identifier(event.id) || !identifier(event.type)) {
     throw new TypeError('event id/type must be nonempty strings without outer whitespace');
   }
@@ -55,6 +55,14 @@ export async function dispatch(event: SyntheticEvent, handlers: readonly Handler
   // Capture context before callbacks; payload is shared and callbacks are trusted local code.
   const context = Object.freeze({ id: event.id, type: event.type });
   const delivered = Object.freeze({ ...context, payload: event.payload });
+  return { event: delivered, handlers: snapshot };
+}
+
+/** Snapshot registrations, invoke every handler, settle all, then report in registration order. */
+export async function dispatch(event: SyntheticEvent, handlers: readonly Handler[]): Promise<void> {
+  const prepared = prepare(event, handlers);
+  const delivered = prepared.event;
+  const snapshot = prepared.handlers;
   const outcomes = await Promise.allSettled(snapshot.map(h => Promise.resolve().then(() => h.run(delivered))));
   const failures: Failure[] = [];
   outcomes.forEach((outcome, index) => {

@@ -1,6 +1,6 @@
 # Repository index
 
-Inventory updated: 5 December 2026; see the dated review for commit-specific checks. Status describes published contents, not historical client delivery.
+Inventory updated: 6 December 2026; see the dated review for commit-specific checks. Status describes published contents, not historical client delivery.
 
 | Repository | Current status |
 | --- | --- |
@@ -30,4 +30,4 @@ This contribution fork was added on 30 November 2026. Its upstream layout, copyr
 
 ## Weekly candidate incubation
 
-[Webhook Failure Lab dispatcher](../experiments/webhook-failure/README.md) is an implemented first increment inside the profile repository: strict TypeScript, 12 dispatcher tests plus three walkthrough regressions, and two self-checking synthetic-event/replay demos. It is not yet a separate delivered repository and does not change the four-showcase count. Retry/idempotency and the loopback HTTP receiver remain pending for the 12 December candidate.
+[Webhook Failure Lab dispatcher](../experiments/webhook-failure/README.md) is an implemented first increment inside the profile repository: strict TypeScript, a bounded process-local completion ledger, 28 tests and three self-checking synthetic-event/replay demos. It is not yet a separate delivered repository and does not change the four-showcase count. Durable receipts, automatic retry scheduling and the loopback HTTP receiver remain pending for the 12 December candidate.

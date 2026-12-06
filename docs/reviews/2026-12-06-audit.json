@@ -1,0 +1,405 @@
+[
+  {
+    "repo": "LMS-laravel-",
+    "head": "8d3ea50bcd3ae5cc9e6292ba92b11f3292cf1221",
+    "description": "LMS Retrieval Lab: offline Python BM25 lesson search with source citations, input validation and regression tests. Laravel application source remains unpublished.",
+    "topics": [
+      "bm25",
+      "information-retrieval",
+      "python"
+    ],
+    "fork": false,
+    "broken_readme_links": [],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "license_notice_paths": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.md",
+      "vendor/LICENSE.rank_bm25"
+    ],
+    "source_paths": [
+      "demo.py",
+      "demo_service.py",
+      "evaluate.py",
+      "search.py",
+      "service.py",
+      "test_demo_service.py",
+      "test_evaluate.py",
+      "test_search.py",
+      "test_service.py",
+      "vendor/__init__.py",
+      "vendor/rank_bm25.py"
+    ],
+    "setup_commands": [
+      "python3 -m venv .venv",
+      ".venv/bin/python -m pip install -r requirements.txt",
+      ".venv/bin/python demo.py",
+      ".venv\\Scripts\\python.exe -m pip install -r requirements.txt",
+      "python -m venv .venv",
+      "python -m pip install -r requirements.txt",
+      "python search.py \"HTTP 409 capacity\"",
+      "python -m unittest -v",
+      "python evaluate.py",
+      "python evaluate.py --k 1 2 3",
+      "The retriever now has a [read-only localhost HTTP adapter](docs/HTTP_SERVICE.md). After environment setup, run `python demo_service.py` for an isolated real-process health/search/citation/abstention and 400/404/405 rejection walkthrough, or `python service.py --port 8000` for manual GET requests. It verifies error payloads and stops its child process, including on failed checks. No LLM, external API key or Laravel runtime is involved. HTTP and walkthrough checks bring the suite to 16; the labeled evaluation output is unchanged."
+    ],
+    "latest_runs": [
+      {
+        "head_sha": "8d3ea50bcd3ae5cc9e6292ba92b11f3292cf1221",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/efanntyo/LMS-laravel-/actions/runs/47103195313"
+      }
+    ]
+  },
+  {
+    "repo": "gymflex-server-",
+    "head": "9e3e41edd804cddbd93841729e0992cdfa8b7e35",
+    "description": "Gymflex API Lab: runnable Node.js booking API with request validation, capacity limits and concurrent regression tests. Synthetic portfolio demo.",
+    "topics": [
+      "nodejs",
+      "rest-api",
+      "software-testing"
+    ],
+    "fork": false,
+    "broken_readme_links": [],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "license_notice_paths": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.md"
+    ],
+    "source_paths": [
+      "scripts/demo-auth.mjs",
+      "scripts/demo-sqlite.mjs",
+      "scripts/demo.mjs",
+      "src/auth.mts",
+      "src/contracts.ts",
+      "src/server.mjs",
+      "src/server.mts",
+      "src/sqlite-store.mjs",
+      "src/sqlite-store.mts",
+      "test/api.test.mjs",
+      "test/auth.test.mjs",
+      "test/schema.test.mjs",
+      "test/sqlite.test.mjs",
+      "type-tests/store-contract.mts"
+    ],
+    "setup_commands": [
+      "Node.js 24 LTS and Git are required for the full test suite and SQLite workflow. Runtime uses bundled Node modules; no npm install, separate database server or external account is required for the demo.",
+      "npm run demo",
+      "For a persistent local session, run `npm start` and use the curl requests below. For regression coverage, run `npm test`.",
+      "npm ci",
+      "npm run typecheck",
+      "npm test",
+      "npm start",
+      "npm run demo:sqlite",
+      "Requires Node 24; no npm install or manually started server is needed. The command creates an isolated temporary SQLite file, starts a real localhost server process, books one slot, stops that process and starts another against the same file. It checks persistence, duplicate rejection, cancellation by the original booking ID and replacement booking, then stops the server and removes the temporary directory. Existing database files and `GYMFLEX_DB`/`PORT` values are not used by this walkthrough.",
+      "GYMFLEX_DB=./bookings.sqlite npm start",
+      "PowerShell: `$env:GYMFLEX_DB=\"./bookings.sqlite\"; npm start`. Use a dedicated demo database path; the schema is initialized automatically. Restart with the same path: the booking remains and the class reports `remaining: 1`. The POST returns HTTP 201 with `{ \"id\": \"<generated UUID>\", \"classId\": \"strength-101\", \"memberId\": \"demo-1\" }`. Delete with `/bookings?id=<returned UUID>` to free the slot. Repeating that member's booking returns 409. SQLite database/journal files are ignored by Git.",
+      "Two local processes can share the same absolute database path; set `PORT=3001` for the second process. `npm test` creates a temporary database, issues 24 concurrent requests across two real server processes, checks exactly 2 successes and 22 conflicts, verifies cancellation across processes and deletes its temporary files. A separate test verifies persistence after reopening and rollback after duplicate/missing-class errors.",
+      "`npm test` holds a real SQLite writer transaction while issuing booking and cancellation requests, then holds an exclusive lock during a class read. Each blocked operation returns 503 with retry advice. After releasing the lock, a booking succeeds and remaining capacity is correct. This regression failed with HTTP 500 before the fix.",
+      "The HTTP and SQLite implementations live in `src/server.mts` and `src/sqlite-store.mts`, with shared `BookingStore`, booking, class and route contracts in `src/contracts.ts`. Node 24 executes the erasable TypeScript syntax directly. Existing `.mjs` entry points are compatibility wrappers, so `npm start`, `npm test` and `npm run demo` still use the same commands and endpoints.",
+      "`npm ci && npm run typecheck` uses TypeScript 5.9.3 and Node typings 24.10.1, pinned in the lockfile. Strict checking includes compile-only negative contract cases; an incorrect call or an unused expected-error directive fails CI. There is no generated `dist` artifact. Runtime tests exercise the typed implementations through their public wrappers, including the real two-process SQLite scenario.",
+      "Run `npm run demo:auth` for a self-checking missing-token/impersonation/ownership walkthrough. [Configuration, curl examples and implemented boundary](docs/AUTH.md) describe how GYMFLEX_MEMBERS enables the mode for memory or SQLite. The default memory and SQLite persistence demos remain isolated synthetic workflows. This milestone uses pre-provisioned bearer tokens, not a user-registration or token-issuance service."
+    ],
+    "latest_runs": [
+      {
+        "head_sha": "9e3e41edd804cddbd93841729e0992cdfa8b7e35",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/efanntyo/gymflex-server-/actions/runs/47008494307"
+      }
+    ]
+  },
+  {
+    "repo": "gymfelx-Mobile-",
+    "head": "32451c03b96343e880824178ca44dd954f074fe3",
+    "description": "Gymflex Mobile: planned class discovery and booking interface. Planning documentation only; application source is not yet published.",
+    "topics": [
+      "project-planning"
+    ],
+    "fork": false,
+    "broken_readme_links": [],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "license_notice_paths": [],
+    "source_paths": [],
+    "setup_commands": [],
+    "latest_runs": []
+  },
+  {
+    "repo": "gymflex-admin-panel-",
+    "head": "a1e9db5a6812f9ad0e680ed2ce31acce7505f4da",
+    "description": "Gymflex Admin Panel: planned class, capacity and booking administration. Planning documentation only; application source is not yet published.",
+    "topics": [
+      "project-planning"
+    ],
+    "fork": false,
+    "broken_readme_links": [],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "license_notice_paths": [],
+    "source_paths": [],
+    "setup_commands": [],
+    "latest_runs": []
+  },
+  {
+    "repo": "gymflex-localadminpanel-",
+    "head": "b4f6e6a777584546b270c18ba3f9665037b67d0b",
+    "description": "Gymflex Local Admin Panel: planned branch attendance and capacity workflows. Planning documentation only; application source is not yet published.",
+    "topics": [
+      "project-planning"
+    ],
+    "fork": false,
+    "broken_readme_links": [],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "license_notice_paths": [],
+    "source_paths": [],
+    "setup_commands": [],
+    "latest_runs": []
+  },
+  {
+    "repo": "Videbuck-mobile-",
+    "head": "ebc44697fb8410df8cffc35f0320088576da167f",
+    "description": "Videbuck Mobile: planned video-content mobile client. Planning documentation only; application source is not yet published.",
+    "topics": [
+      "project-planning"
+    ],
+    "fork": false,
+    "broken_readme_links": [],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "license_notice_paths": [],
+    "source_paths": [],
+    "setup_commands": [],
+    "latest_runs": []
+  },
+  {
+    "repo": "videbucks-admin-",
+    "head": "a32decf2bfd38dc2bf632054730608b2c9a1da62",
+    "description": "Videbucks Administration: planned content and account management interface. Planning documentation only; application source is not yet published.",
+    "topics": [
+      "project-planning"
+    ],
+    "fork": false,
+    "broken_readme_links": [],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "license_notice_paths": [],
+    "source_paths": [],
+    "setup_commands": [],
+    "latest_runs": []
+  },
+  {
+    "repo": "videbucks-server-",
+    "head": "a5afb70cd9e782cf04678eb1734df7a121dea172",
+    "description": "Videbucks Backend: planned content metadata and account API. Planning documentation only; application source is not yet published.",
+    "topics": [
+      "project-planning"
+    ],
+    "fork": false,
+    "broken_readme_links": [],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "license_notice_paths": [],
+    "source_paths": [],
+    "setup_commands": [],
+    "latest_runs": []
+  },
+  {
+    "repo": "videbuck-web-",
+    "head": "1897cc82206407123687cc81dc5658326c26eb80",
+    "description": "Videbuck Web: planned browser interface for video-content discovery. Planning documentation only; application source is not yet published.",
+    "topics": [
+      "project-planning"
+    ],
+    "fork": false,
+    "broken_readme_links": [],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "license_notice_paths": [],
+    "source_paths": [],
+    "setup_commands": [],
+    "latest_runs": []
+  },
+  {
+    "repo": "Laundry-flutter-",
+    "head": "6f13398648dcf0f87adc49f251071d575c081b79",
+    "description": "Laundry Flutter: planned order intake and laundry-status mobile workflow. Planning documentation only; application source is not yet published.",
+    "topics": [
+      "project-planning"
+    ],
+    "fork": false,
+    "broken_readme_links": [],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "license_notice_paths": [],
+    "source_paths": [],
+    "setup_commands": [],
+    "latest_runs": []
+  },
+  {
+    "repo": "PHP-PDF-processing-",
+    "head": "0f802ecf408648c51a03169ec169037ddf517e05",
+    "description": "PHP PDF Processing: planned input-validation and document-generation tools. Planning documentation only; application source is not yet published.",
+    "topics": [
+      "project-planning"
+    ],
+    "fork": false,
+    "broken_readme_links": [],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "license_notice_paths": [],
+    "source_paths": [],
+    "setup_commands": [],
+    "latest_runs": []
+  },
+  {
+    "repo": "efanntyo",
+    "head": "9d52f655541fa5480f1bcb362523009a7599ced1",
+    "description": "Software development and applied AI portfolio with selected client engagements, technical background and professional links.",
+    "topics": [
+      "applied-ai",
+      "automation",
+      "portfolio",
+      "python",
+      "software-development"
+    ],
+    "fork": false,
+    "broken_readme_links": [],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "license_notice_paths": [
+      "LICENSE"
+    ],
+    "source_paths": [
+      "docs/community/reproductions/bm25-64-buffer-boundary.py",
+      "docs/community/reproductions/cpython-162757-rotator.py",
+      "docs/community/reproductions/cpython-162902-csv.py",
+      "docs/community/reproductions/cpython-162972-argparse.py",
+      "docs/community/reproductions/cpython-162972-formatter314.py",
+      "docs/community/reproductions/cpython-163005-order.py",
+      "docs/community/reproductions/cpython-163015-two-level.py",
+      "docs/community/reproductions/cpython-163030-nan.py",
+      "docs/community/reproductions/cpython-163052-trailing.py",
+      "docs/community/reproductions/cpython-163065-user-errors.py",
+      "docs/community/reproductions/cpython-163095-nonzero-flags.py",
+      "docs/community/reproductions/cpython-163108-trigger-changes.py",
+      "docs/community/reproductions/cpython-163111-close-order.py",
+      "docs/community/reproductions/cpython-163113-active-deadline.py",
+      "docs/community/reproductions/cpython-163116-str-encode.py",
+      "docs/community/reproductions/cpython-163171-century.py",
+      "docs/community/reproductions/cpython-163174-refcounts.py",
+      "docs/community/reproductions/cpython-163175-resume.py",
+      "docs/community/reproductions/cpython-163191-partial-crc.py",
+      "experiments/maintenance/batch.py",
+      "experiments/maintenance/demo.py",
+      "experiments/maintenance/demo_sensitivity.py",
+      "experiments/maintenance/demo_service_variability.py",
+      "experiments/maintenance/plot_batch.py",
+      "experiments/maintenance/plot_sensitivity.py",
+      "experiments/maintenance/plot_service_variability.py",
+      "experiments/maintenance/render_results.py",
+      "experiments/maintenance/sensitivity.py",
+      "experiments/maintenance/service_variability.py",
+      "experiments/maintenance/simulate.py",
+      "experiments/maintenance/test_batch.py",
+      "experiments/maintenance/test_demo_sensitivity.py",
+      "experiments/maintenance/test_demo_service_variability.py",
+      "experiments/maintenance/test_sensitivity.py",
+      "experiments/maintenance/test_service_variability.py",
+      "experiments/maintenance/test_simulate.py",
+      "experiments/webhook-failure/demo-replay.mjs",
+      "experiments/webhook-failure/demo.mjs",
+      "experiments/webhook-failure/src/dispatch.mts",
+      "experiments/webhook-failure/tests/dispatch.test.mjs",
+      "experiments/webhook-failure/tests/walkthrough.test.mjs",
+      "experiments/webhook-failure/verify-demo.mjs"
+    ],
+    "setup_commands": [
+      "| [Gymflex API Lab](https://github.com/efanntyo/gymflex-server-) | Strict TypeScript booking API, SQLite, member-token ownership and runnable demos | `npm run demo` |",
+      "| [LMS Retrieval Lab](https://github.com/efanntyo/LMS-laravel-) | BM25 evidence/citations, local HTTP adapter and labeled evaluation | `python demo.py` |",
+      "| [Python Data Quality Lab](https://github.com/efanntyo/python-data-quality-lab) | Schema-driven CSV checks, complete duplicate rejection, deterministic quality reports | `python3 demo.py` |",
+      "| [Maintenance Queue Simulation](https://github.com/efanntyo/efanntyo/tree/main/experiments/maintenance) | 30-seed queue, workload/repair-duration sensitivity and bootstrap intervals | `python3 experiments/maintenance/demo.py` |",
+      "The maintenance lab also includes a [270-scenario workload evaluation](experiments/maintenance/SENSITIVITY.md) with a chart and a one-command verification walkthrough: `python3 experiments/maintenance/demo_sensitivity.py`.",
+      "A separate [repair-duration evaluation](experiments/maintenance/SERVICE_VARIABILITY.md) compares three equal-mean service models using paired workloads, realized repair totals and uncertainty intervals. Verify it with `python3 experiments/maintenance/demo_service_variability.py`."
+    ],
+    "latest_runs": [
+      {
+        "head_sha": "9d52f655541fa5480f1bcb362523009a7599ced1",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/efanntyo/efanntyo/actions/runs/47517597747"
+      }
+    ]
+  },
+  {
+    "repo": "rank_bm25",
+    "head": "47aa3ddf8dc1ebeb7ef4e65f2b4536af44594099",
+    "description": "Contribution fork of dorianbrown/rank_bm25 for documentation examples and regression verification.",
+    "topics": [],
+    "fork": true,
+    "broken_readme_links": [],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "license_notice_paths": [
+      "LICENSE"
+    ],
+    "source_paths": [
+      "rank_bm25.py",
+      "setup.py",
+      "tests/test_loading.py",
+      "version.py"
+    ],
+    "setup_commands": [
+      "> For those looking to use this in large scale production environments, I'd recommend you take a look at something like [retriv](https://github.com/AmenRa/retriv), which is a much more performant python retrieval package. See [#27](https://github.com/dorianbrown/rank_bm25/issues/27)",
+      "pip install rank_bm25",
+      "pip install git+ssh://git@github.com/dorianbrown/rank_bm25.git"
+    ],
+    "latest_runs": []
+  },
+  {
+    "repo": "python-data-quality-lab",
+    "head": "fa79d20fc8505c0ebb8cfe133f3e65e3cf3a885b",
+    "description": "Deterministic CSV validation and normalization for synthetic inventory and maintenance exports. Python CLI, clean/reject reports, tests and reproducible demos.",
+    "topics": [
+      "csv-validation",
+      "data-quality",
+      "python",
+      "software-testing"
+    ],
+    "fork": false,
+    "broken_readme_links": [],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "license_notice_paths": [
+      "LICENSE"
+    ],
+    "source_paths": [
+      "demo.py",
+      "dq_lab/__init__.py",
+      "dq_lab/__main__.py",
+      "dq_lab/core.py",
+      "tests/test_quality.py",
+      "tests/test_rules.py"
+    ],
+    "setup_commands": [
+      "python3 demo.py",
+      "python3 -m dq_lab examples/inventory.csv --schema examples/inventory.schema.json --output out-inventory",
+      "python3 -m dq_lab examples/maintenance.csv --schema examples/maintenance.schema.json --output out-maintenance",
+      "python3 -m unittest discover -s tests -v",
+      "python3 demo.py",
+      "python3 -m pip install ."
+    ],
+    "latest_runs": [
+      {
+        "head_sha": "fa79d20fc8505c0ebb8cfe133f3e65e3cf3a885b",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/efanntyo/python-data-quality-lab/actions/runs/47458888817"
+      }
+    ]
+  }
+]

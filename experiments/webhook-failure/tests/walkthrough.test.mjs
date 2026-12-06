@@ -10,7 +10,7 @@ const root = fileURLToPath(new URL('../', import.meta.url));
 function fixture(t) {
   const directory = mkdtempSync(join(tmpdir(), 'webhook-walkthrough-'));
   t.after(() => rmSync(directory, { recursive: true, force: true }));
-  for (const path of ['src', 'demo.mjs', 'demo-replay.mjs', 'demo-output.json', 'demo-replay-output.json', 'verify-demo.mjs']) {
+  for (const path of ['src', 'demo.mjs', 'demo-replay.mjs', 'demo-output.json', 'demo-replay-output.json', 'demo-ledger.mjs', 'demo-ledger-output.json', 'verify-demo.mjs']) {
     cpSync(join(root, path), join(directory, path), { recursive: true });
   }
   return directory;
@@ -18,10 +18,10 @@ function fixture(t) {
 function verify(directory) {
   return spawnSync(process.execPath, [join(directory, 'verify-demo.mjs')], { cwd: tmpdir(), encoding: 'utf8', timeout: 15000 });
 }
-test('both real walkthroughs verify from another working directory', t => {
+test('all three real walkthroughs verify from another working directory', t => {
   const result = verify(fixture(t));
   assert.equal(result.status, 0, result.stderr);
-  assert.match(result.stdout, /^PASS: both real demo subprocesses/);
+  assert.match(result.stdout, /^PASS: all three real demo subprocesses/);
 });
 test('a changed replay snapshot fails without false success output', t => {
   const directory = fixture(t);

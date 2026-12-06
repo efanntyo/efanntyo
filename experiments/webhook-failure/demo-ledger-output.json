@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "eventId": "synthetic-ledger-001",
+  "recovered": {
+    "executed": [
+      "notification:v1"
+    ],
+    "skipped": [
+      "audit:v1"
+    ]
+  },
+  "duplicate": {
+    "executed": [],
+    "skipped": [
+      "audit:v1",
+      "notification:v1"
+    ]
+  },
+  "executions": {
+    "audit": 1,
+    "notification": 2
+  },
+  "changedPayloadRejected": true,
+  "scope": "One in-memory ledger; restart loses receipts."
+}

@@ -21,7 +21,7 @@ npm ci --ignore-scripts
 npm run verify
 ```
 
-`verify` runs strict TypeScript checking, 15 Node tests and two real demo subprocesses whose stdout must byte-match the committed outputs. Each subprocess uses module-relative paths and a 10-second timeout. The CI job uses the same lockfile and command. Registry access is needed only to install development dependencies.
+`verify` runs strict TypeScript checking, 28 Node tests and three real demo subprocesses whose stdout must byte-match the committed outputs. Each subprocess uses module-relative paths and a 10-second timeout. The CI job uses the same lockfile and command. Registry access is needed only to install development dependencies.
 
 ## Inspect the replay limitation
 
@@ -56,7 +56,15 @@ flowchart TD
     D -->|No| F["Resolve"]
 ```
 
-A wait-all policy produces a complete failure report but cannot terminate a handler that never settles. Callback execution is concurrent cooperative JavaScript, not worker isolation. Error payloads remain local; a future HTTP adapter must define safe redaction. No network, authentication, signatures, delivery retries, cancellation, durability, idempotency or production throughput claim is included here. Proxies/hostile callbacks are outside the local trusted-callback contract.
+A wait-all policy produces a complete failure report but cannot terminate a handler that never settles. Callback execution is concurrent cooperative JavaScript, not worker isolation. Error payloads remain local; a future HTTP adapter must define safe redaction. The raw dispatcher has no deduplication. An optional process-local completion ledger is now available; see below. No network, authentication, signatures, automatic delivery retries, cancellation, durability or production throughput claim is included here. Proxies/hostile callbacks are outside the local trusted-callback contract.
+
+## Optional process-local replay
+
+```sh
+node demo-ledger.mjs
+```
+
+`MemoryReplay` skips handlers already recorded as successful, retries failed handlers on an explicit replay, rejects changed event content/plans and prevents same-event overlap in one process. In the demo, audit executes once and notification twice; a third delivery executes neither. [Contract, actual counts, conflict/capacity errors and crash limits](REPLAY_LEDGER.md). This is in-memory suppression, not durable exactly-once execution.
 
 ## Original work and primary-source context
 
@@ -70,4 +78,4 @@ Development-only dependency licenses: TypeScript 5.9.3 (Apache-2.0), @types/node
 
 5 December 2026, Node 24.22.3/Linux: strict typecheck, all 12 runtime tests and demo subprocess comparison passed. Tests include every primitive kind, frozen Error identity, object coercion, sync/async/thenable failures, deterministic gate-based completion, registration/event mutation, invalid input and repeated-event controls. These small correctness cases are not load measurements.
 
-The evening increment adds an actual manual-replay limitation demo and three verifier regressions (15 tests in the configured full suite). [Evidence and contract decisions](VERIFYING_REPLAY.md). Next: add explicit per-handler replay/idempotency semantics with a tested failure/recovery contract, then a loopback receiver. Move the complete candidate into its own repository only after the intended delivery checklist passes; do not count this incubator as a new weekly repository delivery. Data Quality Lab and existing showcases remain separate.
+The evening increment adds an actual manual-replay limitation demo and three verifier regressions (15 tests in the configured full suite). [Evidence and contract decisions](VERIFYING_REPLAY.md). On 6 December, 13 replay tests and a third walkthrough add a bounded in-memory per-handler completion ledger. [Replay contract](REPLAY_LEDGER.md). Next: define persistent recovery semantics and then add a loopback receiver. Move the complete candidate into its own repository only after the intended delivery checklist passes; do not count this incubator as a new weekly repository delivery. Data Quality Lab and existing showcases remain separate.
