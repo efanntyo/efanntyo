@@ -6,7 +6,7 @@ Inventory updated: 6 December 2026; see the dated review for commit-specific che
 | --- | --- |
 | [LMS-laravel-](https://github.com/efanntyo/LMS-laravel-) | Offline retrieval + local HTTP success/error walkthrough, 16 tests and 16-case synthetic recall/abstention evaluation |
 | [gymflex-server-](https://github.com/efanntyo/gymflex-server-) | Strict TypeScript + SQLite + optional member-token auth; database setup guard, 16 runtime tests and three walkthroughs |
-| [python-data-quality-lab](https://github.com/efanntyo/python-data-quality-lab) | Runnable Python CSV validation CLI; inventory/maintenance schemas, clean/reject reports, 36 tests, explicit numeric/date cross-field rules, three reproducible demos and passing Python 3.11–3.13 CI |
+| [python-data-quality-lab](https://github.com/efanntyo/python-data-quality-lab) | Runnable Python CSV validation CLI; inventory/maintenance schemas, clean/reject reports, 44 tests, explicit numeric/date cross-field rules, nine isolated scaling measurements and three reproducible demos and passing Python 3.11–3.13 CI |
 | [gymfelx-Mobile-](https://github.com/efanntyo/gymfelx-Mobile-) | Planning; no application source |
 | [gymflex-admin-panel-](https://github.com/efanntyo/gymflex-admin-panel-) | Planning; no application source |
 | [gymflex-localadminpanel-](https://github.com/efanntyo/gymflex-localadminpanel-) | Planning; no application source |

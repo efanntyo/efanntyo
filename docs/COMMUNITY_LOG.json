@@ -394,6 +394,22 @@
       "priority_signal": "PR created Dec4 with author coordination in linked issue, two core review requests and 53 successful/one skipped checks observed. Direct async-backend compatibility relevance. No repository-wide popularity trend claim.",
       "verification": "Read full recent PR patch, original issue and all returned comments/reviews; source hash checked. Original mocked SSL/BIO control on Python3.12.16/Linux: installed and three exact PR methods deliver pre-FIN chunk once, EOF once, SHUTDOWN/close once; initial is_closing differs false/true. No TLS handshake/sendfile/full-build/suite validation. AI disclosed; reload/API author/time verified.",
       "evidence_path": "docs/community/reproductions/cpython-163175-resume.py"
+    },
+    {
+      "comment_id": 7452788049,
+      "repository": "python-jsonschema/jsonschema",
+      "issue_or_pr_number": 1615,
+      "url": "https://github.com/python-jsonschema/jsonschema/issues/1615#issuecomment-7452788049",
+      "posted_at_utc": "2026-12-06T06:09:58Z",
+      "posted_at_wib": "2026-12-06T13:09:58+07:00",
+      "date_wib": "2026-12-06",
+      "topic": "Identity-key lifetime and generator NaN regression in proposed uniqueness optimization",
+      "status": "published_verified",
+      "thread_created_at": "2026-12-05T08:12:40Z",
+      "checked_at_wib": "2026-12-06T13:12:20+07:00",
+      "priority_signal": "New Dec5 optimization issue with a concrete patch and linked proposal branch. Direct data-validation/testing relevance; selected for a distinct executable boundary case, not historical stars or a Trending claim.",
+      "verification": "Read complete issue/patch and all comments (none before posting), CONTRIBUTING.rst and repository policy paths. Exact six helper functions from mainc17aa660/proposal91d99d26 source pins and SHA256 hashes; original CPython3.12.16/Linux probe: retained-list/shared-object controls agree, fresh-NaN generator main=True/100values, proposal=False/3values/2IDs. Minimal expression also reproduced. Isolated helper scope, ordinary list validation not claimed broken, no full build/suite. AI disclosed; verified browser identity, reload permalink and API author/time.",
+      "evidence_path": "docs/community/reproductions/jsonschema-1615-generator.py"
     }
   ],
   "pull_requests": [
