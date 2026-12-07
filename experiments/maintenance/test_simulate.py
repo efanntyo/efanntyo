@@ -1,4 +1,5 @@
 import unittest
+import json
 from simulate import events, simulate
 
 class SimulationTests(unittest.TestCase):
@@ -29,6 +30,36 @@ class SimulationTests(unittest.TestCase):
         for args in [([], 0), ([(0, -1)], 1), ([(-1, 1)], 1)]:
             with self.assertRaises(ValueError):
                 simulate(*args)
+
+    def test_nonfinite_minutes_are_rejected_before_queue_processing(self):
+        for value in (float('nan'), float('inf'), -float('inf')):
+            for jobs in ([(value, 10)], [(0, value)], [(480, value)]):
+                with self.subTest(value=value, jobs=jobs), self.assertRaises(ValueError):
+                    simulate(iter(jobs), 1)
+            with self.subTest(horizon=value), self.assertRaises(ValueError):
+                simulate([], 1, value)
+
+    def test_boolean_text_and_unrepresentable_minutes_are_not_numbers(self):
+        for value in (True, False, '10', None, 10 ** 1000):
+            for args in [([(value, 10)], 1), ([(0, value)], 1), ([], 1, value)]:
+                with self.subTest(kind=type(value).__name__), self.assertRaises(ValueError):
+                    simulate(*args)
+
+    def test_finite_operands_cannot_overflow_schedule_or_capacity(self):
+        cases = [([(1e308, 1e308)], 1, 1.5e308),
+                 ([(0, 1e308), (0, 1e308)], 1, 1.5e308),
+                 ([], 2, 1e308), ([], 10 ** 1000, 480.0)]
+        for args in cases:
+            with self.subTest(technicians=args[1]), self.assertRaises(ValueError):
+                simulate(*args)
+
+    def test_finite_fractional_generator_and_strict_json_round_trip(self):
+        result = simulate(iter([(0.25, 0.5), (0.25, 0.5), (1.25, 100)]), 1, 1.25)
+        self.assertEqual(result['arrivals'], 2)
+        self.assertEqual(result['completed_in_shift'], 2)
+        self.assertEqual(result['mean_wait_minutes_all_arrivals'], 0.25)
+        self.assertEqual(result['utilization_in_shift'], 0.8)
+        self.assertEqual(json.loads(json.dumps(result, allow_nan=False)), result)
 
 if __name__ == '__main__':
     unittest.main()
