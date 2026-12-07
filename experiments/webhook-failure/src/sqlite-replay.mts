@@ -5,8 +5,8 @@ import { dispatch } from './dispatch.mts';
 import type { Handler, SyntheticEvent } from './dispatch.mts';
 import { prepareReplay, ReplayBusy, ReplayCapacity, ReplayConflict } from './replay.mts';
 import type { ReplayResult } from './replay.mts';
+import { REPLAY_APPLICATION, REPLAY_SCHEMA_VERSION } from './replay-schema.mts';
 
-const APPLICATION = 0x57484c31;
 export class SqliteReplay {
   #db: DatabaseSync;
   #maxEvents: number;
@@ -28,8 +28,8 @@ export class SqliteReplay {
             completed TEXT NOT NULL, owner TEXT,
             active INTEGER NOT NULL CHECK(active IN (0,1)),
             CHECK ((active = 0 AND owner IS NULL) OR (active = 1 AND owner IS NOT NULL))
-          ) STRICT; PRAGMA application_id = ${APPLICATION}; PRAGMA user_version = 1;`);
-        } else if (app !== APPLICATION || version !== 1) {
+          ) STRICT; PRAGMA application_id = ${REPLAY_APPLICATION}; PRAGMA user_version = ${REPLAY_SCHEMA_VERSION};`);
+        } else if (app !== REPLAY_APPLICATION || version !== REPLAY_SCHEMA_VERSION) {
           throw new Error('unrecognized replay database or schema version; database preserved');
         }
       });

@@ -1,0 +1,13 @@
+{
+  "exitCode": 23,
+  "receipt": {
+    "eventId": "synthetic-interruption",
+    "state": "reserved",
+    "completed": ["audit:v1"],
+    "pending": ["notify:v1"]
+  },
+  "syntheticEffects": { "audit": 1, "notify": 1 },
+  "replay": "ReplayBusy",
+  "replayCallbacks": 0,
+  "databaseUnchanged": true
+}

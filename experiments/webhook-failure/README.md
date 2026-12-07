@@ -21,7 +21,7 @@ npm ci --ignore-scripts
 npm run verify
 ```
 
-`verify` runs strict TypeScript checking, 38 Node tests, the three original demo subprocesses whose stdout must byte-match committed outputs, and a self-checking three-process SQLite restart walkthrough. Each subprocess uses module-relative paths and a 10-second timeout. The CI job uses the same lockfile and command. Registry access is needed only to install development dependencies.
+`verify` runs strict TypeScript checking, 46 Node tests, the three original demo subprocesses whose stdout must byte-match committed outputs, a self-checking three-process SQLite restart walkthrough, and an interrupted-process evidence walkthrough. Each subprocess uses module-relative paths and a 10-second timeout. The CI job uses the same lockfile and command. Registry access is needed only to install development dependencies.
 
 ## Inspect the replay limitation
 
@@ -83,3 +83,7 @@ The evening increment adds an actual manual-replay limitation demo and three ver
 ## Optional local SQLite receipts
 
 Run `node demo-sqlite.mjs` to verify partial recovery across three fresh processes using temporary synthetic files. Audit remains at one call; notification reaches two; the completed duplicate runs neither handler. [Quickstart, API, reservation semantics, storage-failure controls and limits](SQLITE_REPLAY.md). An interrupted active event is deliberately blocked; external effects and receipt writes are not one transaction.
+
+## Inspect interrupted work
+
+Run `node demo-interruption.mjs` for an intentional child-process exit after a synthetic effect but before its success receipt. The read-only inspector exposes the remaining reservation, replay stays blocked with zero callbacks, and database bytes remain unchanged. [Expected evidence, API and safe interpretation](INSPECTING_INTERRUPTION.md). Pending receipts do not prove an effect was absent; no automatic reset is implemented.

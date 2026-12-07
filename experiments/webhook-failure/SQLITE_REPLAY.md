@@ -59,6 +59,10 @@ A handler may perform its effect and then reject, or receipt persistence may fai
 
 ## Validation and scope
 
-7 December 2026, Node 24.22.3/Linux: locked development installation, strict TypeScript check and all **38 tests** pass. Ten new tests cover actual process restarts, same-event exclusion across connections and a child process, refusal to close active work, forced process interruption, persistent conflicts/capacity, invalid payloads, sibling success, repeated failed effects, unrelated schema preservation, malformed stored receipts and injected receipt-write failure. The three historical demo outputs still byte-match; the new restart walkthrough also runs in `npm run verify` and CI.
+At the midday increment on 7 December 2026, Node 24.22.3/Linux: locked development installation, strict TypeScript check and all **38 tests** pass. Ten new tests cover actual process restarts, same-event exclusion across connections and a child process, refusal to close active work, forced process interruption, persistent conflicts/capacity, invalid payloads, sibling success, repeated failed effects, unrelated schema preservation, malformed stored receipts and injected receipt-write failure. The three historical demo outputs still byte-match; the new restart walkthrough also runs in `npm run verify` and CI.
 
 The new tests intentionally demonstrate ambiguous-effect limits. They do not establish a production receiver, authentication/signatures, automatic retry scheduling, global distributed coordination, complete crash recovery or arbitrary schema migration. Efanntyo implemented the adapter, tests and demos as new independent portfolio work using synthetic events. Original repository MIT terms and pinned development dependency licenses are unchanged. Next: a reviewed interrupted-event reconciliation contract, then the loopback receiver and delivery checklist.
+
+## Read-only interruption evidence — evening increment
+
+The [interruption walkthrough](INSPECTING_INTERRUPTION.md) now pairs a read-only receipt inspection with an actual stopped child and independent synthetic effect counters. Notification can have an effect without a success receipt; replay remains blocked. Eight additional tests bring the current suite to 46. Writer reservation behavior and schema remain unchanged; no reconciliation/reset operation is added.
