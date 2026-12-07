@@ -8,6 +8,16 @@ export class ReplayConflict extends Error {}
 export class ReplayBusy extends Error {}
 export class ReplayCapacity extends Error {}
 
+/** Shared validated immutable input and canonical identity for both ledger adapters. */
+export function prepareReplay(event: SyntheticEvent, handlers: readonly Handler[]) {
+  const input = prepare(event, handlers);
+  const payload = jsonSnapshot(input.event.payload);
+  const delivered = Object.freeze({ ...input.event, payload });
+  return { event: delivered, handlers: input.handlers,
+    signature: JSON.stringify([delivered.type, payload]),
+    plan: JSON.stringify(input.handlers.map(h => h.id)) };
+}
+
 /** Copy JSON data without coercion/toJSON; sort object keys and freeze every container. */
 function jsonSnapshot(value: unknown, ancestors = new Set<object>()): unknown {
   if (value === null || typeof value === 'string' || typeof value === 'boolean') return value;
@@ -49,11 +59,9 @@ export class MemoryReplay {
   }
 
   async deliver(event: SyntheticEvent, handlers: readonly Handler[]): Promise<ReplayResult> {
-    const input = prepare(event, handlers);
-    const payload = jsonSnapshot(input.event.payload);
-    const delivered = Object.freeze({ ...input.event, payload });
-    const signature = JSON.stringify([delivered.type, payload]);
-    const plan = JSON.stringify(input.handlers.map(h => h.id));
+    const input = prepareReplay(event, handlers);
+    const delivered = input.event;
+    const { signature, plan } = input;
     let receipt = this.#receipts.get(delivered.id);
     if (receipt) {
       if (receipt.signature !== signature || receipt.plan !== plan) throw new ReplayConflict('event id conflicts with its recorded type, payload or ordered handler IDs');

@@ -61,12 +61,12 @@ Conflicting, busy or capacity-exhausted deliveries reject before the execution s
 
 ## Limits that remain
 
-- A new ledger instance, process restart or another process loses/does not share receipts. No database, distributed lock, network receiver or persistence is implemented.
+- A new ledger instance, process restart or another process loses/does not share receipts. `MemoryReplay` does not use a database or share state. The separate [SqliteReplay adapter](SQLITE_REPLAY.md) now offers local persisted receipts and reservations, with explicit interrupted-event limits.
 - A handler can perform an external side effect and then throw or the process can stop before its success is recorded. Replaying that handler can duplicate the effect; a test deliberately demonstrates this. An external side effect and the in-memory receipt are not one transaction.
 - An unresolved handler keeps the event active indefinitely. There is no timeout/cancellation policy; an expiry must not introduce overlapping work without an explicit design.
 - Capacity bounds the number of retained events, not payload bytes, handler counts or callback runtime. This is a modest local demonstration with no throughput or production-readiness claim.
 
-Next: define the persistent receipt/side-effect boundary and recovery protocol before adding a multi-process or HTTP adapter. Preserve the raw replay baseline for comparison.
+The separate [SQLite increment](SQLITE_REPLAY.md) implements persistent receipts without changing these in-memory guarantees. Interrupted-event reconciliation and the HTTP receiver remain pending. Preserve the raw replay baseline for comparison.
 
 ## Validation and authorship
 

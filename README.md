@@ -33,7 +33,7 @@ The maintenance lab also includes a [270-scenario workload evaluation](experimen
 
 A separate [repair-duration evaluation](experiments/maintenance/SERVICE_VARIABILITY.md) compares three equal-mean service models using paired workloads, realized repair totals and uncertainty intervals. Verify it with `python3 experiments/maintenance/demo_service_variability.py`.
 
-An additional [Webhook Failure Lab candidate](experiments/webhook-failure/README.md) is under development inside this repository. Compare the [raw manual-replay baseline](experiments/webhook-failure/VERIFYING_REPLAY.md) with the new [process-local completion ledger](experiments/webhook-failure/REPLAY_LEDGER.md). It is not yet a separately delivered repository.
+An additional [Webhook Failure Lab candidate](experiments/webhook-failure/README.md) is under development inside this repository. Compare the [raw manual-replay baseline](experiments/webhook-failure/VERIFYING_REPLAY.md) with the new [process-local completion ledger](experiments/webhook-failure/REPLAY_LEDGER.md). The optional [SQLite receipt adapter](experiments/webhook-failure/SQLITE_REPLAY.md) now demonstrates restart recovery between settled attempts; interrupted active events remain blocked. It is not yet a separately delivered repository.
 
 These are new portfolio demonstrations using synthetic data. [Full repository index](docs/PROJECTS.md) · [Development roadmap](docs/ROADMAP.md) · [Source and contribution policy](CONTRIBUTING.md) · [Community contributions](docs/COMMUNITY.md)
 
