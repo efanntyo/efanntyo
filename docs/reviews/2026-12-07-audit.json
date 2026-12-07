@@ -1,0 +1,429 @@
+[
+  {
+    "repo": "LMS-laravel-",
+    "head": "8d3ea50bcd3ae5cc9e6292ba92b11f3292cf1221",
+    "description": "LMS Retrieval Lab: offline Python BM25 lesson search with source citations, input validation and regression tests. Laravel application source remains unpublished.",
+    "topics": [
+      "bm25",
+      "information-retrieval",
+      "python"
+    ],
+    "fork": false,
+    "latest_runs": [
+      {
+        "id": 47103195313,
+        "name": "Tests",
+        "status": "completed",
+        "conclusion": "success",
+        "run_number": 7,
+        "jobs_url": "https://api.github.com/repos/efanntyo/LMS-laravel-/actions/runs/47103195313/jobs",
+        "logs_url": "https://api.github.com/repos/efanntyo/LMS-laravel-/actions/runs/47103195313/logs",
+        "workflow_id": 434769380
+      }
+    ],
+    "broken_readme_links": [],
+    "source_paths": [
+      "demo.py",
+      "demo_service.py",
+      "evaluate.py",
+      "search.py",
+      "service.py",
+      "test_demo_service.py",
+      "test_evaluate.py",
+      "test_search.py",
+      "test_service.py",
+      "vendor/__init__.py",
+      "vendor/rank_bm25.py"
+    ],
+    "status": "runnable",
+    "license_notice_paths": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.md",
+      "vendor/LICENSE.rank_bm25"
+    ],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "readme_code_blocks": [
+      "git clone https://github.com/efanntyo/LMS-laravel-.git lms-retrieval-lab\ncd lms-retrieval-lab\n",
+      "python3 -m venv .venv\n.venv/bin/python -m pip install -r requirements.txt\n.venv/bin/python demo.py\n",
+      "py -m venv .venv\n.venv\\Scripts\\python.exe -m pip install -r requirements.txt\n.venv\\Scripts\\python.exe demo.py\n",
+      "python -m venv .venv\n# Activate the environment using your platform's standard command.\npython -m pip install -r requirements.txt\npython search.py \"HTTP 409 capacity\"\npython -m unittest -v\n",
+      "python evaluate.py\npython evaluate.py --k 1 2 3\n"
+    ]
+  },
+  {
+    "repo": "gymflex-server-",
+    "head": "9e3e41edd804cddbd93841729e0992cdfa8b7e35",
+    "description": "Gymflex API Lab: runnable Node.js booking API with request validation, capacity limits and concurrent regression tests. Synthetic portfolio demo.",
+    "topics": [
+      "nodejs",
+      "rest-api",
+      "software-testing"
+    ],
+    "fork": false,
+    "latest_runs": [
+      {
+        "id": 47008494307,
+        "name": "Tests",
+        "status": "completed",
+        "conclusion": "success",
+        "run_number": 10,
+        "jobs_url": "https://api.github.com/repos/efanntyo/gymflex-server-/actions/runs/47008494307/jobs",
+        "logs_url": "https://api.github.com/repos/efanntyo/gymflex-server-/actions/runs/47008494307/logs",
+        "workflow_id": 434771220
+      }
+    ],
+    "broken_readme_links": [],
+    "source_paths": [
+      "scripts/demo-auth.mjs",
+      "scripts/demo-sqlite.mjs",
+      "scripts/demo.mjs",
+      "src/auth.mts",
+      "src/contracts.ts",
+      "src/server.mjs",
+      "src/server.mts",
+      "src/sqlite-store.mjs",
+      "src/sqlite-store.mts",
+      "test/api.test.mjs",
+      "test/auth.test.mjs",
+      "test/schema.test.mjs",
+      "test/sqlite.test.mjs",
+      "type-tests/store-contract.mts"
+    ],
+    "status": "runnable",
+    "license_notice_paths": [
+      "LICENSE",
+      "THIRD_PARTY_NOTICES.md",
+      "licenses/express-MIT.txt"
+    ],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "readme_code_blocks": [
+      "git clone https://github.com/efanntyo/gymflex-server-.git gymflex-api-lab\ncd gymflex-api-lab\nnpm run demo\n",
+      "npm ci\nnpm run typecheck\nnpm test\nnpm start\n",
+      "curl http://127.0.0.1:3000/classes\ncurl -X POST http://127.0.0.1:3000/bookings -H 'Content-Type: application/json' -d '{\"classId\":\"strength-101\",\"memberId\":\"demo-1\"}'\n",
+      "npm run demo:sqlite\n",
+      "GYMFLEX_DB=./bookings.sqlite npm start\n# In another terminal:\ncurl -X POST http://127.0.0.1:3000/bookings -H 'Content-Type: application/json' -d '{\"classId\":\"strength-101\",\"memberId\":\"demo-1\"}'\ncurl http://127.0.0.1:3000/classes\n"
+    ]
+  },
+  {
+    "repo": "gymfelx-Mobile-",
+    "head": "32451c03b96343e880824178ca44dd954f074fe3",
+    "description": "Gymflex Mobile: planned class discovery and booking interface. Planning documentation only; application source is not yet published.",
+    "topics": [
+      "project-planning"
+    ],
+    "fork": false,
+    "latest_runs": [],
+    "broken_readme_links": [],
+    "source_paths": [],
+    "status": "planning",
+    "license_notice_paths": [],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "readme_code_blocks": []
+  },
+  {
+    "repo": "gymflex-admin-panel-",
+    "head": "a1e9db5a6812f9ad0e680ed2ce31acce7505f4da",
+    "description": "Gymflex Admin Panel: planned class, capacity and booking administration. Planning documentation only; application source is not yet published.",
+    "topics": [
+      "project-planning"
+    ],
+    "fork": false,
+    "latest_runs": [],
+    "broken_readme_links": [],
+    "source_paths": [],
+    "status": "planning",
+    "license_notice_paths": [],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "readme_code_blocks": []
+  },
+  {
+    "repo": "gymflex-localadminpanel-",
+    "head": "b4f6e6a777584546b270c18ba3f9665037b67d0b",
+    "description": "Gymflex Local Admin Panel: planned branch attendance and capacity workflows. Planning documentation only; application source is not yet published.",
+    "topics": [
+      "project-planning"
+    ],
+    "fork": false,
+    "latest_runs": [],
+    "broken_readme_links": [],
+    "source_paths": [],
+    "status": "planning",
+    "license_notice_paths": [],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "readme_code_blocks": []
+  },
+  {
+    "repo": "Videbuck-mobile-",
+    "head": "ebc44697fb8410df8cffc35f0320088576da167f",
+    "description": "Videbuck Mobile: planned video-content mobile client. Planning documentation only; application source is not yet published.",
+    "topics": [
+      "project-planning"
+    ],
+    "fork": false,
+    "latest_runs": [],
+    "broken_readme_links": [],
+    "source_paths": [],
+    "status": "planning",
+    "license_notice_paths": [],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "readme_code_blocks": []
+  },
+  {
+    "repo": "videbucks-admin-",
+    "head": "a32decf2bfd38dc2bf632054730608b2c9a1da62",
+    "description": "Videbucks Administration: planned content and account management interface. Planning documentation only; application source is not yet published.",
+    "topics": [
+      "project-planning"
+    ],
+    "fork": false,
+    "latest_runs": [],
+    "broken_readme_links": [],
+    "source_paths": [],
+    "status": "planning",
+    "license_notice_paths": [],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "readme_code_blocks": []
+  },
+  {
+    "repo": "videbucks-server-",
+    "head": "a5afb70cd9e782cf04678eb1734df7a121dea172",
+    "description": "Videbucks Backend: planned content metadata and account API. Planning documentation only; application source is not yet published.",
+    "topics": [
+      "project-planning"
+    ],
+    "fork": false,
+    "latest_runs": [],
+    "broken_readme_links": [],
+    "source_paths": [],
+    "status": "planning",
+    "license_notice_paths": [],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "readme_code_blocks": []
+  },
+  {
+    "repo": "videbuck-web-",
+    "head": "1897cc82206407123687cc81dc5658326c26eb80",
+    "description": "Videbuck Web: planned browser interface for video-content discovery. Planning documentation only; application source is not yet published.",
+    "topics": [
+      "project-planning"
+    ],
+    "fork": false,
+    "latest_runs": [],
+    "broken_readme_links": [],
+    "source_paths": [],
+    "status": "planning",
+    "license_notice_paths": [],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "readme_code_blocks": []
+  },
+  {
+    "repo": "Laundry-flutter-",
+    "head": "6f13398648dcf0f87adc49f251071d575c081b79",
+    "description": "Laundry Flutter: planned order intake and laundry-status mobile workflow. Planning documentation only; application source is not yet published.",
+    "topics": [
+      "project-planning"
+    ],
+    "fork": false,
+    "latest_runs": [],
+    "broken_readme_links": [],
+    "source_paths": [],
+    "status": "planning",
+    "license_notice_paths": [],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "readme_code_blocks": []
+  },
+  {
+    "repo": "PHP-PDF-processing-",
+    "head": "0f802ecf408648c51a03169ec169037ddf517e05",
+    "description": "PHP PDF Processing: planned input-validation and document-generation tools. Planning documentation only; application source is not yet published.",
+    "topics": [
+      "project-planning"
+    ],
+    "fork": false,
+    "latest_runs": [],
+    "broken_readme_links": [],
+    "source_paths": [],
+    "status": "planning",
+    "license_notice_paths": [],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "readme_code_blocks": []
+  },
+  {
+    "repo": "efanntyo",
+    "head": "8bbdbb5b6a82551cdfe1719e4bd7a9c87d877103",
+    "description": "Software development and applied AI portfolio with selected client engagements, technical background and professional links.",
+    "topics": [
+      "applied-ai",
+      "automation",
+      "portfolio",
+      "python",
+      "software-development"
+    ],
+    "fork": false,
+    "latest_runs": [
+      {
+        "id": 47647670222,
+        "name": "Tests",
+        "status": "completed",
+        "conclusion": "success",
+        "run_number": 36,
+        "jobs_url": "https://api.github.com/repos/efanntyo/efanntyo/actions/runs/47647670222/jobs",
+        "logs_url": "https://api.github.com/repos/efanntyo/efanntyo/actions/runs/47647670222/logs",
+        "workflow_id": 434769172
+      }
+    ],
+    "broken_readme_links": [],
+    "source_paths": [
+      "docs/community/reproductions/bm25-64-buffer-boundary.py",
+      "docs/community/reproductions/cpython-162757-rotator.py",
+      "docs/community/reproductions/cpython-162902-csv.py",
+      "docs/community/reproductions/cpython-162972-argparse.py",
+      "docs/community/reproductions/cpython-162972-formatter314.py",
+      "docs/community/reproductions/cpython-163005-order.py",
+      "docs/community/reproductions/cpython-163015-two-level.py",
+      "docs/community/reproductions/cpython-163030-nan.py",
+      "docs/community/reproductions/cpython-163052-trailing.py",
+      "docs/community/reproductions/cpython-163065-user-errors.py",
+      "docs/community/reproductions/cpython-163095-nonzero-flags.py",
+      "docs/community/reproductions/cpython-163108-trigger-changes.py",
+      "docs/community/reproductions/cpython-163111-close-order.py",
+      "docs/community/reproductions/cpython-163113-active-deadline.py",
+      "docs/community/reproductions/cpython-163116-str-encode.py",
+      "docs/community/reproductions/cpython-163171-century.py",
+      "docs/community/reproductions/cpython-163174-refcounts.py",
+      "docs/community/reproductions/cpython-163175-resume.py",
+      "docs/community/reproductions/cpython-163191-partial-crc.py",
+      "docs/community/reproductions/jsonschema-1615-generator.py",
+      "docs/community/reproductions/node-67353.cjs",
+      "docs/community/reproductions/node-67841.cjs",
+      "experiments/maintenance/batch.py",
+      "experiments/maintenance/demo.py",
+      "experiments/maintenance/demo_sensitivity.py",
+      "experiments/maintenance/demo_service_variability.py",
+      "experiments/maintenance/plot_batch.py",
+      "experiments/maintenance/plot_sensitivity.py",
+      "experiments/maintenance/plot_service_variability.py",
+      "experiments/maintenance/render_results.py",
+      "experiments/maintenance/sensitivity.py",
+      "experiments/maintenance/service_variability.py",
+      "experiments/maintenance/simulate.py",
+      "experiments/maintenance/test_batch.py",
+      "experiments/maintenance/test_demo_sensitivity.py",
+      "experiments/maintenance/test_demo_service_variability.py",
+      "experiments/maintenance/test_sensitivity.py",
+      "experiments/maintenance/test_service_variability.py",
+      "experiments/maintenance/test_simulate.py",
+      "experiments/webhook-failure/demo-ledger.mjs",
+      "experiments/webhook-failure/demo-replay.mjs",
+      "experiments/webhook-failure/demo.mjs",
+      "experiments/webhook-failure/src/dispatch.mts",
+      "experiments/webhook-failure/src/replay.mts",
+      "experiments/webhook-failure/tests/dispatch.test.mjs",
+      "experiments/webhook-failure/tests/replay.test.mjs",
+      "experiments/webhook-failure/tests/walkthrough.test.mjs",
+      "experiments/webhook-failure/verify-demo.mjs"
+    ],
+    "status": "runnable",
+    "license_notice_paths": [
+      "LICENSE"
+    ],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "readme_code_blocks": []
+  },
+  {
+    "repo": "rank_bm25",
+    "head": "47aa3ddf8dc1ebeb7ef4e65f2b4536af44594099",
+    "description": "Contribution fork of dorianbrown/rank_bm25 for documentation examples and regression verification.",
+    "topics": [],
+    "fork": true,
+    "latest_runs": [],
+    "broken_readme_links": [],
+    "source_paths": [
+      "rank_bm25.py",
+      "setup.py",
+      "tests/test_loading.py",
+      "version.py"
+    ],
+    "status": "contribution fork",
+    "license_notice_paths": [
+      "LICENSE"
+    ],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "readme_code_blocks": [
+      "pip install rank_bm25\n",
+      "pip install git+ssh://git@github.com/dorianbrown/rank_bm25.git\n",
+      "from rank_bm25 import BM25Okapi\n\ncorpus = [\n    \"Hello there good man!\",\n    \"It is quite windy in London\",\n    \"How is the weather today?\"\n]\n\ntokenized_corpus = [doc.split(\" \") for doc in corpus]\n\nbm25 = BM25Okapi(tokenized_corpus)\n# <rank_bm25.BM25Okapi at 0x1047881d0>\n",
+      "query = \"windy London\"\ntokenized_query = query.split(\" \")\n\ndoc_scores = bm25.get_scores(tokenized_query)\n# array([0.        , 0.93729472, 0.        ])\n",
+      "bm25.get_top_n(tokenized_query, corpus, n=1)\n# ['It is quite windy in London']\n"
+    ]
+  },
+  {
+    "repo": "python-data-quality-lab",
+    "head": "dff0dcaadbe88662ae9d419b18d48bab60412a1f",
+    "description": "Deterministic CSV validation and normalization for synthetic inventory and maintenance exports. Python CLI, clean/reject reports, tests and reproducible demos.",
+    "topics": [
+      "csv-validation",
+      "data-quality",
+      "python",
+      "software-testing"
+    ],
+    "fork": false,
+    "latest_runs": [
+      {
+        "id": 47647424351,
+        "name": "Tests",
+        "status": "completed",
+        "conclusion": "success",
+        "run_number": 5,
+        "jobs_url": "https://api.github.com/repos/efanntyo/python-data-quality-lab/actions/runs/47647424351/jobs",
+        "logs_url": "https://api.github.com/repos/efanntyo/python-data-quality-lab/actions/runs/47647424351/logs",
+        "workflow_id": 441238588
+      }
+    ],
+    "broken_readme_links": [],
+    "source_paths": [
+      "benchmark_scaling.py",
+      "demo.py",
+      "dq_lab/__init__.py",
+      "dq_lab/__main__.py",
+      "dq_lab/core.py",
+      "tests/test_benchmark.py",
+      "tests/test_quality.py",
+      "tests/test_rules.py",
+      "tests/test_verify_scaling.py",
+      "verify_scaling.py"
+    ],
+    "status": "runnable",
+    "license_notice_paths": [
+      "LICENSE"
+    ],
+    "temporary_paths": [],
+    "bounded_secret_pattern_paths": [],
+    "readme_code_blocks": [
+      "git clone https://github.com/efanntyo/python-data-quality-lab.git\ncd python-data-quality-lab\npython3 demo.py\n",
+      "inventory: 8 total / 2 accepted / 6 rejected; source unchanged; overwrite refused\nmaintenance: 4 total / 2 accepted / 2 rejected; source unchanged; overwrite refused\ncross-field: 4 total / 2 accepted / 2 rejected; source unchanged; overwrite refused\nPASS: all three CLI workflows verified; temporary outputs removed\n",
+      "python3 -m dq_lab examples/inventory.csv --schema examples/inventory.schema.json --output out-inventory\n",
+      "{\"accepted\": 2, \"errors_by_code\": {\"duplicate_key\": 2, \"invalid_value\": 4}, \"rejected\": 6, \"total\": 8}\n",
+      "sku,warehouse,quantity,unit_cost,snapshot_date\nPIPE-001,WH-A,12,12500,2026-12-05\n",
+      "python3 -m dq_lab examples/maintenance.csv --schema examples/maintenance.schema.json --output out-maintenance\n",
+      "{\n  \"version\": 1,\n  \"columns\": {\n    \"sku\": {\"type\": \"string\"},\n    \"quantity\": {\"type\": \"integer\", \"min\": \"0\"},\n    \"checked_on\": {\"type\": \"date\", \"required\": false}\n  },\n  \"unique_by\": [\"sku\"]\n}\n",
+      "flowchart TD\n    A[\"CSV bytes + JSON schema\"] --> B[\"Parse and check structure\"]\n    B --> C[\"Normalize and validate fields\"]\n    C --> R[\"Check explicit cross-field rules\"]\n    R --> D[\"Reject all duplicate keys\"]\n    D --> E[\"Stage complete artifacts\"]\n    E --> F[\"Publish new output directory\"]\n",
+      "python3 -m unittest discover -s tests -v\npython3 demo.py\n",
+      "python3 verify_scaling.py\n",
+      "python3 -m pip install .\ndq-lab --help\n"
+    ]
+  }
+]
