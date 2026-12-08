@@ -425,6 +425,21 @@
       "topic": "Retained-NaN key bypasses hashability fallback for unhashable float subclasses",
       "status": "published_verified",
       "verification": "Pinned six-helper extraction at c17aa660 and e4e7fdb on CPython3.12.16; top-level/nested subclass True on baseline and TypeError on proposal; ordinary generator/shared-NaN controls pass. GitHub integration403; verified efanntyo browser submission/reload and REST comment GET confirm ID/body/author/timestamp. Full-package suite not run. See reproductions/jsonschema-1615-unhashable-nan.py and JSONSCHEMA_2026_12_08.md."
+    },
+    {
+      "comment_id": 7516506828,
+      "repository": "python-jsonschema/jsonschema",
+      "issue_or_pr_number": 1615,
+      "url": "https://github.com/python-jsonschema/jsonschema/issues/1615#issuecomment-7516506828",
+      "posted_at_utc": "2026-12-08T12:11:55Z",
+      "posted_at_wib": "2026-12-08T19:11:55+07:00",
+      "date_wib": "2026-12-08",
+      "thread_created_at": "2026-12-05T08:12:40Z",
+      "checked_at_wib": "2026-12-08T19:04:14+07:00",
+      "priority_signal": "New same-day issue-author request for a concrete applicable change instead of another long diagnostic comment; direct testing/validation relevance, not a Trending or star-growth claim.",
+      "topic": "Applicable exact-built-in-float NaN key patch with two regression methods",
+      "status": "published_verified",
+      "verification": "Pinned ege-arhan/jsonschema e4e7fdb base; 41 utility tests with two new methods fail with 2 errors before fix; 41 utility+15 type tests pass after fix and after clean git apply in a second checkout on CPython3.12.16. Complete MIT notice retained. Integration403, verified efanntyo browser submission/reload and independent REST author/body/time match. Full suite/lint not run. Patch docs/community/patches/jsonschema-1615 at83d2f11."
     }
   ],
   "pull_requests": [
@@ -470,6 +485,16 @@
       "verified_date_wib": "2026-12-05",
       "source_comment_id": 7433165044,
       "summary": "Author acknowledged the suggested non-closing resume control and added test_resume_reading_after_eof. Inspected the full current PR diff at b11186f102c803ed1e16225a17136177d6fff843: buffered delivery once, EOF once, initial changed is_closing and close once are asserted. PR remains open/unmerged. Author reports main fails only the is_closing assertion; not independently run on an upstream build. No reply sent after repository posting pause."
+    },
+    {
+      "repository": "python-jsonschema/jsonschema",
+      "issue_or_pr_number": 1615,
+      "checked_at_wib": "2026-12-08T19:04:14+07:00",
+      "url": "https://github.com/python-jsonschema/jsonschema/issues/1615#issuecomment-7508243133",
+      "author": "ETCaton",
+      "created_at_utc": "2026-12-08T06:28:01Z",
+      "finding": "Issue author prefers concise links to an applicable commit/branch/change rather than further lengthy diagnostics and asks for a concrete fix. This is a communication preference/request, not an account warning or blanket posting ban.",
+      "action": "Prepared a pinned, applyable patch with failing-before/passing-after tests, attribution and commands; sent one concise verified response. Future replies should link concrete changes and avoid repeated explanations or quota acknowledgements."
     }
   ],
   "posting_restrictions": [
@@ -533,6 +558,13 @@
       "shortfall": 5,
       "evening_new_comments": 0,
       "reason": "Reviewed eligible threads already contained the inspected diagnoses/reproductions or concrete implementation proposals; no distinct independently verified addition was prepared. No generic quota comments or repeated historical finding. Recipient opt-out/human-review restrictions honored."
+    },
+    {
+      "date_wib": "2026-12-08",
+      "verified_comments": 2,
+      "target": 5,
+      "shortfall": 3,
+      "summary": "Midday reproduced subclass finding plus evening applicable-patch follow-up requested by the issue author. Evening slot target met; daily target not met. No generic filler or relabeling of historical comments."
     }
   ],
   "community_checks": [
@@ -797,6 +829,30 @@
         "pytest-dev/pluggy human-owned contribution boundary"
       ],
       "outcome": "One verified comment, session1/2 and daily1/5; shortfall4 remains. rank_bm25 PR67 open/unmerged with empty returned discussion. No quota filler, competing PR or historical recount."
+    },
+    {
+      "date_wib": "2026-12-08",
+      "checked_at_wib": "2026-12-08T19:11:55+07:00",
+      "session": "evening",
+      "new_verified_comments": 1,
+      "evening_target": 1,
+      "daily_verified_comments": 2,
+      "daily_target": 5,
+      "candidates": [
+        {
+          "repository": "python-jsonschema/jsonschema",
+          "number": 1615,
+          "thread_created_at": "2026-12-05T08:12:40Z",
+          "signal": "Same-day issue-author request for a concrete change responding to our midday finding; eligibility verified from original issue created_at.",
+          "decision": "Read full issue and all four prior comments; respond with one concise patch/test link after independent red/green and clean-application verification. No new diagnosis split into quota comments."
+        }
+      ],
+      "restrictions_honored": [
+        "python/cpython automated posting pause",
+        "pytest-dev/pytest actual human review requirement",
+        "pytest-dev/pluggy human-owned contribution boundary"
+      ],
+      "outcome": "One new verified reply; evening1/1. Final daily2/5, shortfall3. rank_bm25 PR67 open/unmerged with no comments returned. No competing PR, new fork, duplicate reply, filler or historical recount."
     }
   ]
 }

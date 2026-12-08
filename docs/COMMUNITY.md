@@ -95,3 +95,9 @@ Aim for at least five useful technical comments per WIB date across the three ex
 ## 8 December 2026 — midday follow-up
 
 Published [one reproduced unhashable-NaN subclass boundary](https://github.com/python-jsonschema/jsonschema/issues/1615#issuecomment-7507893970) after reviewing the contributor response to our iterator finding. [Pinned probe and exact limits](community/reproductions/JSONSCHEMA_2026_12_08.md). Browser/reload and REST verified after integration403. Daily verified count1/5, shortfall4; no claim of target completion. No new rank_bm25 PR67 feedback; recipient restrictions above remain active.
+
+## 8 December 2026 — evening concrete patch follow-up
+
+The jsonschema issue author [requested a concrete applicable change and shorter updates](https://github.com/python-jsonschema/jsonschema/issues/1615#issuecomment-7508243133). Prepared an [attributed patch with exact-base apply/test commands](community/patches/jsonschema-1615/README.md): two new utility tests fail before the fix; 56 utility/type tests pass afterward and after application to a second clean checkout. Full upstream suite/lint not run. [One concise response](https://github.com/python-jsonschema/jsonschema/issues/1615#issuecomment-7516506828) was browser/reload/REST verified at 19:11:55 WIB after integration403.
+
+Evening 1/1; final daily **2/5, shortfall 3**. Future replies should use concrete changes and concise links, respecting the author's preference. No new PR/fork, generic acknowledgement or duplicate diagnosis. rank_bm25 PR67 remains open/unmerged without feedback; recipient restrictions above remain active.
