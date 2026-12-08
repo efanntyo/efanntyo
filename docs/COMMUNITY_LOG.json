@@ -420,7 +420,7 @@
       "head": "efanntyo:docs/persist-tokenized-corpus",
       "state": "open",
       "merged": false,
-      "status_verified_date_wib": "2026-12-07",
+      "status_verified_date_wib": "2026-12-08",
       "validation": "Complete README example executed on Python 3.12.14 and NumPy 2.3.5; allclose passed and doc-2 was returned."
     }
   ],
@@ -480,6 +480,16 @@
       "checked_at_wib": "2026-12-06T08:01:12+07:00",
       "reason": "Current contribution policy requires meaningful human review, understanding and responsibility for every contribution and rejects purely agentic submissions. This run is not evidence of such review; no comment or PR was submitted. This is a policy constraint, not an account-specific warning.",
       "resume_condition": "Obtain actual human review/accountability for a concrete contribution and comply with the current policy before publication. Do not misrepresent review or use another channel to bypass it."
+    },
+    {
+      "repository": "pytest-dev/pluggy",
+      "scope": "Unsupervised agent contribution PRs and automated fork-output promotion",
+      "status": "human_owned_contribution_required_maintainer_policy",
+      "source_url": "https://github.com/pytest-dev/pluggy/issues/840#issuecomment-7144060796",
+      "additional_source_url": "https://github.com/pytest-dev/pluggy/issues/830#issuecomment-6894801178",
+      "checked_at_wib": "2026-12-08T08:04:06+07:00",
+      "reason": "Maintainer rejects automated fork proof/green-suite promotion and requests a PR with the required design and benchmark written and defended by a human, linking the pytest AI policy. Another thread states external AI-driven PRs are currently discouraged. This is a repository-policy observation, not an account-specific warning to efanntyo.",
+      "resume_condition": "Do not submit unattended contribution PRs or promote automated fork output. A concrete contribution must satisfy actual human ownership/review and current recipient policy; do not invent human review or move channels to bypass it."
     }
   ],
   "daily_outcomes": [
@@ -700,6 +710,39 @@
         "pytest-dev/pytest actual human review requirement"
       ],
       "outcome": "No new public comments/PRs. Evening0/1; final verified daily0/5, shortfall5. rank_bm25 PR67 remains open/unmerged without feedback. No duplicate diagnosis, quota filler or competing PR."
+    },
+    {
+      "date_wib": "2026-12-08",
+      "checked_at_wib": "2026-12-08T08:04:06+07:00",
+      "session": "morning",
+      "new_verified_comments": 0,
+      "morning_target": 2,
+      "daily_verified_comments": 0,
+      "daily_target": 5,
+      "candidates": [
+        {
+          "repository": "pytest-dev/pluggy",
+          "number": 840,
+          "thread_created_at": "2026-11-16T09:49:48Z",
+          "url": "https://github.com/pytest-dev/pluggy/issues/840",
+          "signal": "Newest updated eligible returned testing/plugin regression with a detailed performance constraint and maintainer discussion; direct testing relevance, not a Trending/star-growth claim.",
+          "decision": "Read full issue and all four returned comments. Existing late-registration diagnosis, proposed fix and maintainer performance rejection already cover inspected cases. Maintainer requests human-owned PR/benchmark and rejects automated fork-output promotion. No independent novel finding, comment or PR prepared."
+        },
+        {
+          "repository": "pytest-dev/pluggy",
+          "number": 830,
+          "thread_created_at": "2026-11-10T13:42:05Z",
+          "url": "https://github.com/pytest-dev/pluggy/issues/830",
+          "signal": "Eligible compiled-hook discovery regression with concrete patch/testing discussion; lower priority than840.",
+          "decision": "Read full issue and all seven returned comments. Reporter points to newer proposals and calls the report obsolete; maintainer discourages external AI-driven PRs. No duplicate testing suggestion or competing patch sent."
+        }
+      ],
+      "restrictions_honored": [
+        "python/cpython automated posting pause",
+        "pytest-dev/pytest actual human review requirement",
+        "pytest-dev/pluggy human-owned contribution/automated fork-promotion boundary"
+      ],
+      "outcome": "No public comments or PRs. Morning0/2; daily0/5 so far. rank_bm25 PR67 remains open/unmerged with no discussion returned. Historical comments retained."
     }
   ]
 }
