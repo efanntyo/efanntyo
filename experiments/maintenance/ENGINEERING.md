@@ -28,3 +28,7 @@ The portable `demo_service_variability.py` extends the same full-report/independ
 ## Numeric boundary correction — 7 December 2026
 
 The earlier simulator checked signs but not finiteness: a NaN repair returned zero utilization, an infinite repair returned full utilization, and a NaN horizon produced non-finite JSON metrics. The input guard now validates finite plain integer/float minutes before sorting/admitting jobs, excludes booleans, and rejects overflowing capacity/completion arithmetic. Four new regression methods bring the suite to 30. The three full historical batch/sensitivity reports remain byte-identical after regeneration. This is an original correctness fix, not a model calibration, new distribution or measured operational result. [Contract and controls](INPUT_VALIDATION.md).
+
+## Arrival-pattern evaluation — 8 December 2026
+
+The [arrival-pattern experiment](ARRIVAL_PATTERNS.md) now compares uniform, regular and two-burst timing while preserving exact repair duration sequence and total work within every seed. Monotone mapping preserves service order. Per-seed arrival means/ranges disclose remaining timing differences; bootstrap intervals pair seed-level changes. Eight new experiment/walkthrough tests bring the suite to 38, with an exact CI snapshot and independent original-batch check. The queue/generator and historical reports remain unchanged. Policy comparison is still pending.

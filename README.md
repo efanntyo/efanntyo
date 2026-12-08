@@ -23,7 +23,7 @@ Based in Tangerang, Indonesia (UTC+7). Open to scoped remote freelance collabora
 | [Gymflex API Lab](https://github.com/efanntyo/gymflex-server-) | Strict TypeScript booking API, SQLite, member-token ownership and runnable demos | `npm run demo` |
 | [LMS Retrieval Lab](https://github.com/efanntyo/LMS-laravel-) | BM25 evidence/citations, local HTTP adapter and labeled evaluation | `python demo.py` |
 | [Python Data Quality Lab](https://github.com/efanntyo/python-data-quality-lab) | Schema-driven CSV checks, complete duplicate rejection, deterministic quality reports | `python3 demo.py` |
-| [Maintenance Queue Simulation](https://github.com/efanntyo/efanntyo/tree/main/experiments/maintenance) | 30-seed queue, workload/repair-duration sensitivity and bootstrap intervals | `python3 experiments/maintenance/demo.py` |
+| [Maintenance Queue Simulation](https://github.com/efanntyo/efanntyo/tree/main/experiments/maintenance) | 30-seed queue, workload/repair/arrival-pattern sensitivity and bootstrap intervals | `python3 experiments/maintenance/demo.py` |
 
 ![Synthetic multi-seed maintenance queue comparison](experiments/maintenance/batch_comparison.svg)
 
@@ -32,6 +32,8 @@ Open each project for its clone/setup instructions, a self-checking walkthrough 
 The maintenance lab also includes a [270-scenario workload evaluation](experiments/maintenance/SENSITIVITY.md) with a chart and a one-command verification walkthrough: `python3 experiments/maintenance/demo_sensitivity.py`.
 
 A separate [repair-duration evaluation](experiments/maintenance/SERVICE_VARIABILITY.md) compares three equal-mean service models using paired workloads, realized repair totals and uncertainty intervals. Verify it with `python3 experiments/maintenance/demo_service_variability.py`.
+
+The [arrival-pattern evaluation](experiments/maintenance/ARRIVAL_PATTERNS.md) holds repair work fixed while comparing uniform, regular and two-burst timing. Run `python3 experiments/maintenance/demo_arrivals.py` to verify all 270 scenarios and the original uniform baseline.
 
 An additional [Webhook Failure Lab candidate](experiments/webhook-failure/README.md) is under development inside this repository. Compare the [raw manual-replay baseline](experiments/webhook-failure/VERIFYING_REPLAY.md) with the new [process-local completion ledger](experiments/webhook-failure/REPLAY_LEDGER.md). The optional [SQLite receipt adapter](experiments/webhook-failure/SQLITE_REPLAY.md) now demonstrates restart recovery between settled attempts; interrupted active events remain blocked. The [read-only interruption walkthrough](experiments/webhook-failure/INSPECTING_INTERRUPTION.md) demonstrates why a missing receipt does not prove a missing side effect. It is not yet a separately delivered repository.
 

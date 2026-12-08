@@ -14,6 +14,7 @@ jobs:
       - run: python experiments/maintenance/demo.py
       - run: python experiments/maintenance/demo_sensitivity.py
       - run: python experiments/maintenance/demo_service_variability.py
+      - run: python experiments/maintenance/demo_arrivals.py
       - name: Reproduce multi-seed results
         run: |
           python experiments/maintenance/batch.py > /tmp/maintenance-batch.json
@@ -26,6 +27,10 @@ jobs:
         run: |
           python experiments/maintenance/service_variability.py > /tmp/maintenance-service-models.json
           diff -u experiments/maintenance/service_variability_results.json /tmp/maintenance-service-models.json
+      - name: Reproduce arrival-pattern sensitivity
+        run: |
+          python experiments/maintenance/arrival_sensitivity.py > /tmp/maintenance-arrivals.json
+          diff -u experiments/maintenance/arrival_sensitivity_results.json /tmp/maintenance-arrivals.json
 
   webhook-dispatch:
     runs-on: ubuntu-latest
