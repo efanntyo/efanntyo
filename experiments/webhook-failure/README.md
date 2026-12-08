@@ -56,7 +56,7 @@ flowchart TD
     D -->|No| F["Resolve"]
 ```
 
-A wait-all policy produces a complete failure report but cannot terminate a handler that never settles. Callback execution is concurrent cooperative JavaScript, not worker isolation. Error payloads remain local; a future HTTP adapter must define safe redaction. The raw dispatcher has no deduplication. An optional process-local completion ledger is now available; see below. No network, authentication, signatures, automatic delivery retries, cancellation or production throughput claim is included here. Optional local SQLite receipts are described below. Proxies/hostile callbacks are outside the local trusted-callback contract.
+A wait-all policy produces a complete failure report but cannot terminate a handler that never settles. Callback execution is concurrent cooperative JavaScript, not worker isolation. Error payloads remain local; a future HTTP adapter must define safe redaction. The raw dispatcher has no deduplication. An optional process-local completion ledger is now available; see below. The raw dispatcher has no network transport, authentication, signatures, automatic delivery retries, cancellation or production throughput claim. The optional loopback adapter is described below. Optional local SQLite receipts are described below. Proxies/hostile callbacks are outside the local trusted-callback contract.
 
 ## Optional process-local replay
 
@@ -78,7 +78,7 @@ Development-only dependency licenses: TypeScript 5.9.3 (Apache-2.0), @types/node
 
 5 December 2026, Node 24.22.3/Linux: strict typecheck, all 12 runtime tests and demo subprocess comparison passed. Tests include every primitive kind, frozen Error identity, object coercion, sync/async/thenable failures, deterministic gate-based completion, registration/event mutation, invalid input and repeated-event controls. These small correctness cases are not load measurements.
 
-The evening increment adds an actual manual-replay limitation demo and three verifier regressions (15 tests in the configured full suite). [Evidence and contract decisions](VERIFYING_REPLAY.md). On 6 December, 13 replay tests and a third walkthrough add a bounded in-memory per-handler completion ledger. [Replay contract](REPLAY_LEDGER.md). On 7 December, the optional SQLite adapter adds persisted receipts, exclusive event reservations, interrupted-event blocking and a three-process restart walkthrough (38 tests total). [Persistent contract and failure boundaries](SQLITE_REPLAY.md). Next: interrupted-event reconciliation and a loopback receiver. Move the complete candidate into its own repository only after the intended delivery checklist passes; do not count this incubator as a new weekly repository delivery. Data Quality Lab and existing showcases remain separate.
+The evening increment adds an actual manual-replay limitation demo and three verifier regressions (15 tests in the configured full suite). [Evidence and contract decisions](VERIFYING_REPLAY.md). On 6 December, 13 replay tests and a third walkthrough add a bounded in-memory per-handler completion ledger. [Replay contract](REPLAY_LEDGER.md). On 7 December, the optional SQLite adapter adds persisted receipts, exclusive event reservations, interrupted-event blocking and a three-process restart walkthrough (38 tests total). [Persistent contract and failure boundaries](SQLITE_REPLAY.md). The loopback receiver is now implemented; next: interrupted-event reconciliation and retry scheduling. Move the complete candidate into its own repository only after the intended delivery checklist passes; do not count this incubator as a new weekly repository delivery. Data Quality Lab and existing showcases remain separate.
 
 ## Optional local SQLite receipts
 
@@ -87,3 +87,7 @@ Run `node demo-sqlite.mjs` to verify partial recovery across three fresh process
 ## Inspect interrupted work
 
 Run `node demo-interruption.mjs` for an intentional child-process exit after a synthetic effect but before its success receipt. The read-only inspector exposes the remaining reservation, replay stays blocked with zero callbacks, and database bytes remain unchanged. [Expected evidence, API and safe interpretation](INSPECTING_INTERRUPTION.md). Pending receipts do not prove an effect was absent; no automatic reset is implemented.
+
+## Loopback HTTP transport
+
+Run `npm run demo:http` for actual synthetic POST requests, partial replay, completed-duplicate suppression and payload conflicts. [Protocol, status mapping, setup and limitations](HTTP_RECEIVER.md). The complete strict-checked lab now has 53 tests; SQLite transport persistence is also tested. No public endpoint or automatic interrupted-event recovery is provided.

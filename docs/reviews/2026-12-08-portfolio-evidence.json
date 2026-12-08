@@ -1,0 +1,107 @@
+{
+  "date_wib": "2026-12-08",
+  "identity": {
+    "login": "efanntyo",
+    "id": 85188226,
+    "push": true
+  },
+  "ci": {
+    "efanntyo": [
+      {
+        "head_sha": "af9120822ac81dfc06fc5f6bf393327bb5af1661",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/efanntyo/efanntyo/actions/runs/47959984493",
+        "event": "push"
+      }
+    ],
+    "gymflex-server-": [
+      {
+        "head_sha": "9e3e41edd804cddbd93841729e0992cdfa8b7e35",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/efanntyo/gymflex-server-/actions/runs/47008494307",
+        "event": "push"
+      }
+    ],
+    "LMS-laravel-": [
+      {
+        "head_sha": "8d3ea50bcd3ae5cc9e6292ba92b11f3292cf1221",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/efanntyo/LMS-laravel-/actions/runs/47103195313",
+        "event": "push"
+      }
+    ],
+    "python-data-quality-lab": [
+      {
+        "head_sha": "dff0dcaadbe88662ae9d419b18d48bab60412a1f",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/efanntyo/python-data-quality-lab/actions/runs/47647424351",
+        "event": "push"
+      }
+    ]
+  },
+  "metrics": {
+    "followers": 0,
+    "following": 1,
+    "showcases": {
+      "efanntyo": {
+        "stars": 0,
+        "forks": 0,
+        "subscribers": 0
+      },
+      "gymflex-server-": {
+        "stars": 0,
+        "forks": 0,
+        "subscribers": 1
+      },
+      "LMS-laravel-": {
+        "stars": 0,
+        "forks": 0,
+        "subscribers": 1
+      },
+      "python-data-quality-lab": {
+        "stars": 0,
+        "forks": 0,
+        "subscribers": 0
+      }
+    },
+    "traffic": null,
+    "adoption": null,
+    "source": "Public GitHub REST users/efanntyo and repository endpoints; no authenticated Traffic source available. Subscribers are not users/adoption."
+  },
+  "candidate_sources": [
+    {
+      "url": "https://github.com/octokit/webhooks.js/issues/1216",
+      "title": "[BUG]: Primitive handler rejections bypass or break aggregate error reporting",
+      "created_at": "2026-11-29T08:55:10Z",
+      "updated_at": "2026-11-29T12:29:39Z",
+      "state": "closed"
+    },
+    {
+      "url": "https://github.com/svix/svix-webhooks/issues/2803",
+      "title": "svix-server: with `cache_type = \"redissentinel\"` every cache operation opens a new connection behind a process-wide mutex",
+      "created_at": "2026-11-11T12:13:10Z",
+      "updated_at": "2026-12-01T09:43:46Z",
+      "state": "open"
+    }
+  ],
+  "alternative_sources": {
+    "retrieval": [
+      {
+        "html_url": "https://github.com/qdrant/qdrant/releases/tag/v1.20.3",
+        "tag_name": "v1.20.3",
+        "published_at": "2026-12-01T12:51:01Z"
+      }
+    ],
+    "vision": [
+      {
+        "html_url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.230",
+        "tag_name": "v8.4.230",
+        "published_at": "2026-12-07T10:33:55Z"
+      }
+    ]
+  }
+}
