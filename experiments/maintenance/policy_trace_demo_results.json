@@ -1,0 +1,45 @@
+{
+  "checks_passed": true,
+  "synthetic": true,
+  "seed": 0,
+  "technicians": 2,
+  "job_count": 40,
+  "trace_hashes_match_saved_report": true,
+  "service_total_minutes": 1072.195757,
+  "per_policy_metrics": {
+    "fcfs": {
+      "technicians": 2,
+      "arrivals": 40,
+      "completed_in_shift": 31,
+      "unfinished_at_shift_end": 9,
+      "mean_wait_minutes_all_arrivals": 37.88,
+      "utilization_in_shift": 0.8531,
+      "p95_wait_minutes": 101.3845,
+      "max_wait_minutes": 128.7739,
+      "long_jobs": 24,
+      "long_job_mean_wait_minutes": 44.7704
+    },
+    "shortest_available": {
+      "technicians": 2,
+      "arrivals": 40,
+      "completed_in_shift": 32,
+      "unfinished_at_shift_end": 8,
+      "mean_wait_minutes_all_arrivals": 31.88,
+      "utilization_in_shift": 0.8531,
+      "p95_wait_minutes": 135.5721,
+      "max_wait_minutes": 291.4996,
+      "long_jobs": 24,
+      "long_job_mean_wait_minutes": 46.8232
+    }
+  },
+  "mean_paired_job_wait_change_minutes": -6.00543,
+  "most_delayed_job": {
+    "job_id": 16,
+    "arrival_minutes": 243.811508,
+    "duration_minutes": 37.985015,
+    "long_job": true,
+    "fcfs_wait_minutes": 31.658423,
+    "shortest_wait_minutes": 291.49957,
+    "wait_change_minutes": 259.841146
+  }
+}

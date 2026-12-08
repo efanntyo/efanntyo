@@ -36,3 +36,7 @@ The [arrival-pattern experiment](ARRIVAL_PATTERNS.md) now compares uniform, regu
 ## Waiting-job policies — 8 December 2026 midday
 
 The [separate FCFS/shortest-available scheduler](POLICIES.md) adds job-preserving traces, 180 paired scenarios, long-job and maximum-wait trade-offs and an exact historical FCFS baseline check. No queue/generator or old report is modified. Exact duration is assumed known at arrival; no future-arrival lookahead or preemption is used. Eleven new scheduler/experiment/walkthrough tests bring the suite to 49. Previously planned policy comparison is implemented for these two policies only; preventive maintenance, estimated durations and aging remain future work.
+
+## Job-level reviewer evidence — 8 December evening
+
+[The trace walkthrough](VERIFYING_POLICY_TRACES.md) now exposes the schedule rows behind saved hashes, checks physical job/technician constraints independently and reports paired per-job costs in fixed seed0. It preserves raw verified traces under `--full`; display rounding is separate from raw mean differences. Six portability/drift/physical-invariant/CLI controls bring the suite to 55 without changing the scheduler or previous reports.

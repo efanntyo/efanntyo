@@ -1,0 +1,49 @@
+diff --git a/jsonschema/_utils.py b/jsonschema/_utils.py
+index 12e1f28..1209316 100644
+--- a/jsonschema/_utils.py
++++ b/jsonschema/_utils.py
+@@ -168,7 +168,8 @@ def _uniq_key(element):
+     # NaN never equals itself, so it can only be deduplicated by identity.
+     # Keeping the value itself in the key (rather than its id) is what makes
+     # that safe for iterables whose elements are released as they are consumed.
+-    if isinstance(element, float) and math.isnan(element):
++    # Float subclasses may override hashing/equality; keep their fallback path.
++    if type(element) is float and math.isnan(element):
+         return "nan", element
+ 
+     # Some custom container equality implementations can raise here (e.g.
+diff --git a/jsonschema/tests/test_utils.py b/jsonschema/tests/test_utils.py
+index 8bcb854..105cf94 100644
+--- a/jsonschema/tests/test_utils.py
++++ b/jsonschema/tests/test_utils.py
+@@ -199,6 +199,30 @@ class TestUniq(TestCase):
+             shared = float("nan")
+             self.assertFalse(uniq([{"x": shared}, {"x": shared}]))
+ 
++    def test_nan_float_subclasses_keep_fallback_semantics(self):
++        class UnhashableNaN(float):
++            __hash__ = None  # type: ignore[assignment]
++
++        for cls in (UnhashableNaN, type("NaNSubclass", (float,), {})):
++            with self.subTest(cls=cls):
++                shared = cls("nan")
++                distinct = cls("nan")
++                self.assertTrue(uniq([shared]))
++                self.assertFalse(uniq([shared, shared]))
++                self.assertTrue(uniq([shared, distinct]))
++                self.assertFalse(uniq([[shared], [shared]]))
++                self.assertTrue(uniq([[shared], [distinct]]))
++                self.assertFalse(uniq([{"x": shared}, {"x": shared}]))
++                self.assertTrue(uniq([{"x": shared}, {"x": distinct}]))
++
++    def test_unhashable_nan_generator_retains_values(self):
++        class UnhashableNaN(float):
++            __hash__ = None  # type: ignore[assignment]
++
++        self.assertTrue(uniq(UnhashableNaN("nan") for _ in range(100)))
++        shared = UnhashableNaN("nan")
++        self.assertFalse(uniq(shared for _ in range(2)))
++
+     def test_nested_bool_and_int_differ(self):
+         # Exercises the _TRUE/_FALSE sentinels through recursion.
+         self.assertTrue(uniq([[True], [1]]))

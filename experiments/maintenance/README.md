@@ -69,7 +69,7 @@ Compare 20, 40 and 60 synthetic jobs with the same 30 seeds and three capacities
 python3 experiments/maintenance/sensitivity.py
 ```
 
-This adds 270 scenario results, seed-paired changes relative to 40 jobs, and 95% bootstrap intervals. For two technicians, mean wait rises from 36.7290 to 139.8013 minutes between 40 and 60 jobs; the paired increase is 103.0723 minutes [95.2238, 110.5761]. The original 40-job baseline is unchanged. [Quick verification, chart, full results and limitations](SENSITIVITY.md). The suite now has 49 maintenance tests; arrival-pattern and waiting-job policy evaluations are available below.
+This adds 270 scenario results, seed-paired changes relative to 40 jobs, and 95% bootstrap intervals. For two technicians, mean wait rises from 36.7290 to 139.8013 minutes between 40 and 60 jobs; the paired increase is 103.0723 minutes [95.2238, 110.5761]. The original 40-job baseline is unchanged. [Quick verification, chart, full results and limitations](SENSITIVITY.md). The suite now has 55 maintenance tests; arrival-pattern and waiting-job policy evaluations are available below.
 
 To recompute and verify the complete evaluation with a compact result, run `python3 experiments/maintenance/demo_sensitivity.py` from the repository root (Windows: `py`). It checks all scenario traces and the independent 40-job baseline, then prints `checks_passed: true`, 270 scenarios and the two-technician results. It needs no external dependency or Unix command. [Expected output](sensitivity_demo_results.json).
 
@@ -90,3 +90,5 @@ Run `python3 experiments/maintenance/demo_arrivals.py` for a full-report/baselin
 ## Waiting-job policies
 
 Run `python3 experiments/maintenance/demo_policies.py` for a verified 180-scenario FCFS/shortest-available comparison with identical workloads, raw trace hashes and paired intervals. At two technicians, mean wait falls by 8.3433 minutes while long-job mean wait rises by 10.6534 minutes and mean seed-level maximum wait rises by 126.0828 minutes. Exact repair duration is assumed known at arrival; this is a synthetic trade-off, not a production scheduling recommendation. [Protocol, complete results, hand-calculated example and limits](POLICIES.md).
+
+To inspect the actual paired jobs behind these averages, run `python3 experiments/maintenance/demo_policy_trace.py` (add `--full` for both raw technician timelines). In fixed seed0, job16 waits 31.658423 minutes under FCFS and 291.499570 under shortest-available despite a lower overall mean. [Verified per-job walkthrough and limits](VERIFYING_POLICY_TRACES.md).
