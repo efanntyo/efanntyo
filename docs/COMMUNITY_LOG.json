@@ -410,6 +410,21 @@
       "priority_signal": "New Dec5 optimization issue with a concrete patch and linked proposal branch. Direct data-validation/testing relevance; selected for a distinct executable boundary case, not historical stars or a Trending claim.",
       "verification": "Read complete issue/patch and all comments (none before posting), CONTRIBUTING.rst and repository policy paths. Exact six helper functions from mainc17aa660/proposal91d99d26 source pins and SHA256 hashes; original CPython3.12.16/Linux probe: retained-list/shared-object controls agree, fresh-NaN generator main=True/100values, proposal=False/3values/2IDs. Minimal expression also reproduced. Isolated helper scope, ordinary list validation not claimed broken, no full build/suite. AI disclosed; verified browser identity, reload permalink and API author/time.",
       "evidence_path": "docs/community/reproductions/jsonschema-1615-generator.py"
+    },
+    {
+      "comment_id": 7507893970,
+      "repository": "python-jsonschema/jsonschema",
+      "issue_or_pr_number": 1615,
+      "url": "https://github.com/python-jsonschema/jsonschema/issues/1615#issuecomment-7507893970",
+      "posted_at_utc": "2026-12-08T06:11:04Z",
+      "posted_at_wib": "2026-12-08T13:11:04+07:00",
+      "date_wib": "2026-12-08",
+      "thread_created_at": "2026-12-05T08:12:40Z",
+      "checked_at_wib": "2026-12-08T13:09:04+07:00",
+      "priority_signal": "Recent 7 December contributor reply to our reproduced iterator finding; direct validation/testing relevance, not a Trending or star-growth claim.",
+      "topic": "Retained-NaN key bypasses hashability fallback for unhashable float subclasses",
+      "status": "published_verified",
+      "verification": "Pinned six-helper extraction at c17aa660 and e4e7fdb on CPython3.12.16; top-level/nested subclass True on baseline and TypeError on proposal; ordinary generator/shared-NaN controls pass. GitHub integration403; verified efanntyo browser submission/reload and REST comment GET confirm ID/body/author/timestamp. Full-package suite not run. See reproductions/jsonschema-1615-unhashable-nan.py and JSONSCHEMA_2026_12_08.md."
     }
   ],
   "pull_requests": [
@@ -743,6 +758,45 @@
         "pytest-dev/pluggy human-owned contribution/automated fork-promotion boundary"
       ],
       "outcome": "No public comments or PRs. Morning0/2; daily0/5 so far. rank_bm25 PR67 remains open/unmerged with no discussion returned. Historical comments retained."
+    },
+    {
+      "date_wib": "2026-12-08",
+      "checked_at_wib": "2026-12-08T13:11:04+07:00",
+      "session": "midday",
+      "new_verified_comments": 1,
+      "midday_target": 2,
+      "daily_verified_comments": 1,
+      "daily_target": 5,
+      "candidates": [
+        {
+          "repository": "python-jsonschema/jsonschema",
+          "number": 1615,
+          "thread_created_at": "2026-12-05T08:12:40Z",
+          "decision": "Read complete issue and both prior comments, independently reproduced new unhashable-subclass regression at proposed retained-value key; published one nonduplicate technical follow-up."
+        },
+        {
+          "repository": "HypothesisWorks/hypothesis",
+          "number": 4995,
+          "thread_created_at": "2026-11-29T15:14:21Z",
+          "decision": "Read full issue and empty returned comments. Author already explains ExceptionGroup traceback loss and three fixes; no distinct independently tested debugger contribution prepared."
+        },
+        {
+          "repository": "HypothesisWorks/hypothesis",
+          "number": 4996,
+          "thread_created_at": "2026-11-29T15:19:39Z",
+          "decision": "Read full issue and empty returned comments. Wrapper/skip interaction and proposed implementation already supplied; no novel verified boundary prepared."
+        },
+        {
+          "repository": "simpy/simpy",
+          "decision": "Search returned422 repository-unavailable/invalid-query; no candidate or technical claim from that result."
+        }
+      ],
+      "restrictions_honored": [
+        "python/cpython automated posting pause",
+        "pytest-dev/pytest actual human review requirement",
+        "pytest-dev/pluggy human-owned contribution boundary"
+      ],
+      "outcome": "One verified comment, session1/2 and daily1/5; shortfall4 remains. rank_bm25 PR67 open/unmerged with empty returned discussion. No quota filler, competing PR or historical recount."
     }
   ]
 }

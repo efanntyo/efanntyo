@@ -35,6 +35,8 @@ A separate [repair-duration evaluation](experiments/maintenance/SERVICE_VARIABIL
 
 The [arrival-pattern evaluation](experiments/maintenance/ARRIVAL_PATTERNS.md) holds repair work fixed while comparing uniform, regular and two-burst timing. Run `python3 experiments/maintenance/demo_arrivals.py` to verify all 270 scenarios and the original uniform baseline.
 
+The [waiting-job policy comparison](experiments/maintenance/POLICIES.md) demonstrates why lower average wait can coexist with longer waits for long repairs. Verify all 180 paired scenarios with `python3 experiments/maintenance/demo_policies.py`.
+
 An additional [Webhook Failure Lab candidate](experiments/webhook-failure/README.md) is under development inside this repository. Compare the [raw manual-replay baseline](experiments/webhook-failure/VERIFYING_REPLAY.md) with the new [process-local completion ledger](experiments/webhook-failure/REPLAY_LEDGER.md). The optional [SQLite receipt adapter](experiments/webhook-failure/SQLITE_REPLAY.md) now demonstrates restart recovery between settled attempts; interrupted active events remain blocked. The [read-only interruption walkthrough](experiments/webhook-failure/INSPECTING_INTERRUPTION.md) demonstrates why a missing receipt does not prove a missing side effect. It is not yet a separately delivered repository.
 
 These are new portfolio demonstrations using synthetic data. [Full repository index](docs/PROJECTS.md) · [Development roadmap](docs/ROADMAP.md) · [Source and contribution policy](CONTRIBUTING.md) · [Community contributions](docs/COMMUNITY.md)

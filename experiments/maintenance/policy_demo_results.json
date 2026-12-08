@@ -1,0 +1,92 @@
+{
+  "checks_passed": true,
+  "synthetic": true,
+  "scenario_count": 180,
+  "fcfs_matches_batch": true,
+  "two_technician_results": [
+    {
+      "policy": "fcfs",
+      "technicians": 2,
+      "metrics": {
+        "mean_wait_minutes_all_arrivals": {
+          "mean": 36.729,
+          "bootstrap_percentile_95": [
+            30.0262,
+            44.4231
+          ]
+        },
+        "max_wait_minutes": {
+          "mean": 88.1925,
+          "bootstrap_percentile_95": [
+            76.1763,
+            101.1848
+          ]
+        },
+        "long_job_mean_wait_minutes": {
+          "mean": 35.9294,
+          "bootstrap_percentile_95": [
+            28.78,
+            43.924
+          ]
+        }
+      }
+    },
+    {
+      "policy": "shortest_available",
+      "technicians": 2,
+      "metrics": {
+        "mean_wait_minutes_all_arrivals": {
+          "mean": 28.3857,
+          "bootstrap_percentile_95": [
+            23.5254,
+            33.9276
+          ]
+        },
+        "max_wait_minutes": {
+          "mean": 214.2753,
+          "bootstrap_percentile_95": [
+            168.7566,
+            264.0665
+          ]
+        },
+        "long_job_mean_wait_minutes": {
+          "mean": 46.5828,
+          "bootstrap_percentile_95": [
+            37.8717,
+            56.2269
+          ]
+        }
+      }
+    }
+  ],
+  "two_technician_changes": [
+    {
+      "baseline_policy": "fcfs",
+      "policy": "shortest_available",
+      "technicians": 2,
+      "metrics": {
+        "mean_wait_minutes_all_arrivals": {
+          "mean": -8.3433,
+          "bootstrap_percentile_95": [
+            -10.4106,
+            -6.4103
+          ]
+        },
+        "max_wait_minutes": {
+          "mean": 126.0828,
+          "bootstrap_percentile_95": [
+            90.1375,
+            167.9397
+          ]
+        },
+        "long_job_mean_wait_minutes": {
+          "mean": 10.6534,
+          "bootstrap_percentile_95": [
+            8.3897,
+            13.0304
+          ]
+        }
+      }
+    }
+  ]
+}

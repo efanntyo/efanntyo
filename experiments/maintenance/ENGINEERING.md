@@ -32,3 +32,7 @@ The earlier simulator checked signs but not finiteness: a NaN repair returned ze
 ## Arrival-pattern evaluation — 8 December 2026
 
 The [arrival-pattern experiment](ARRIVAL_PATTERNS.md) now compares uniform, regular and two-burst timing while preserving exact repair duration sequence and total work within every seed. Monotone mapping preserves service order. Per-seed arrival means/ranges disclose remaining timing differences; bootstrap intervals pair seed-level changes. Eight new experiment/walkthrough tests bring the suite to 38, with an exact CI snapshot and independent original-batch check. The queue/generator and historical reports remain unchanged. Policy comparison is still pending.
+
+## Waiting-job policies — 8 December 2026 midday
+
+The [separate FCFS/shortest-available scheduler](POLICIES.md) adds job-preserving traces, 180 paired scenarios, long-job and maximum-wait trade-offs and an exact historical FCFS baseline check. No queue/generator or old report is modified. Exact duration is assumed known at arrival; no future-arrival lookahead or preemption is used. Eleven new scheduler/experiment/walkthrough tests bring the suite to 49. Previously planned policy comparison is implemented for these two policies only; preventive maintenance, estimated durations and aging remain future work.

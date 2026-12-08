@@ -15,6 +15,7 @@ jobs:
       - run: python experiments/maintenance/demo_sensitivity.py
       - run: python experiments/maintenance/demo_service_variability.py
       - run: python experiments/maintenance/demo_arrivals.py
+      - run: python experiments/maintenance/demo_policies.py
       - name: Reproduce multi-seed results
         run: |
           python experiments/maintenance/batch.py > /tmp/maintenance-batch.json
@@ -31,6 +32,11 @@ jobs:
         run: |
           python experiments/maintenance/arrival_sensitivity.py > /tmp/maintenance-arrivals.json
           diff -u experiments/maintenance/arrival_sensitivity_results.json /tmp/maintenance-arrivals.json
+
+      - name: Reproduce policy comparison
+        run: |
+          python experiments/maintenance/policy_comparison.py > /tmp/maintenance-policies.json
+          diff -u experiments/maintenance/policy_comparison_results.json /tmp/maintenance-policies.json
 
   webhook-dispatch:
     runs-on: ubuntu-latest
