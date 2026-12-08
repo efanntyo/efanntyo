@@ -28,7 +28,7 @@ export async function startReceiver(handlers: readonly Handler[], ledger: Ledger
       if (request.headers['content-encoding'] && request.headers['content-encoding'] !== 'identity') throw new RequestFailure(415, 'encoding_unsupported');
       const chunks: Buffer[] = [];
       let length = 0;
-      for await (const chunk of request) {
+      for await (const chunk of request.iterator({ destroyOnReturn: false })) {
         const bytes = Buffer.from(chunk);
         length += bytes.length;
         if (length > maxBytes) throw new RequestFailure(413, 'body_too_large');
@@ -45,6 +45,7 @@ export async function startReceiver(handlers: readonly Handler[], ledger: Ledger
       } catch { throw new RequestFailure(400, 'invalid_event'); }
       send(200, await ledger.deliver(input.event, input.handlers));
     } catch (error) {
+      request.resume(); // Drain rejected input while the close response is flushed.
       if (error instanceof RequestFailure) send(error.status, { error: error.code });
       else if (error instanceof ReplayConflict) send(409, { error: 'event_conflict' });
       else if (error instanceof ReplayBusy) send(409, { error: 'event_busy' });

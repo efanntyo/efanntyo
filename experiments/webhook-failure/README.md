@@ -90,4 +90,4 @@ Run `node demo-interruption.mjs` for an intentional child-process exit after a s
 
 ## Loopback HTTP transport
 
-Run `npm run demo:http` for actual synthetic POST requests, partial replay, completed-duplicate suppression and payload conflicts. [Protocol, status mapping, setup and limitations](HTTP_RECEIVER.md). The complete strict-checked lab now has 53 tests; SQLite transport persistence is also tested. No public endpoint or automatic interrupted-event recovery is provided.
+Run `npm run demo:http` for actual synthetic POST requests, partial replay, completed-duplicate suppression and payload conflicts. [Protocol, status mapping, setup and limitations](HTTP_RECEIVER.md). The complete strict-checked lab now has 54 tests; SQLite transport persistence is also tested. No public endpoint or automatic interrupted-event recovery is provided.

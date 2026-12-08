@@ -88,3 +88,22 @@ test('HTTP walkthrough runs from another working directory', async () => {
   assert.equal(result.status, 0, result.stderr);
   assert.match(result.stdout, /PASS: real loopback requests/);
 });
+test('oversized unfinished chunked upload receives 413 without invoking handlers', async t => {
+  const { request } = await import('node:http');
+  let calls = 0;
+  const receiver = await startReceiver([{ id: 'audit', run() { calls++; } }], undefined, 32);
+  t.after(() => new Promise(resolve => receiver.server.close(resolve)));
+  const result = await new Promise((resolve, reject) => {
+    const upload = request(receiver.url, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Transfer-Encoding': 'chunked' } }, response => {
+      let text = '';
+      response.setEncoding('utf8');
+      response.on('data', chunk => text += chunk);
+      response.on('end', () => { upload.destroy(); resolve({ status: response.statusCode, body: JSON.parse(text) }); });
+    });
+    upload.on('error', reject);
+    upload.setTimeout(5000, () => upload.destroy(new Error('no bounded-body response')));
+    upload.write('x'.repeat(33)); // Deliberately never end the upload.
+  });
+  assert.deepEqual(result, { status: 413, body: { error: 'body_too_large' } });
+  assert.equal(calls, 0);
+});
