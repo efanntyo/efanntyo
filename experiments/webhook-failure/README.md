@@ -94,4 +94,8 @@ Run `npm run demo:http` for actual synthetic POST requests, partial replay, comp
 
 ## Bounded opt-in retry workflow
 
-Run `npm run demo:retry` for both memory and SQLite ledgers. Explicitly marked temporary handler failures recover within a finite attempt/backoff budget; successful handlers remain suppressed. Unknown/permanent/storage failures and interrupted reservations stop without automatic replay. [API, measured counts, cancellation, persistence/HTTP boundaries and limits](RETRY.md). The complete lab now has 68 tests and seven walkthroughs; auditable interrupted-event reconciliation and durable scheduling remain future work.
+Run `npm run demo:retry` for both memory and SQLite ledgers. Explicitly marked temporary handler failures recover within a finite attempt/backoff budget; successful handlers remain suppressed. Unknown/permanent/storage failures and interrupted reservations stop without automatic replay. [API, measured counts, cancellation, persistence/HTTP boundaries and limits](RETRY.md). The morning retry increment passed 68 tests and seven walkthroughs; the read-only reconciliation-planning increment is described below.
+
+## Evidence-based reconciliation plans
+
+Run `npm run demo:reconcile-plan` for a real interrupted-child example: unknown evidence blocks the plan; explicit synthetic evidence produces a fingerprint-bound proposal. The database stays byte-identical, its reservation remains active and replay is still refused. [API, decision rules, actual output and boundaries](RECONCILIATION_PLAN.md). The complete lab now has 76 tests and eight walkthroughs. This is read-only planning; transactional application, quiescence enforcement and atomic audit remain pending.

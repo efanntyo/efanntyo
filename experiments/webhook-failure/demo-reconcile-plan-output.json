@@ -1,0 +1,25 @@
+{
+  "checks_passed": true,
+  "childExitCode": 23,
+  "mode": "plan_only",
+  "beforeEvidence": "blocked_unknown",
+  "afterEvidence": "planned",
+  "proposedCompleted": [
+    "audit:v1",
+    "notify:v1"
+  ],
+  "replayable": [],
+  "sameStateFingerprint": true,
+  "requiresQuiescence": true,
+  "persistedCompleted": [
+    "audit:v1"
+  ],
+  "reservationRetained": true,
+  "replay": "ReplayBusy",
+  "replayCallbacks": 0,
+  "syntheticEffects": {
+    "audit": 1,
+    "notify": 1
+  },
+  "databaseUnchanged": true
+}

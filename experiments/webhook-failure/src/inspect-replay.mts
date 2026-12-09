@@ -29,15 +29,20 @@ export function inspectReplay(path: string, eventId: string): ReceiptInspection 
     // One SELECT gives a coherent row even while a different connection progresses.
     const row = db.prepare('SELECT plan, completed, active, owner FROM replay_events WHERE id = ?').get(eventId);
     if (!row) return null;
-    const plan = ids(row.plan), completed = ids(row.completed);
-    if (completed.some(id => !plan.includes(id))
-        || !(row.active === 0 && row.owner === null
-          || row.active === 1 && typeof row.owner === 'string' && row.owner.length > 0)) {
-      throw new Error('inconsistent stored receipt state');
-    }
-    const done = new Set(completed);
-    return Object.freeze({ eventId, state: row.active === 1 ? 'reserved' : 'settled',
-      completed: Object.freeze(plan.filter(id => done.has(id))),
-      pending: Object.freeze(plan.filter(id => !done.has(id))) });
+    return receiptEvidenceFromRow(row, eventId);
   } finally { db.close(); }
+}
+
+/** Shared row validation; callers obtain their own coherent SQLite snapshot. */
+export function receiptEvidenceFromRow(row: Record<string, unknown>, eventId: string): ReceiptInspection {
+  const plan = ids(row.plan), completed = ids(row.completed);
+  if (completed.some(id => !plan.includes(id))
+      || !(row.active === 0 && row.owner === null
+        || row.active === 1 && typeof row.owner === 'string' && row.owner.length > 0)) {
+    throw new Error('inconsistent stored receipt state');
+  }
+  const done = new Set(completed);
+  return Object.freeze({ eventId, state: row.active === 1 ? 'reserved' : 'settled',
+    completed: Object.freeze(plan.filter(id => done.has(id))),
+    pending: Object.freeze(plan.filter(id => !done.has(id))) });
 }
