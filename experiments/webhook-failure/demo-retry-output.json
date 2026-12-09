@@ -1,0 +1,75 @@
+{
+  "checks_passed": true,
+  "synthetic": true,
+  "modes": [
+    {
+      "mode": "memory",
+      "recovered": {
+        "attempts": 3,
+        "delaysMs": [
+          1,
+          2
+        ],
+        "result": {
+          "executed": [
+            "notify"
+          ],
+          "skipped": [
+            "audit"
+          ]
+        }
+      },
+      "duplicate": {
+        "attempts": 1,
+        "delaysMs": [],
+        "result": {
+          "executed": [],
+          "skipped": [
+            "audit",
+            "notify"
+          ]
+        }
+      },
+      "effects": {
+        "audit": 1,
+        "notify": 3
+      },
+      "exhaustedAttempts": 2
+    },
+    {
+      "mode": "sqlite",
+      "recovered": {
+        "attempts": 3,
+        "delaysMs": [
+          1,
+          2
+        ],
+        "result": {
+          "executed": [
+            "notify"
+          ],
+          "skipped": [
+            "audit"
+          ]
+        }
+      },
+      "duplicate": {
+        "attempts": 1,
+        "delaysMs": [],
+        "result": {
+          "executed": [],
+          "skipped": [
+            "audit",
+            "notify"
+          ]
+        }
+      },
+      "effects": {
+        "audit": 1,
+        "notify": 3
+      },
+      "exhaustedAttempts": 2
+    }
+  ],
+  "temporary_directory_removed": true
+}

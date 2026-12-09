@@ -10,8 +10,9 @@
     "typecheck": "tsc --noEmit",
     "test": "node --test tests/*.test.mjs",
     "demo": "node demo.mjs",
-    "verify": "npm run typecheck && npm test && node verify-demo.mjs && node demo-sqlite.mjs && node demo-interruption.mjs && node demo-http.mjs",
-    "demo:http": "node demo-http.mjs"
+    "verify": "npm run typecheck && npm test && node verify-demo.mjs && node demo-sqlite.mjs && node demo-interruption.mjs && node demo-http.mjs && node demo-retry.mjs",
+    "demo:http": "node demo-http.mjs",
+    "demo:retry": "node demo-retry.mjs"
   },
   "devDependencies": {
     "@types/node": "24.10.1",

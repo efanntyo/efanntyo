@@ -1,0 +1,532 @@
+{
+  "date_wib": "2026-12-09",
+  "scope": "14 public repositories; private repository details excluded from public artifact",
+  "credential_scan_scope": "Current tracked UTF-8 py/mts/ts/mjs/js/md/yml/yaml/txt/php <=250000 bytes; excludes JSON, binaries and history. Narrow private-key/GitHub-token/AWS-key patterns; not a full secret audit.",
+  "repositories": [
+    {
+      "name": "LMS-laravel-",
+      "visibility": "public",
+      "branch": "main",
+      "description": "LMS Retrieval Lab: offline Python BM25 lesson search with source citations, input validation and regression tests. Laravel application source remains unpublished.",
+      "topics": [
+        "bm25",
+        "information-retrieval",
+        "python"
+      ],
+      "fork": false,
+      "runs": [
+        {
+          "head_sha": "8d3ea50bcd3ae5cc9e6292ba92b11f3292cf1221",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/efanntyo/LMS-laravel-/actions/runs/47103195313",
+          "event": "push"
+        }
+      ],
+      "head": "8d3ea50bcd3ae5cc9e6292ba92b11f3292cf1221",
+      "status": "runnable showcase",
+      "source_file_count": 11,
+      "readme_present": true,
+      "readme_broken_relative_targets": [],
+      "readme_commands": [
+        "git clone https://github.com/efanntyo/LMS-laravel-.git lms-retrieval-lab",
+        "python3 -m venv .venv",
+        ".venv/bin/python -m pip install -r requirements.txt",
+        "py -m venv .venv",
+        ".venv\\Scripts\\python.exe -m pip install -r requirements.txt",
+        "python -m venv .venv",
+        "python -m pip install -r requirements.txt",
+        "python search.py \"HTTP 409 capacity\"",
+        "python -m unittest -v",
+        "python evaluate.py",
+        "python evaluate.py --k 1 2 3"
+      ],
+      "missing_command_script_targets": [],
+      "license_notice_paths": [
+        "LICENSE",
+        "THIRD_PARTY_NOTICES.md",
+        "vendor/LICENSE.rank_bm25"
+      ],
+      "tracked_temporary_paths": [],
+      "bounded_credential_pattern_paths": {},
+      "credential_scan_file_count": 21,
+      "latest_push_ci_matches_head": true,
+      "license_notice_evidence": [
+        {
+          "path": "LICENSE",
+          "sha256": "749f6122a2974c8c5b3baca1c9113cc5d6eccd354f44d2485d5ed4f9fedaeb3a",
+          "license_markers": [
+            "MIT",
+            "Permission is hereby granted"
+          ],
+          "pinned_source_urls": []
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "sha256": "8773450926c22e8585201d197c35f646279ff2668aefdcde0029d95cf9e82125",
+          "license_markers": [
+            "Apache",
+            "MIT"
+          ],
+          "pinned_source_urls": [
+            "https://github.com/dorianbrown/rank_bm25/blob/47aa3ddf8dc1ebeb7ef4e65f2b4536af44594099/rank_bm25.py"
+          ]
+        },
+        {
+          "path": "vendor/LICENSE.rank_bm25",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "license_markers": [
+            "Apache"
+          ],
+          "pinned_source_urls": []
+        }
+      ]
+    },
+    {
+      "name": "gymflex-server-",
+      "visibility": "public",
+      "branch": "main",
+      "description": "Gymflex API Lab: runnable Node.js booking API with request validation, capacity limits and concurrent regression tests. Synthetic portfolio demo.",
+      "topics": [
+        "nodejs",
+        "rest-api",
+        "software-testing"
+      ],
+      "fork": false,
+      "runs": [
+        {
+          "head_sha": "9e3e41edd804cddbd93841729e0992cdfa8b7e35",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/efanntyo/gymflex-server-/actions/runs/47008494307",
+          "event": "push"
+        }
+      ],
+      "head": "9e3e41edd804cddbd93841729e0992cdfa8b7e35",
+      "status": "runnable showcase",
+      "source_file_count": 14,
+      "readme_present": true,
+      "readme_broken_relative_targets": [],
+      "readme_commands": [
+        "git clone https://github.com/efanntyo/gymflex-server-.git gymflex-api-lab",
+        "npm run demo",
+        "npm ci",
+        "npm run typecheck",
+        "npm test",
+        "npm start",
+        "curl http://127.0.0.1:3000/classes",
+        "curl -X POST http://127.0.0.1:3000/bookings -H 'Content-Type: application/json' -d '{\"classId\":\"strength-101\",\"memberId\":\"demo-1\"}'",
+        "npm run demo:sqlite",
+        "curl -X POST http://127.0.0.1:3000/bookings -H 'Content-Type: application/json' -d '{\"classId\":\"strength-101\",\"memberId\":\"demo-1\"}'",
+        "curl http://127.0.0.1:3000/classes"
+      ],
+      "missing_command_script_targets": [],
+      "license_notice_paths": [
+        "LICENSE",
+        "THIRD_PARTY_NOTICES.md",
+        "licenses/express-MIT.txt"
+      ],
+      "tracked_temporary_paths": [],
+      "bounded_credential_pattern_paths": {},
+      "credential_scan_file_count": 25,
+      "latest_push_ci_matches_head": true,
+      "license_notice_evidence": [
+        {
+          "path": "LICENSE",
+          "sha256": "749f6122a2974c8c5b3baca1c9113cc5d6eccd354f44d2485d5ed4f9fedaeb3a",
+          "license_markers": [
+            "MIT",
+            "Permission is hereby granted"
+          ],
+          "pinned_source_urls": []
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "sha256": "deb5e58e48927b8c0a652bfb3170323f17538f631b1c896825cb2090aa47d3f6",
+          "license_markers": [
+            "Apache",
+            "MIT"
+          ],
+          "pinned_source_urls": [
+            "https://github.com/expressjs/express/blob/43fca52d28a422c8be48fd489cbd4f2d6152bab6/examples/route-map/index.js"
+          ]
+        },
+        {
+          "path": "licenses/express-MIT.txt",
+          "sha256": "95a5762890e5c1c9808921cef095661fc482c5e1f0bba31446ac85595df6237c",
+          "license_markers": [
+            "MIT",
+            "Permission is hereby granted"
+          ],
+          "pinned_source_urls": []
+        }
+      ]
+    },
+    {
+      "name": "gymfelx-Mobile-",
+      "visibility": "public",
+      "branch": "main",
+      "description": "Gymflex Mobile: planned class discovery and booking interface. Planning documentation only; application source is not yet published.",
+      "topics": [
+        "project-planning"
+      ],
+      "fork": false,
+      "runs": [],
+      "head": "32451c03b96343e880824178ca44dd954f074fe3",
+      "status": "planning",
+      "source_file_count": 0,
+      "readme_present": true,
+      "readme_broken_relative_targets": [],
+      "readme_commands": [],
+      "missing_command_script_targets": [],
+      "license_notice_paths": [],
+      "tracked_temporary_paths": [],
+      "bounded_credential_pattern_paths": {},
+      "credential_scan_file_count": 3,
+      "latest_push_ci_matches_head": false,
+      "license_notice_evidence": []
+    },
+    {
+      "name": "gymflex-admin-panel-",
+      "visibility": "public",
+      "branch": "main",
+      "description": "Gymflex Admin Panel: planned class, capacity and booking administration. Planning documentation only; application source is not yet published.",
+      "topics": [
+        "project-planning"
+      ],
+      "fork": false,
+      "runs": [],
+      "head": "a1e9db5a6812f9ad0e680ed2ce31acce7505f4da",
+      "status": "planning",
+      "source_file_count": 0,
+      "readme_present": true,
+      "readme_broken_relative_targets": [],
+      "readme_commands": [],
+      "missing_command_script_targets": [],
+      "license_notice_paths": [],
+      "tracked_temporary_paths": [],
+      "bounded_credential_pattern_paths": {},
+      "credential_scan_file_count": 3,
+      "latest_push_ci_matches_head": false,
+      "license_notice_evidence": []
+    },
+    {
+      "name": "gymflex-localadminpanel-",
+      "visibility": "public",
+      "branch": "main",
+      "description": "Gymflex Local Admin Panel: planned branch attendance and capacity workflows. Planning documentation only; application source is not yet published.",
+      "topics": [
+        "project-planning"
+      ],
+      "fork": false,
+      "runs": [],
+      "head": "b4f6e6a777584546b270c18ba3f9665037b67d0b",
+      "status": "planning",
+      "source_file_count": 0,
+      "readme_present": true,
+      "readme_broken_relative_targets": [],
+      "readme_commands": [],
+      "missing_command_script_targets": [],
+      "license_notice_paths": [],
+      "tracked_temporary_paths": [],
+      "bounded_credential_pattern_paths": {},
+      "credential_scan_file_count": 3,
+      "latest_push_ci_matches_head": false,
+      "license_notice_evidence": []
+    },
+    {
+      "name": "Videbuck-mobile-",
+      "visibility": "public",
+      "branch": "main",
+      "description": "Videbuck Mobile: planned video-content mobile client. Planning documentation only; application source is not yet published.",
+      "topics": [
+        "project-planning"
+      ],
+      "fork": false,
+      "runs": [],
+      "head": "ebc44697fb8410df8cffc35f0320088576da167f",
+      "status": "planning",
+      "source_file_count": 0,
+      "readme_present": true,
+      "readme_broken_relative_targets": [],
+      "readme_commands": [],
+      "missing_command_script_targets": [],
+      "license_notice_paths": [],
+      "tracked_temporary_paths": [],
+      "bounded_credential_pattern_paths": {},
+      "credential_scan_file_count": 3,
+      "latest_push_ci_matches_head": false,
+      "license_notice_evidence": []
+    },
+    {
+      "name": "videbucks-admin-",
+      "visibility": "public",
+      "branch": "main",
+      "description": "Videbucks Administration: planned content and account management interface. Planning documentation only; application source is not yet published.",
+      "topics": [
+        "project-planning"
+      ],
+      "fork": false,
+      "runs": [],
+      "head": "a32decf2bfd38dc2bf632054730608b2c9a1da62",
+      "status": "planning",
+      "source_file_count": 0,
+      "readme_present": true,
+      "readme_broken_relative_targets": [],
+      "readme_commands": [],
+      "missing_command_script_targets": [],
+      "license_notice_paths": [],
+      "tracked_temporary_paths": [],
+      "bounded_credential_pattern_paths": {},
+      "credential_scan_file_count": 3,
+      "latest_push_ci_matches_head": false,
+      "license_notice_evidence": []
+    },
+    {
+      "name": "videbucks-server-",
+      "visibility": "public",
+      "branch": "main",
+      "description": "Videbucks Backend: planned content metadata and account API. Planning documentation only; application source is not yet published.",
+      "topics": [
+        "project-planning"
+      ],
+      "fork": false,
+      "runs": [],
+      "head": "a5afb70cd9e782cf04678eb1734df7a121dea172",
+      "status": "planning",
+      "source_file_count": 0,
+      "readme_present": true,
+      "readme_broken_relative_targets": [],
+      "readme_commands": [],
+      "missing_command_script_targets": [],
+      "license_notice_paths": [],
+      "tracked_temporary_paths": [],
+      "bounded_credential_pattern_paths": {},
+      "credential_scan_file_count": 3,
+      "latest_push_ci_matches_head": false,
+      "license_notice_evidence": []
+    },
+    {
+      "name": "videbuck-web-",
+      "visibility": "public",
+      "branch": "main",
+      "description": "Videbuck Web: planned browser interface for video-content discovery. Planning documentation only; application source is not yet published.",
+      "topics": [
+        "project-planning"
+      ],
+      "fork": false,
+      "runs": [],
+      "head": "1897cc82206407123687cc81dc5658326c26eb80",
+      "status": "planning",
+      "source_file_count": 0,
+      "readme_present": true,
+      "readme_broken_relative_targets": [],
+      "readme_commands": [],
+      "missing_command_script_targets": [],
+      "license_notice_paths": [],
+      "tracked_temporary_paths": [],
+      "bounded_credential_pattern_paths": {},
+      "credential_scan_file_count": 3,
+      "latest_push_ci_matches_head": false,
+      "license_notice_evidence": []
+    },
+    {
+      "name": "Laundry-flutter-",
+      "visibility": "public",
+      "branch": "main",
+      "description": "Laundry Flutter: planned order intake and laundry-status mobile workflow. Planning documentation only; application source is not yet published.",
+      "topics": [
+        "project-planning"
+      ],
+      "fork": false,
+      "runs": [],
+      "head": "6f13398648dcf0f87adc49f251071d575c081b79",
+      "status": "planning",
+      "source_file_count": 0,
+      "readme_present": true,
+      "readme_broken_relative_targets": [],
+      "readme_commands": [],
+      "missing_command_script_targets": [],
+      "license_notice_paths": [],
+      "tracked_temporary_paths": [],
+      "bounded_credential_pattern_paths": {},
+      "credential_scan_file_count": 3,
+      "latest_push_ci_matches_head": false,
+      "license_notice_evidence": []
+    },
+    {
+      "name": "PHP-PDF-processing-",
+      "visibility": "public",
+      "branch": "main",
+      "description": "PHP PDF Processing: planned input-validation and document-generation tools. Planning documentation only; application source is not yet published.",
+      "topics": [
+        "project-planning"
+      ],
+      "fork": false,
+      "runs": [],
+      "head": "0f802ecf408648c51a03169ec169037ddf517e05",
+      "status": "planning",
+      "source_file_count": 0,
+      "readme_present": true,
+      "readme_broken_relative_targets": [],
+      "readme_commands": [],
+      "missing_command_script_targets": [],
+      "license_notice_paths": [],
+      "tracked_temporary_paths": [],
+      "bounded_credential_pattern_paths": {},
+      "credential_scan_file_count": 3,
+      "latest_push_ci_matches_head": false,
+      "license_notice_evidence": []
+    },
+    {
+      "name": "efanntyo",
+      "visibility": "public",
+      "branch": "main",
+      "description": "Software development and applied AI portfolio with selected client engagements, technical background and professional links.",
+      "topics": [
+        "applied-ai",
+        "automation",
+        "portfolio",
+        "python",
+        "software-development"
+      ],
+      "fork": false,
+      "runs": [
+        {
+          "head_sha": "a4ccf5817e16a8575ec77a4acffeb3a463f1d2f2",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/efanntyo/efanntyo/actions/runs/48057690022",
+          "event": "push"
+        }
+      ],
+      "head": "a4ccf5817e16a8575ec77a4acffeb3a463f1d2f2",
+      "status": "runnable showcase",
+      "source_file_count": 71,
+      "readme_present": true,
+      "readme_broken_relative_targets": [],
+      "readme_commands": [],
+      "missing_command_script_targets": [],
+      "license_notice_paths": [
+        "LICENSE",
+        "docs/community/patches/jsonschema-1615/UPSTREAM_LICENSE.txt"
+      ],
+      "tracked_temporary_paths": [],
+      "bounded_credential_pattern_paths": {},
+      "credential_scan_file_count": 137,
+      "latest_push_ci_matches_head": true,
+      "license_notice_evidence": [
+        {
+          "path": "LICENSE",
+          "sha256": "749f6122a2974c8c5b3baca1c9113cc5d6eccd354f44d2485d5ed4f9fedaeb3a",
+          "license_markers": [
+            "MIT",
+            "Permission is hereby granted"
+          ],
+          "pinned_source_urls": []
+        },
+        {
+          "path": "docs/community/patches/jsonschema-1615/UPSTREAM_LICENSE.txt",
+          "sha256": "4f92a015a13c4d1a040bef018aa13430b4f1bc73b41b16bb846c346766de7439",
+          "license_markers": [
+            "MIT",
+            "Permission is hereby granted"
+          ],
+          "pinned_source_urls": []
+        }
+      ]
+    },
+    {
+      "name": "rank_bm25",
+      "visibility": "public",
+      "branch": "master",
+      "description": "Contribution fork of dorianbrown/rank_bm25 for documentation examples and regression verification.",
+      "topics": [],
+      "fork": true,
+      "runs": [],
+      "head": "47aa3ddf8dc1ebeb7ef4e65f2b4536af44594099",
+      "status": "contribution fork",
+      "source_file_count": 4,
+      "readme_present": true,
+      "readme_broken_relative_targets": [],
+      "readme_commands": [
+        "pip install rank_bm25",
+        "pip install git+ssh://git@github.com/dorianbrown/rank_bm25.git"
+      ],
+      "missing_command_script_targets": [],
+      "license_notice_paths": [
+        "LICENSE"
+      ],
+      "tracked_temporary_paths": [],
+      "bounded_credential_pattern_paths": {},
+      "credential_scan_file_count": 8,
+      "latest_push_ci_matches_head": false,
+      "license_notice_evidence": [
+        {
+          "path": "LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "license_markers": [
+            "Apache"
+          ],
+          "pinned_source_urls": []
+        }
+      ]
+    },
+    {
+      "name": "python-data-quality-lab",
+      "visibility": "public",
+      "branch": "main",
+      "description": "Deterministic CSV validation and normalization for synthetic inventory and maintenance exports. Python CLI, clean/reject reports, tests and reproducible demos.",
+      "topics": [
+        "csv-validation",
+        "data-quality",
+        "python",
+        "software-testing"
+      ],
+      "fork": false,
+      "runs": [
+        {
+          "head_sha": "dff0dcaadbe88662ae9d419b18d48bab60412a1f",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/efanntyo/python-data-quality-lab/actions/runs/47647424351",
+          "event": "push"
+        }
+      ],
+      "head": "dff0dcaadbe88662ae9d419b18d48bab60412a1f",
+      "status": "runnable showcase",
+      "source_file_count": 10,
+      "readme_present": true,
+      "readme_broken_relative_targets": [],
+      "readme_commands": [
+        "git clone https://github.com/efanntyo/python-data-quality-lab.git",
+        "python3 demo.py",
+        "python3 -m dq_lab examples/inventory.csv --schema examples/inventory.schema.json --output out-inventory",
+        "python3 -m dq_lab examples/maintenance.csv --schema examples/maintenance.schema.json --output out-maintenance",
+        "python3 -m unittest discover -s tests -v",
+        "python3 demo.py",
+        "python3 verify_scaling.py",
+        "python3 -m pip install ."
+      ],
+      "missing_command_script_targets": [],
+      "license_notice_paths": [
+        "LICENSE"
+      ],
+      "tracked_temporary_paths": [],
+      "bounded_credential_pattern_paths": {},
+      "credential_scan_file_count": 17,
+      "latest_push_ci_matches_head": true,
+      "license_notice_evidence": [
+        {
+          "path": "LICENSE",
+          "sha256": "749f6122a2974c8c5b3baca1c9113cc5d6eccd354f44d2485d5ed4f9fedaeb3a",
+          "license_markers": [
+            "MIT",
+            "Permission is hereby granted"
+          ],
+          "pinned_source_urls": []
+        }
+      ]
+    }
+  ]
+}
