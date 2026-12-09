@@ -1,0 +1,24 @@
+{
+  "checks_passed": true,
+  "childExitCode": 23,
+  "exportExitCode": 0,
+  "overwriteExitCode": 1,
+  "blockedExitCode": 2,
+  "mode": "plan_only",
+  "hasStateFingerprint": true,
+  "proposedCompleted": [
+    "audit:v1",
+    "notify:v1"
+  ],
+  "persistedCompleted": [
+    "audit:v1"
+  ],
+  "requiresQuiescence": true,
+  "databaseUnchanged": true,
+  "existingOutputUnchanged": true,
+  "syntheticEffects": {
+    "audit": 1,
+    "notify": 1
+  },
+  "temporaryDirectoryRemoved": true
+}

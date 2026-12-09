@@ -21,7 +21,7 @@ npm ci --ignore-scripts
 npm run verify
 ```
 
-`verify` runs strict TypeScript checking, 46 Node tests, the three original demo subprocesses whose stdout must byte-match committed outputs, a self-checking three-process SQLite restart walkthrough, and an interrupted-process evidence walkthrough. Each subprocess uses module-relative paths and a 10-second timeout. The CI job uses the same lockfile and command. Registry access is needed only to install development dependencies.
+`verify` runs strict TypeScript checking, **84 Node tests and nine walkthroughs**: the three original demos whose stdout byte-matches committed outputs, SQLite restart, interrupted-process evidence, loopback HTTP, bounded retries, read-only reconciliation planning and full plan-file export. Walkthroughs use module-relative paths and bounded child-process timeouts. The CI job uses the same lockfile and command. Registry access is needed only to install development dependencies.
 
 ## Inspect the replay limitation
 
@@ -90,7 +90,7 @@ Run `node demo-interruption.mjs` for an intentional child-process exit after a s
 
 ## Loopback HTTP transport
 
-Run `npm run demo:http` for actual synthetic POST requests, partial replay, completed-duplicate suppression and payload conflicts. [Protocol, status mapping, setup and limitations](HTTP_RECEIVER.md). The complete strict-checked lab now has 54 tests; SQLite transport persistence is also tested. No public endpoint or automatic interrupted-event recovery is provided.
+Run `npm run demo:http` for actual synthetic POST requests, partial replay, completed-duplicate suppression and payload conflicts. [Protocol, status mapping, setup and limitations](HTTP_RECEIVER.md). The HTTP transport increment passed 54 tests; SQLite transport persistence is also tested. No public endpoint or automatic interrupted-event recovery is provided.
 
 ## Bounded opt-in retry workflow
 
@@ -98,4 +98,8 @@ Run `npm run demo:retry` for both memory and SQLite ledgers. Explicitly marked t
 
 ## Evidence-based reconciliation plans
 
-Run `npm run demo:reconcile-plan` for a real interrupted-child example: unknown evidence blocks the plan; explicit synthetic evidence produces a fingerprint-bound proposal. The database stays byte-identical, its reservation remains active and replay is still refused. [API, decision rules, actual output and boundaries](RECONCILIATION_PLAN.md). The complete lab now has 76 tests and eight walkthroughs. This is read-only planning; transactional application, quiescence enforcement and atomic audit remain pending.
+Run `npm run demo:reconcile-plan` for a real interrupted-child example: unknown evidence blocks the plan; explicit synthetic evidence produces a fingerprint-bound proposal. The database stays byte-identical, its reservation remains active and replay is still refused. [API, decision rules, actual output and boundaries](RECONCILIATION_PLAN.md). The planning increment passed 76 tests and eight walkthroughs; the current full-suite count is above. This is read-only planning; transactional application, quiescence enforcement and atomic audit remain pending.
+
+## Export plans as review artifacts
+
+Run `npm run demo:reconcile-cli` for a real interrupted-child workflow that exports a complete evidence/fingerprint plan to a new JSON file. Existing destinations remain intact, two competing exporters have one winner, and unknown evidence exports a blocked artifact with exit2. [CLI quickstart, request example, stdout/file modes and publication limits](EXPORTING_RECONCILIATION_PLANS.md). The database stays unchanged and reserved; this CLI does not apply recovery.
