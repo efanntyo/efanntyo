@@ -37,6 +37,10 @@ The [arrival-pattern evaluation](experiments/maintenance/ARRIVAL_PATTERNS.md) ho
 
 The [waiting-job policy comparison](experiments/maintenance/POLICIES.md) demonstrates why lower average wait can coexist with longer waits for long repairs. Verify all 180 paired scenarios with `python3 experiments/maintenance/demo_policies.py`.
 
+The [verified maintenance timeline](experiments/maintenance/POLICY_TIMELINE.md) shows the same 40 jobs under both scheduling policies, including job 16's longer wait despite a lower average. All service intervals, work after shift end and the shared time scale are visible.
+
+![Verified synthetic maintenance timelines](experiments/maintenance/policy_trace_comparison.svg)
+
 An additional [Webhook Failure Lab candidate](experiments/webhook-failure/README.md) is under development inside this repository. Compare the [raw manual-replay baseline](experiments/webhook-failure/VERIFYING_REPLAY.md) with the new [process-local completion ledger](experiments/webhook-failure/REPLAY_LEDGER.md). The optional [SQLite receipt adapter](experiments/webhook-failure/SQLITE_REPLAY.md) now demonstrates restart recovery between settled attempts; interrupted active events remain blocked. The [read-only interruption walkthrough](experiments/webhook-failure/INSPECTING_INTERRUPTION.md) demonstrates why a missing receipt does not prove a missing side effect. A [read-only reconciliation planner](experiments/webhook-failure/RECONCILIATION_PLAN.md) now records explicit evidence/decisions and a state fingerprint while leaving reservations intact; applying recovery remains pending. The [plan export CLI](experiments/webhook-failure/EXPORTING_RECONCILIATION_PLANS.md) now saves complete evidence/fingerprint artifacts to new JSON paths without overwriting existing files. It is not yet a separately delivered repository.
 
 These are new portfolio demonstrations using synthetic data. [Full repository index](docs/PROJECTS.md) · [Development roadmap](docs/ROADMAP.md) · [Source and contribution policy](CONTRIBUTING.md) · [Community contributions](docs/COMMUNITY.md)

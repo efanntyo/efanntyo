@@ -53,3 +53,14 @@ jobs:
           cache-dependency-path: experiments/webhook-failure/package-lock.json
       - run: npm ci --ignore-scripts
       - run: npm run verify
+
+  maintenance-chart:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r experiments/maintenance/requirements-plot.txt
+      - run: python -m unittest discover -s experiments/maintenance -p test_plot_policy_trace.py -v
+      - run: python experiments/maintenance/plot_policy_trace.py --check

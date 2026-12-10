@@ -92,3 +92,9 @@ Run `python3 experiments/maintenance/demo_arrivals.py` for a full-report/baselin
 Run `python3 experiments/maintenance/demo_policies.py` for a verified 180-scenario FCFS/shortest-available comparison with identical workloads, raw trace hashes and paired intervals. At two technicians, mean wait falls by 8.3433 minutes while long-job mean wait rises by 10.6534 minutes and mean seed-level maximum wait rises by 126.0828 minutes. Exact repair duration is assumed known at arrival; this is a synthetic trade-off, not a production scheduling recommendation. [Protocol, complete results, hand-calculated example and limits](POLICIES.md).
 
 To inspect the actual paired jobs behind these averages, run `python3 experiments/maintenance/demo_policy_trace.py` (add `--full` for both raw technician timelines). In fixed seed0, job16 waits 31.658423 minutes under FCFS and 291.499570 under shortest-available despite a lower overall mean. [Verified per-job walkthrough and limits](VERIFYING_POLICY_TRACES.md).
+
+## See the policy trade-off on a timeline
+
+[Verified timeline and reproduction instructions](POLICY_TIMELINE.md) plot all 40 jobs for each policy at seed 0/two technicians, on one shared time scale. Highlighted job 16 waits longer even though the mean improves; after-shift work remains visible. The plot generator verifies the saved workload/trace hashes before rendering. The current maintenance suite has 59 tests when the optional pinned plotting dependency is installed; the core simulation remains dependency-free.
+
+![Synthetic paired job timelines](policy_trace_comparison.svg)
