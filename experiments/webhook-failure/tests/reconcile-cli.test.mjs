@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { mkdtempSync, readFileSync, writeFileSync, rmSync, existsSync, readdirSync, statSync, symlinkSync, lstatSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { spawnSync, spawn } from 'node:child_process';
+import { spawnSync, spawn, execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { DatabaseSync } from 'node:sqlite';
 import { SqliteReplay } from '../src/sqlite-replay.mts';
@@ -96,4 +96,18 @@ test('complete CLI walkthrough runs from another directory and matches committed
     { cwd: tmpdir(), encoding: 'utf8', timeout: 15000 });
   assert.equal(result.status, 0, result.stderr);
   assert.equal(result.stdout, readFileSync(new URL('../demo-reconcile-cli-output.json', import.meta.url), 'utf8'));
+});
+
+test('POSIX FIFO evidence without a writer is rejected without waiting or changing artifacts', { skip: process.platform === 'win32' }, async t => {
+  const f = await fixture(t), before = readFileSync(f.db), fifo = join(f.root, 'request.fifo');
+  execFileSync('mkfifo', [fifo]);
+  const args = [...f.args]; args[args.indexOf('--request') + 1] = fifo;
+  const result = spawnSync(process.execPath, [cli, ...args, '--output', f.output],
+    { cwd: tmpdir(), encoding: 'utf8', timeout: 2000 });
+  assert.equal(result.error, undefined, 'request opening must not wait for a FIFO writer');
+  assert.equal(result.status, 1); assert.equal(result.signal, null); assert.equal(result.stdout, '');
+  assert.match(result.stderr, /valid bounded UTF-8 evidence request/);
+  assert.equal(existsSync(f.output), false); assert.equal(lstatSync(fifo).isFIFO(), true);
+  assert.deepEqual(readFileSync(f.db), before);
+  assert.equal(readdirSync(f.root).some(p => p.startsWith('.reconciliation-plan-')), false);
 });

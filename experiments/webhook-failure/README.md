@@ -21,7 +21,7 @@ npm ci --ignore-scripts
 npm run verify
 ```
 
-`verify` runs strict TypeScript checking, **84 Node tests and nine walkthroughs**: the three original demos whose stdout byte-matches committed outputs, SQLite restart, interrupted-process evidence, loopback HTTP, bounded retries, read-only reconciliation planning and full plan-file export. Walkthroughs use module-relative paths and bounded child-process timeouts. The CI job uses the same lockfile and command. Registry access is needed only to install development dependencies.
+`verify` runs strict TypeScript checking, **85 Node tests and nine walkthroughs**: the three original demos whose stdout byte-matches committed outputs, SQLite restart, interrupted-process evidence, loopback HTTP, bounded retries, read-only reconciliation planning and full plan-file export. Walkthroughs use module-relative paths and bounded child-process timeouts. The CI job uses the same lockfile and command. Registry access is needed only to install development dependencies.
 
 ## Inspect the replay limitation
 
@@ -103,3 +103,5 @@ Run `npm run demo:reconcile-plan` for a real interrupted-child example: unknown 
 ## Export plans as review artifacts
 
 Run `npm run demo:reconcile-cli` for a real interrupted-child workflow that exports a complete evidence/fingerprint plan to a new JSON file. Existing destinations remain intact, two competing exporters have one winner, and unknown evidence exports a blocked artifact with exit2. [CLI quickstart, request example, stdout/file modes and publication limits](EXPORTING_RECONCILIATION_PLANS.md). The database stays unchanged and reserved; this CLI does not apply recovery.
+
+The [10 December FIFO correction](EXPORTING_RECONCILIATION_PLANS.md#10-december-correction-fifo-requests-fail-promptly-on-posix) prevents a request named pipe without a writer from blocking before validation on POSIX. The regression fails before the fix and now confirms exit1 without artifact changes. Recovery application remains pending.

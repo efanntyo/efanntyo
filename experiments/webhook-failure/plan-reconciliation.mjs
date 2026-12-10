@@ -1,5 +1,5 @@
 /** Local read-only plan export. No receipt/reservation changes or application step. */
-import { openSync, closeSync, fstatSync, readSync, mkdtempSync, writeFileSync, linkSync, rmSync } from 'node:fs';
+import { constants, openSync, closeSync, fstatSync, readSync, mkdtempSync, writeFileSync, linkSync, rmSync } from 'node:fs';
 import { resolve, dirname, join } from 'node:path';
 import { planReconciliation } from './src/reconcile-plan.mts';
 const LIMIT = 1024 * 1024;
@@ -20,7 +20,8 @@ function exactKeys(value, names) {
     && Object.keys(value).sort().join(',') === [...names].sort().join(',');
 }
 function readRequest(path) {
-  const fd = openSync(path, 'r');
+  // POSIX FIFO open must not wait for a writer before fstat can reject it.
+  const fd = openSync(path, constants.O_RDONLY | (constants.O_NONBLOCK ?? 0));
   try {
     if (!fstatSync(fd).isFile()) throw new Error('regular evidence file required');
     const buffer = Buffer.alloc(LIMIT + 1); let count = 0;

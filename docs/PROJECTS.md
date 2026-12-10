@@ -1,6 +1,6 @@
 # Repository index
 
-Inventory updated: 9 December 2026; see the dated review for commit-specific checks. Status describes published contents, not historical client delivery.
+Inventory updated: 10 December 2026; see the dated review for commit-specific checks. Status describes published contents, not historical client delivery.
 
 | Repository | Current status |
 | --- | --- |
@@ -30,4 +30,4 @@ This contribution fork was added on 30 November 2026. Its upstream layout, copyr
 
 ## Weekly candidate incubation
 
-[Webhook Failure Lab dispatcher](../experiments/webhook-failure/README.md) is an implemented first increment inside the profile repository: strict TypeScript, process-local and local SQLite completion ledgers, 84 tests/nine walkthroughs, evidence-bound read-only reconciliation plans with a no-overwrite JSON export CLI, bounded explicitly retryable handler recovery, a real loopback HTTP partial-replay walkthrough, three original demos, a three-process SQLite restart walkthrough and read-only interrupted-delivery evidence. It is not yet a separate delivered repository and does not change the four-showcase count. SQLite receipts now survive restart between settled attempts; bounded retry is now implemented at the ledger API; read-only reconciliation planning is implemented; transactional application/quiescence enforcement and durable scheduling remain pending for the 12 December candidate.
+[Webhook Failure Lab dispatcher](../experiments/webhook-failure/README.md) is an implemented first increment inside the profile repository: strict TypeScript, process-local and local SQLite completion ledgers, 85 tests/nine walkthroughs, evidence-bound read-only reconciliation plans with a no-overwrite JSON export CLI, bounded explicitly retryable handler recovery, a real loopback HTTP partial-replay walkthrough, three original demos, a three-process SQLite restart walkthrough and read-only interrupted-delivery evidence. It is not yet a separate delivered repository and does not change the four-showcase count. SQLite receipts now survive restart between settled attempts; bounded retry is now implemented at the ledger API; read-only reconciliation planning is implemented; transactional application/quiescence enforcement and durable scheduling remain pending for the 12 December candidate.
