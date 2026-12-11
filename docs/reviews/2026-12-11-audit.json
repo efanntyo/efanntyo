@@ -1,0 +1,322 @@
+{
+  "date_wib": "2026-12-11",
+  "scope": "14 public repositories; private repositories excluded",
+  "limits": "Current tracked UTF-8 py/mts/ts/mjs/js/md/yml/yaml/txt/php <=250000 bytes scanned for narrow private-key/GitHub-token/AWS-key patterns. Excludes JSON, binaries and history; not a full secret audit. README local targets checked. Runnable entry points reviewed against tracked source; other showcase tests not rerun. Planning repositories have no application source and currently no license files.",
+  "repositories": [
+    {
+      "name": "LMS-laravel-",
+      "head": "8d3ea50bcd3ae5cc9e6292ba92b11f3292cf1221",
+      "source_file_count": 11,
+      "readme_broken_relative_targets": [],
+      "license_files": [
+        "LICENSE",
+        "vendor/LICENSE.rank_bm25"
+      ],
+      "tracked_temporary_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "workflow_paths": [
+        ".github/workflows/tests.yml"
+      ],
+      "branch": "main",
+      "description": "LMS Retrieval Lab: offline Python BM25 lesson search with source citations, input validation and regression tests. Laravel application source remains unpublished.",
+      "topics": [
+        "bm25",
+        "information-retrieval",
+        "python"
+      ],
+      "fork": false,
+      "runs": [
+        {
+          "head_sha": "8d3ea50bcd3ae5cc9e6292ba92b11f3292cf1221",
+          "event": "push",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/efanntyo/LMS-laravel-/actions/runs/47103195313"
+        }
+      ],
+      "status": "runnable showcase"
+    },
+    {
+      "name": "gymflex-server-",
+      "head": "9e3e41edd804cddbd93841729e0992cdfa8b7e35",
+      "source_file_count": 14,
+      "readme_broken_relative_targets": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "tracked_temporary_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "workflow_paths": [
+        ".github/workflows/tests.yml"
+      ],
+      "branch": "main",
+      "description": "Gymflex API Lab: runnable Node.js booking API with request validation, capacity limits and concurrent regression tests. Synthetic portfolio demo.",
+      "topics": [
+        "nodejs",
+        "rest-api",
+        "software-testing"
+      ],
+      "fork": false,
+      "runs": [
+        {
+          "head_sha": "9e3e41edd804cddbd93841729e0992cdfa8b7e35",
+          "event": "push",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/efanntyo/gymflex-server-/actions/runs/47008494307"
+        }
+      ],
+      "status": "runnable showcase"
+    },
+    {
+      "name": "gymfelx-Mobile-",
+      "head": "32451c03b96343e880824178ca44dd954f074fe3",
+      "source_file_count": 0,
+      "readme_broken_relative_targets": [],
+      "license_files": [],
+      "tracked_temporary_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "workflow_paths": [],
+      "branch": "main",
+      "description": "Gymflex Mobile: planned class discovery and booking interface. Planning documentation only; application source is not yet published.",
+      "topics": [
+        "project-planning"
+      ],
+      "fork": false,
+      "runs": [],
+      "status": "planning documentation"
+    },
+    {
+      "name": "gymflex-admin-panel-",
+      "head": "a1e9db5a6812f9ad0e680ed2ce31acce7505f4da",
+      "source_file_count": 0,
+      "readme_broken_relative_targets": [],
+      "license_files": [],
+      "tracked_temporary_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "workflow_paths": [],
+      "branch": "main",
+      "description": "Gymflex Admin Panel: planned class, capacity and booking administration. Planning documentation only; application source is not yet published.",
+      "topics": [
+        "project-planning"
+      ],
+      "fork": false,
+      "runs": [],
+      "status": "planning documentation"
+    },
+    {
+      "name": "gymflex-localadminpanel-",
+      "head": "b4f6e6a777584546b270c18ba3f9665037b67d0b",
+      "source_file_count": 0,
+      "readme_broken_relative_targets": [],
+      "license_files": [],
+      "tracked_temporary_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "workflow_paths": [],
+      "branch": "main",
+      "description": "Gymflex Local Admin Panel: planned branch attendance and capacity workflows. Planning documentation only; application source is not yet published.",
+      "topics": [
+        "project-planning"
+      ],
+      "fork": false,
+      "runs": [],
+      "status": "planning documentation"
+    },
+    {
+      "name": "Videbuck-mobile-",
+      "head": "ebc44697fb8410df8cffc35f0320088576da167f",
+      "source_file_count": 0,
+      "readme_broken_relative_targets": [],
+      "license_files": [],
+      "tracked_temporary_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "workflow_paths": [],
+      "branch": "main",
+      "description": "Videbuck Mobile: planned video-content mobile client. Planning documentation only; application source is not yet published.",
+      "topics": [
+        "project-planning"
+      ],
+      "fork": false,
+      "runs": [],
+      "status": "planning documentation"
+    },
+    {
+      "name": "videbucks-admin-",
+      "head": "a32decf2bfd38dc2bf632054730608b2c9a1da62",
+      "source_file_count": 0,
+      "readme_broken_relative_targets": [],
+      "license_files": [],
+      "tracked_temporary_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "workflow_paths": [],
+      "branch": "main",
+      "description": "Videbucks Administration: planned content and account management interface. Planning documentation only; application source is not yet published.",
+      "topics": [
+        "project-planning"
+      ],
+      "fork": false,
+      "runs": [],
+      "status": "planning documentation"
+    },
+    {
+      "name": "videbucks-server-",
+      "head": "a5afb70cd9e782cf04678eb1734df7a121dea172",
+      "source_file_count": 0,
+      "readme_broken_relative_targets": [],
+      "license_files": [],
+      "tracked_temporary_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "workflow_paths": [],
+      "branch": "main",
+      "description": "Videbucks Backend: planned content metadata and account API. Planning documentation only; application source is not yet published.",
+      "topics": [
+        "project-planning"
+      ],
+      "fork": false,
+      "runs": [],
+      "status": "planning documentation"
+    },
+    {
+      "name": "videbuck-web-",
+      "head": "1897cc82206407123687cc81dc5658326c26eb80",
+      "source_file_count": 0,
+      "readme_broken_relative_targets": [],
+      "license_files": [],
+      "tracked_temporary_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "workflow_paths": [],
+      "branch": "main",
+      "description": "Videbuck Web: planned browser interface for video-content discovery. Planning documentation only; application source is not yet published.",
+      "topics": [
+        "project-planning"
+      ],
+      "fork": false,
+      "runs": [],
+      "status": "planning documentation"
+    },
+    {
+      "name": "Laundry-flutter-",
+      "head": "6f13398648dcf0f87adc49f251071d575c081b79",
+      "source_file_count": 0,
+      "readme_broken_relative_targets": [],
+      "license_files": [],
+      "tracked_temporary_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "workflow_paths": [],
+      "branch": "main",
+      "description": "Laundry Flutter: planned order intake and laundry-status mobile workflow. Planning documentation only; application source is not yet published.",
+      "topics": [
+        "project-planning"
+      ],
+      "fork": false,
+      "runs": [],
+      "status": "planning documentation"
+    },
+    {
+      "name": "PHP-PDF-processing-",
+      "head": "0f802ecf408648c51a03169ec169037ddf517e05",
+      "source_file_count": 0,
+      "readme_broken_relative_targets": [],
+      "license_files": [],
+      "tracked_temporary_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "workflow_paths": [],
+      "branch": "main",
+      "description": "PHP PDF Processing: planned input-validation and document-generation tools. Planning documentation only; application source is not yet published.",
+      "topics": [
+        "project-planning"
+      ],
+      "fork": false,
+      "runs": [],
+      "status": "planning documentation"
+    },
+    {
+      "name": "efanntyo",
+      "head": "465593f15a6bdb81402c520f5a971967effa5e7b",
+      "source_file_count": 82,
+      "readme_broken_relative_targets": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "tracked_temporary_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "workflow_paths": [
+        ".github/workflows/tests.yml"
+      ],
+      "branch": "main",
+      "description": "Software development and applied AI portfolio with selected client engagements, technical background and professional links.",
+      "topics": [
+        "applied-ai",
+        "automation",
+        "portfolio",
+        "python",
+        "software-development"
+      ],
+      "fork": false,
+      "runs": [
+        {
+          "head_sha": "465593f15a6bdb81402c520f5a971967effa5e7b",
+          "event": "push",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/efanntyo/efanntyo/actions/runs/48542577361"
+        }
+      ],
+      "status": "runnable showcase"
+    },
+    {
+      "name": "rank_bm25",
+      "head": "47aa3ddf8dc1ebeb7ef4e65f2b4536af44594099",
+      "source_file_count": 4,
+      "readme_broken_relative_targets": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "tracked_temporary_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "workflow_paths": [
+        ".github/workflows/pytest.yml",
+        ".github/workflows/python-publish.yml"
+      ],
+      "branch": "master",
+      "description": "Contribution fork of dorianbrown/rank_bm25 for documentation examples and regression verification.",
+      "topics": [],
+      "fork": true,
+      "runs": [],
+      "status": "contribution fork"
+    },
+    {
+      "name": "python-data-quality-lab",
+      "head": "dff0dcaadbe88662ae9d419b18d48bab60412a1f",
+      "source_file_count": 10,
+      "readme_broken_relative_targets": [],
+      "license_files": [
+        "LICENSE"
+      ],
+      "tracked_temporary_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "workflow_paths": [
+        ".github/workflows/tests.yml"
+      ],
+      "branch": "main",
+      "description": "Deterministic CSV validation and normalization for synthetic inventory and maintenance exports. Python CLI, clean/reject reports, tests and reproducible demos.",
+      "topics": [
+        "csv-validation",
+        "data-quality",
+        "python",
+        "software-testing"
+      ],
+      "fork": false,
+      "runs": [
+        {
+          "head_sha": "dff0dcaadbe88662ae9d419b18d48bab60412a1f",
+          "event": "push",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/efanntyo/python-data-quality-lab/actions/runs/47647424351"
+        }
+      ],
+      "status": "runnable showcase"
+    }
+  ]
+}

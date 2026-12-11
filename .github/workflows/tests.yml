@@ -17,6 +17,7 @@ jobs:
       - run: python experiments/maintenance/demo_arrivals.py
       - run: python experiments/maintenance/demo_policies.py
       - run: python experiments/maintenance/demo_policy_trace.py
+      - run: python experiments/maintenance/demo_aging.py
       - name: Reproduce multi-seed results
         run: |
           python experiments/maintenance/batch.py > /tmp/maintenance-batch.json

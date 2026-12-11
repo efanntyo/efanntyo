@@ -98,3 +98,7 @@ To inspect the actual paired jobs behind these averages, run `python3 experiment
 [Verified timeline and reproduction instructions](POLICY_TIMELINE.md) plot all 40 jobs for each policy at seed 0/two technicians, on one shared time scale. Highlighted job 16 waits longer even though the mean improves; after-shift work remains visible. The plot generator verifies the saved workload/trace hashes before rendering. The current maintenance suite has 59 tests when the optional pinned plotting dependency is installed; the core simulation remains dependency-free.
 
 ![Synthetic paired job timelines](policy_trace_comparison.svg)
+
+## Test a waiting-age override
+
+Run `python experiments/maintenance/demo_aging.py` from the repository root for the [270-scenario aging evaluation](AGING.md). The new scheduler chooses the oldest waiting job once its age reaches 60 minutes at a technician dispatch; otherwise it chooses the shortest available repair. All 30 seeds use identical jobs across three capacities and three policies. The report exposes average/maximum/long-job wait changes against both existing controls, with paired bootstrap intervals. Earlier simulation reports remain unchanged. The current suite has 67 tests with optional plotting dependencies installed.
