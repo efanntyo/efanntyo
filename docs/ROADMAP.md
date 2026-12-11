@@ -92,3 +92,7 @@ Primary-source activity checked on 5 December: [Octokit webhook issue #1216](htt
 ### 11 December midday — Gymflex credential expiry
 
 [Implemented and remotely verified](reviews/2026-12-11-midday.md): optional snapshotted Unix-millisecond expiry for pre-provisioned credentials, generic boundary denial and a second POST check after reading the body. Both memory and SQLite retain ownership/capacity behavior; expired credentials cannot cancel retained bookings.24 runtime tests/four walkthroughs pass. This is one credential-lifecycle increment, not an issuer, rotation/revocation service or production authentication system. The consolidated review/export rehearsal, maintenance results, other showcase tracks and12December target remain unchanged.
+
+### 11 December evening — real CLI/manual-provisioning evidence
+
+[Three-process SQLite walkthrough and verification](reviews/2026-12-11-evening.md) strengthen the existing Gymflex expiry setup: real environment/startup configuration, retained owner booking under an explicitly expired credential, and successful owner cancellation after a stopped-process credential replacement.27 runtime tests/five walkthroughs pass. Runtime auth/store/schema source is unchanged; no automatic issuer, live reload, overlapping rotation or revocation service is claimed. Keep the bounded webhook delivery/export plan for12December and all other showcase milestones; no new repository or schedule is created.
