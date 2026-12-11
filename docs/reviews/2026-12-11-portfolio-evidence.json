@@ -1,0 +1,164 @@
+{
+  "date_wib": "2026-12-11",
+  "checked_by_wib": "2026-12-11T09:46:23+07:00",
+  "identity": {
+    "login": "efanntyo",
+    "id": 85188226,
+    "push": true,
+    "admin": true
+  },
+  "showcases": [
+    {
+      "name": "efanntyo",
+      "stars": 0,
+      "forks": 0,
+      "subscribers": 0,
+      "branch": "main",
+      "runs": [
+        {
+          "sha": "1680dd0adef46830d4bc2e38b961e7ef4d981469",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/efanntyo/efanntyo/actions/runs/48687462539",
+          "event": "push"
+        }
+      ],
+      "head": "1680dd0adef46830d4bc2e38b961e7ef4d981469"
+    },
+    {
+      "name": "gymflex-server-",
+      "stars": 0,
+      "forks": 0,
+      "subscribers": 1,
+      "branch": "main",
+      "runs": [
+        {
+          "sha": "9e3e41edd804cddbd93841729e0992cdfa8b7e35",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/efanntyo/gymflex-server-/actions/runs/47008494307",
+          "event": "push"
+        }
+      ],
+      "head": "9e3e41edd804cddbd93841729e0992cdfa8b7e35"
+    },
+    {
+      "name": "LMS-laravel-",
+      "stars": 0,
+      "forks": 0,
+      "subscribers": 1,
+      "branch": "main",
+      "runs": [
+        {
+          "sha": "8d3ea50bcd3ae5cc9e6292ba92b11f3292cf1221",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/efanntyo/LMS-laravel-/actions/runs/47103195313",
+          "event": "push"
+        }
+      ],
+      "head": "8d3ea50bcd3ae5cc9e6292ba92b11f3292cf1221"
+    },
+    {
+      "name": "python-data-quality-lab",
+      "stars": 0,
+      "forks": 0,
+      "subscribers": 0,
+      "branch": "main",
+      "runs": [
+        {
+          "sha": "dff0dcaadbe88662ae9d419b18d48bab60412a1f",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/efanntyo/python-data-quality-lab/actions/runs/47647424351",
+          "event": "push"
+        }
+      ],
+      "head": "dff0dcaadbe88662ae9d419b18d48bab60412a1f"
+    }
+  ],
+  "metrics": {
+    "followers": 0,
+    "following": 1,
+    "public_repositories": 14,
+    "profile_source": "https://api.github.com/users/efanntyo",
+    "profile_method": "Fresh public REST GET through Python urllib; public page/search service was unavailable.",
+    "traffic": null,
+    "traffic_reason": "GitHub connector rejects /traffic/views as an unsupported public-fetch endpoint (400); no authenticated traffic figures were obtained.",
+    "traffic_rule": "14-day rolling UTC windows; no overlapping-window sums or daily-unique aggregation; no traffic arithmetic performed.",
+    "adoption": null,
+    "adoption_reason": "No verified external usage/install/customer-adoption evidence.",
+    "external_merged_pr_search": {
+      "query": "author:efanntyo is:pr is:merged -user:efanntyo",
+      "returned_count": 0,
+      "scope": "Accessible public issue search, not proof about private/unindexed history."
+    }
+  },
+  "upstream_pr67": {
+    "url": "https://github.com/dorianbrown/rank_bm25/pull/67",
+    "state": "open",
+    "merged": false,
+    "comments": 0,
+    "review_comments": 0
+  },
+  "candidate_sources": [
+    {
+      "url": "https://api.github.com/repos/octokit/webhooks.js/issues/1216",
+      "html_url": "https://github.com/octokit/webhooks.js/issues/1216",
+      "title": "[BUG]: Primitive handler rejections bypass or break aggregate error reporting",
+      "created_at": "2026-11-29T08:55:10Z",
+      "updated_at": "2026-11-29T12:29:39Z",
+      "state": "closed",
+      "body": "### What happened?\n\nA webhook handler that throws or rejects with a primitive value does not follow the documented error-reporting contract. `null` and `undefined` cause `Object.assign(error, { event })` to throw a new `TypeError`, so registered `onError` handlers are not called and `receive()` does not produce the expected `AggregateError`. Other primitives are boxed rather than normalized into Errors, leaving the aggregate message empty and its `.errors` entries without Error messages/stacks.\n\nMinimal reproduction, with no network or signature verification involved:\n\n```js\nimport { createEventHandler } from '@octokit/webhooks';\n\nconst receiver = createEventHandler({});\nlet notified = false;\nreceiver.onError(() => { notified = true; });\nreceiver.on('push', () => Promise.reject(null));\n\ntry {\n  await receiver.receive({ id: 'demo', name: 'push', payload: {} });\n} catch (error) {\n  console.log(error.name, error.message, notified);\n}\n```\n\nActual: `TypeError Cannot convert undefined or null to object false`.\n\nExpected: reject with an `AggregateError`, notify `onError` once with the same aggregate, and retain the original rejection reason and webhook context. All sibling handlers should finish before aggregate reporting, as documented for `receive()`.\n\nA small fix is to wrap primitive reasons in `Error(String(reason), { cause: reason })` before attaching the event. Existing Error instances, error-like objects, and callable objects can retain their identity and fields. This does not involve webhook signature verification or transport behavior.\n\nI searched existing reports and PRs"
+    },
+    {
+      "url": "https://api.github.com/repos/svix/svix-webhooks/issues/2803",
+      "html_url": "https://github.com/svix/svix-webhooks/issues/2803",
+      "title": "svix-server: with `cache_type = \"redissentinel\"` every cache operation opens a new connection behind a process-wide mutex",
+      "created_at": "2026-11-11T12:13:10Z",
+      "updated_at": "2026-12-01T09:43:46Z",
+      "state": "open",
+      "body": "## What happens\n\nWith `SVIX_CACHE_TYPE=redissentinel`, the worker's throughput is capped by how fast it can open Redis connections one at a time. Under a burst of failing deliveries the worker fills its task limit, healthy endpoints are delayed by tens of seconds to minutes, and the database pool times out, while Redis, Postgres and the worker's CPU are all nearly idle.\n\nWith `SVIX_CACHE_TYPE=redis` (same server, same Redis, queue still on Sentinel) the problem is gone.\n\n## Where\n\n`server/svix-server/src/redis/mod.rs`, `RedisManager::get()`. Same code at `server-v1.102.1`, `server-v1.104.0` and `main`:\n\n```rust\nSelf::SentinelUnpooled(conn) => {\n    let mut conn = conn.lock().await;\n    let con = conn\n        .get_async_connection_with_config(\n            &AsyncConnectionConfig::new().set_response_timeout(REDIS_CONN_TIMEOUT),\n        )\n        .await?;\n    Ok(RedisConnection::SentinelUnpooled(con))\n}\n```\n\nThe cache uses the unpooled manager. For Sentinel that is one `SentinelClient` in an `Arc<Mutex<…>>`, and each `get()` takes the lock, asks Sentinel for the master, opens a connection and checks its role. The non-Sentinel variant clones one multiplexed `ConnectionManager` (`Self::NonClusteredUnpooled(conn) => Ok(RedisConnection::NonClusteredUnpooled(conn.clone()))`), so it has no such cost.\n\nEvery dispatch touches the cache (the endpoint list, and the failure record in `process_endpoint_failure` / `process_endpoint_success`), so all worker tasks in the process queue on that one lock.\n\n## How to reproduce\n\n`svix/svix-server:v1.102.1`, one API container and two worker contain"
+    },
+    {
+      "url": "https://api.github.com/repos/qdrant/qdrant/releases/latest",
+      "html_url": "https://github.com/qdrant/qdrant/releases/tag/v1.20.3",
+      "title": "v1.20.3",
+      "created_at": "2026-12-01T11:07:47Z",
+      "updated_at": "2026-12-01T13:41:03Z",
+      "published_at": "2026-12-01T12:51:01Z",
+      "tag": "v1.20.3",
+      "body": "# Change log\r\n\r\n## Improvements\r\n\r\n* https://github.com/qdrant/qdrant/pull/11678, https://github.com/qdrant/qdrant/pull/11736 - Make sparse vector search 1.7x to 4.9x faster, and speed up BM25 scans\r\n* https://github.com/qdrant/qdrant/pull/11737, https://github.com/qdrant/qdrant/pull/11739 - Make filter checks faster by checking the conditions that reject the most points first\r\n* https://github.com/qdrant/qdrant/pull/11481 - Make filters on unindexed payload fields about 2x faster\r\n* https://github.com/qdrant/qdrant/pull/11603 - Don't scan all points for full-text filters with words that aren't in the index\r\n* https://github.com/qdrant/qdrant/pull/11575 - Make full-text filters on cold on-disk indexes faster and use less memory\r\n* https://github.com/qdrant/qdrant/pull/11675 - Make upserts that overwrite points in optimized segments faster by not reading the old point from disk\r\n* https://github.com/qdrant/qdrant/pull/11761 - Skip consensus when creating a payload index that already exists, so the request no longer fails when consensus is unavailable\r\n* https://github.com/qdrant/qdrant/pull/11416 - Open segments faster by loading only the needed part of flag files\r\n* https://github.com/qdrant/qdrant/pull/11488 - Warn in collection info when the replication factor is higher than the number of peers\r\n* https://github.com/qdrant/qdrant/pull/11605 - Don't log an error for every WAL operation on a deleted point replayed at startup\r\n* https://github.com/qdrant/qdrant/pull/11622 - Make consensus logs and errors more detailed for debugging\r\n* https://github.com/qdrant/qdrant/pull/11"
+    },
+    {
+      "url": "https://api.github.com/repos/ultralytics/ultralytics/releases/latest",
+      "html_url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.233",
+      "title": "v8.4.233 - Keep Ultralytics Platform training sync and ul:// loading working on httpx2 with ultralytics-platform 0.2.0 (#27669)",
+      "created_at": "2026-12-10T15:22:36Z",
+      "updated_at": "2026-12-10T15:24:43Z",
+      "published_at": "2026-12-10T15:23:12Z",
+      "tag": "v8.4.233",
+      "body": "## 🌟 Summary\nUltralytics **8.4.233** improves Ultralytics Platform compatibility and fixes several training, tracking, and inference edge cases, alongside substantial deployment documentation updates. **No model architectures or weights changed.**\n\n## 📊 Key Changes\n- 🔌 **Platform compatibility — current PR:** Updated Platform integrations to use `httpx2` and raised the minimum `ultralytics-platform` version to `0.2.0` on Python 3.11+. This keeps training updates, checkpoint uploads, and `ul://` dataset and model loading working with the newer SDK.\n- 🎯 **Solutions detect by default:** Object blurring, security alarms, parking management, and analytics now process per-frame detections without requiring a tracker. This makes objects visible from the first frame; users can still set a tracker when they need tracking behavior.\n- 🏋️ **Training reliability:** Fixed CUDA Adam/AdamW crashes on PyTorch 2.0–2.4 in affected setups, preserved existing files when launching multi-GPU training, and let ClearML offline training finish and return results. Comet now reports failed runs as crashed and leaves user-started experiments running.\n- ⏱️ **More robust tracking and benchmarks:** Improved Ultralytics Tracker behavior when video frames are processed a second or more apart. Polars compatibility updates also fix benchmark output on older versions and raise the minimum supported Polars version.\n- 📚 **Expanded deployment and integration guides:** Reworked the NVIDIA DALI, Triton, and ROS guides with tested workflows and practical details. The guides cover all seven YOLO26 tasks; DALI a"
+    }
+  ],
+  "cv": {
+    "filename": "Efanntyo_Software_AI_Developer_CV.pdf",
+    "reviewed_pages": [
+      1,
+      2
+    ],
+    "fit": "Python/JavaScript/TypeScript, Node/Express/REST, regression testing, RAG and CNN/SSD/ResNet research are explicitly listed. No private contact fields, availability change or new historical-client claim published."
+  },
+  "local_validation": {
+    "node": "24.24.0",
+    "python": "3.12.16",
+    "source_commit": "1680dd0adef46830d4bc2e38b961e7ef4d981469",
+    "exported_files": 54,
+    "strict_typecheck": "passed",
+    "webhook_tests": 85,
+    "walkthroughs": 9,
+    "exporter_regression_methods": 6,
+    "temporary_export_removed": true,
+    "standalone_repository_delivered": false
+  }
+}
