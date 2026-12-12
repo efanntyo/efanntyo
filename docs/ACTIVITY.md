@@ -382,3 +382,12 @@ Setup clarification: [README commit](https://github.com/efanntyo/gymflex-server-
 - Next: independent held-out/embedding evaluation and other existing showcase milestones; five showcases remain delivered, 14 December review/19 December target retained.
 
 - LMS [CI 48939946187](https://github.com/efanntyo/LMS-laravel-/actions/runs/48939946187) completed successfully at the exact implementation SHA, including tests, demo and snapshot comparisons.
+
+## 12 December 2026 — evening portable LMS evaluation walkthrough
+
+- Fresh profile 0728695/LMS 533aa0c baselines and matching successful CI checked; efanntyo identity/LMS push access verified. Earlier worktrees, morning delivery and midday metrics preserved. No duplicate audit, repo, consolidated metric snapshot or schedule.
+- Added actual-CLI/full-snapshot evaluation walkthrough with compact two-source/miss/false-positive examples and documented negative control. Three real-process portability/corruption/child-failure controls bring suite to 22; actual offline/HTTP/evaluation commands pass. Existing engine/evaluator/labels/corpus/full snapshots/dependencies/notices remain byte-identical. [Implementation](https://github.com/efanntyo/LMS-laravel-/commit/52d357ade5ce62b679c30699cafabf2cdeaf03bc), all nine files remotely byte-verified. [Review](reviews/2026-12-12-evening.md).
+- Community: full eligible Vitest #12252/three comments and parseCLI source inspected; diagnosis, controls and contributor-ready patch already covered, one-PR policy respected. No distinct locally verified addition posted. PR #67 open/unmerged/no returned comments. New 0; evening 0/1; final daily 0/5, shortfall 5; recipient boundaries retained.
+- Keep independently judged held-out/embedding and existing showcase milestones pending. Five delivered showcases and 14 December review/19 December target unchanged. No LinkedIn or unobserved engagement/traffic claim.
+
+- [LMS CI 48972201013](https://github.com/efanntyo/LMS-laravel-/actions/runs/48972201013) succeeded at the exact implementation SHA, including22 tests and both full/compact evaluation snapshot comparisons.

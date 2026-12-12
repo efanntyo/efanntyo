@@ -108,3 +108,7 @@ The exporter verifier now validates Markdown only from its own manifest, so rech
 ### 12 December midday — LMS metric coverage
 
 Added precision@k and MRR@k with hand-ranked cutoff/padding/first-hit and denominator controls. [Review](reviews/2026-12-12-midday.md). The updated 16-case report preserves prior input hashes, source order, recall and abstention; 19 tests pass. Requested-k precision and first-source MRR limitations are explicit. This is richer development measurement, not improved ranking or independent held-out evidence. Keep independently judged evaluation/embedding/consumer milestones pending, the fifth-showcase delivery intact, and the 14 December review/19 December target unchanged.
+
+### 12 December evening — portable evaluation walkthrough
+
+LMS now has a [self-checking evaluation walkthrough](https://github.com/efanntyo/LMS-laravel-/blob/main/docs/VERIFYING_EVALUATION.md): actual CLI from a temporary working directory, complete report comparison and selected two-source/miss/false-positive cases. Three real-process failure/portability controls bring the suite to 22. Ranking, evaluator, labels, corpus and prior full snapshots stay unchanged. [Evidence and limits](reviews/2026-12-12-evening.md). Independent held-out judging/embedding comparison and other showcase milestones remain pending; no duplicate project or schedule change.
