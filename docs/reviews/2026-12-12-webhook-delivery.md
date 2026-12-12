@@ -51,3 +51,7 @@ Jsonschema #1615 has no new feedback beyond our applicable-patch reply. rank_bm2
 ## Next
 
 Maintain the delivered standalone lab, preserve its explicit recovery limits, and continue existing Gymflex lifecycle/migration, LMS independent held-out evaluation, maintenance threshold/estimated-duration and Data Quality sensitivity work. Select a differentiated 19 December candidate at the 14 December evidence review. Record any delivery follow-up in this review/roadmap instead of publishing another copy. Profile publication/CI evidence is appended after verification.
+
+## Verified profile publication
+
+[Profile implementation 82baa78](https://github.com/efanntyo/efanntyo/commit/82baa7834c602469bfc5507457acf104beeafa79) publishes the exporter fix/regression, delivery review/audit and coordinated README/project index/roadmap/activity/community updates. All ten changed files were fetched via Git and byte-compared with the reviewed local contents. [Profile CI 48911991268](https://github.com/efanntyo/efanntyo/actions/runs/48911991268) completed successfully at that exact SHA: maintenance evaluation, chart verification, webhook dispatcher and isolated export verification. The new regression is included in the passing exporter job. This follow-up adds only these observed publication results; no further runtime change or test result is implied.
