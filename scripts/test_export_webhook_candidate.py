@@ -5,6 +5,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 from export_webhook_candidate import ROOT, PREFIX, export, snapshot, verify_export
 
 
@@ -79,6 +80,17 @@ class ExportTests(unittest.TestCase):
             (output / 'README.md').write_text('[missing](absent-synthetic.md)')
             manifest['files']['README.md'] = hashlib.sha256((output / 'README.md').read_bytes()).hexdigest()
             with self.assertRaisesRegex(ValueError, 'missing documentation target'): verify_export(output, manifest)
+
+    def test_installed_dependency_documentation_is_not_treated_as_owned_source(self):
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / 'export'
+            manifest = export(ROOT, output)
+            dependency = output / 'node_modules' / 'synthetic-dependency'
+            dependency.mkdir(parents=True)
+            (dependency / 'README.md').write_text('[mail](mailto:synthetic@example.invalid) [foreign](not-a-project-file.md)')
+            with patch('export_webhook_candidate.subprocess.run') as run:
+                verify_export(output, manifest)
+            self.assertEqual(run.call_count, 2)
 
     def test_real_cli_is_portable_refuses_reuse_and_invalid_ref_without_false_success(self):
         script = ROOT / 'scripts/export_webhook_candidate.py'

@@ -128,7 +128,10 @@ def verify_export(directory, manifest):
         if hashlib.sha256((directory / name).read_bytes()).hexdigest() != expected:
             raise ValueError('exported file differs from manifest: ' + name)
     # Validate local documentation targets as well as running real commands.
-    for path in directory.rglob('*.md'):
+    for name in manifest['files']:
+        if not name.endswith('.md'):
+            continue
+        path = directory / name
         for target in re.findall(r'\]\(([^)]+)\)', path.read_text()):
             target = target.split('#')[0].split(' ')[0]
             if target and '://' not in target and not (path.parent / target).exists():

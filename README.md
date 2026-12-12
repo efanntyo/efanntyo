@@ -23,6 +23,7 @@ Based in Tangerang, Indonesia (UTC+7). Open to scoped remote freelance collabora
 | [Gymflex API Lab](https://github.com/efanntyo/gymflex-server-) | Strict TypeScript booking API, SQLite, member-token ownership/expiry and runnable demos | `npm run demo` |
 | [LMS Retrieval Lab](https://github.com/efanntyo/LMS-laravel-) | BM25 evidence/citations, local HTTP adapter and labeled evaluation | `python demo.py` |
 | [Python Data Quality Lab](https://github.com/efanntyo/python-data-quality-lab) | Schema-driven CSV checks, complete duplicate rejection, deterministic quality reports | `python3 demo.py` |
+| [Webhook Failure Lab](https://github.com/efanntyo/webhook-failure-lab) | TypeScript partial-failure/replay lab, local SQLite receipts, bounded retries and read-only plans | `node demo-http.mjs` |
 | [Maintenance Queue Simulation](https://github.com/efanntyo/efanntyo/tree/main/experiments/maintenance) | 30-seed queue, workload/repair/arrival-pattern sensitivity and bootstrap intervals | `python3 experiments/maintenance/demo.py` |
 
 ![Synthetic multi-seed maintenance queue comparison](experiments/maintenance/batch_comparison.svg)
@@ -43,9 +44,9 @@ The [verified maintenance timeline](experiments/maintenance/POLICY_TIMELINE.md) 
 
 A separate [aging-policy evaluation](experiments/maintenance/AGING.md) tests a 60-minute waiting-age override on the same 30 paired synthetic workloads. It reports the average/maximum-wait trade-off against both FCFS and shortest-available repair; the threshold is a dispatch priority, not a deadline guarantee.
 
-An additional [Webhook Failure Lab candidate](experiments/webhook-failure/README.md) is under development inside this repository. Compare the [raw manual-replay baseline](experiments/webhook-failure/VERIFYING_REPLAY.md) with the new [process-local completion ledger](experiments/webhook-failure/REPLAY_LEDGER.md). The optional [SQLite receipt adapter](experiments/webhook-failure/SQLITE_REPLAY.md) now demonstrates restart recovery between settled attempts; interrupted active events remain blocked. The [read-only interruption walkthrough](experiments/webhook-failure/INSPECTING_INTERRUPTION.md) demonstrates why a missing receipt does not prove a missing side effect. A [read-only reconciliation planner](experiments/webhook-failure/RECONCILIATION_PLAN.md) now records explicit evidence/decisions and a state fingerprint while leaving reservations intact; applying recovery remains pending. The [plan export CLI](experiments/webhook-failure/EXPORTING_RECONCILIATION_PLANS.md) now saves complete evidence/fingerprint artifacts to new JSON paths without overwriting existing files. It is not yet a separately delivered repository.
+[Webhook Failure Lab](https://github.com/efanntyo/webhook-failure-lab) was delivered as a standalone synthetic lab on **12 December 2026**: 85 runtime tests and nine self-checking walkthroughs, with successful default-branch CI. Interrupted active events remain blocked; reconciliation plans/exports are read-only and transactional recovery remains unfinished. [Delivery evidence](docs/reviews/2026-12-12-webhook-delivery.md).
 
-Before standalone delivery, the [candidate export verifier](docs/delivery/WEBHOOK_EXPORT.md) tests the complete webhook lab outside this checkout with its own license, quickstart and CI. This is preparation; the separate repository remains pending.
+The earlier [profile incubator](experiments/webhook-failure/README.md) is retained as a historical source snapshot. Future webhook implementation work belongs in the standalone repository. The [export verifier](docs/delivery/WEBHOOK_EXPORT.md) preserves reproducibility; it does not replace remote delivery checks.
 
 These are new portfolio demonstrations using synthetic data. [Full repository index](docs/PROJECTS.md) · [Development roadmap](docs/ROADMAP.md) · [Source and contribution policy](CONTRIBUTING.md) · [Community contributions](docs/COMMUNITY.md)
 

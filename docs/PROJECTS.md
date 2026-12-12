@@ -1,12 +1,13 @@
 # Repository index
 
-Inventory updated: 11 December 2026; see the dated review for commit-specific checks. Status describes published contents, not historical client delivery.
+Inventory updated: 12 December 2026; see the dated review for commit-specific checks. Status describes published contents, not historical client delivery.
 
 | Repository | Current status |
 | --- | --- |
 | [LMS-laravel-](https://github.com/efanntyo/LMS-laravel-) | Offline retrieval + local HTTP success/error walkthrough, 16 tests and 16-case synthetic recall/abstention evaluation |
 | [gymflex-server-](https://github.com/efanntyo/gymflex-server-) | Strict TypeScript + SQLite + optional member-token auth/expiry; post-body expiry recheck, database setup guard, 27 runtime tests and five walkthroughs (including a three-process manual-provisioning check) |
 | [python-data-quality-lab](https://github.com/efanntyo/python-data-quality-lab) | Runnable Python CSV validation CLI; inventory/maintenance schemas, clean/reject reports, 52 tests, explicit numeric/date cross-field rules, nine isolated scaling measurements with a saved-evidence verifier, three reproducible demos and passing Python 3.11–3.13 CI |
+| [webhook-failure-lab](https://github.com/efanntyo/webhook-failure-lab) | Delivered 12 December: strict TypeScript, memory/SQLite replay receipts, loopback HTTP, bounded opt-in retries, read-only planning/export, 85 runtime tests and nine walkthroughs; interrupted recovery remains pending |
 | [gymfelx-Mobile-](https://github.com/efanntyo/gymfelx-Mobile-) | Planning; no application source |
 | [gymflex-admin-panel-](https://github.com/efanntyo/gymflex-admin-panel-) | Planning; no application source |
 | [gymflex-localadminpanel-](https://github.com/efanntyo/gymflex-localadminpanel-) | Planning; no application source |
@@ -18,7 +19,7 @@ Inventory updated: 11 December 2026; see the dated review for commit-specific ch
 | [PHP-PDF-processing-](https://github.com/efanntyo/PHP-PDF-processing-) | Planning; no application source |
 | [efanntyo](https://github.com/efanntyo/efanntyo) | Profile, case studies + 30-seed simulation, job-count/repair-duration/arrival-pattern sensitivity, bootstrap intervals, finite-input/overflow guards, paired FCFS/shortest-available policy evaluation, inspectable paired job/technician traces, a verified policy timeline, a 270-scenario aging-policy evaluation and 67 tests with optional plotting dependencies |
 
-The 13 portfolio repositories above are indexed by their published contents; shared documentation conventions do not establish application readiness. Keep the working labs as the primary entry points. Planning repositories should be promoted only when a runnable implementation and evidence have been published.
+The 14 portfolio repositories above are indexed by their published contents; shared documentation conventions do not establish application readiness. Keep the working labs as the primary entry points. Planning repositories should be promoted only when a runnable implementation and evidence have been published.
 
 ## Open-source contribution forks
 
@@ -28,8 +29,8 @@ The 13 portfolio repositories above are indexed by their published contents; sha
 
 This contribution fork was added on 30 November 2026. Its upstream layout, copyright and license are retained; it is separate from the original portfolio labs and planning repositories.
 
-## Weekly candidate incubation
+## Weekly delivery — 12 December 2026
 
-[Webhook Failure Lab dispatcher](../experiments/webhook-failure/README.md) is an implemented first increment inside the profile repository: strict TypeScript, process-local and local SQLite completion ledgers, 85 tests/nine walkthroughs, evidence-bound read-only reconciliation plans with a no-overwrite JSON export CLI, bounded explicitly retryable handler recovery, a real loopback HTTP partial-replay walkthrough, three original demos, a three-process SQLite restart walkthrough and read-only interrupted-delivery evidence. It is not yet a separate delivered repository and does not change the four-showcase count. SQLite receipts now survive restart between settled attempts; bounded retry is now implemented at the ledger API; read-only reconciliation planning is implemented; transactional application/quiescence enforcement and durable scheduling remain pending for the 12 December candidate.
+[Webhook Failure Lab](https://github.com/efanntyo/webhook-failure-lab) is now the **fifth runnable showcase**, after a fresh remote clone matched all 55 published files and [standalone CI 48911026996](https://github.com/efanntyo/webhook-failure-lab/actions/runs/48911026996) passed at `baa920eeaf8a6a4dc2db5305c7e21aa6fbfc57ed`. Its HTTP walkthrough also passed from that clone. This is a bounded synthetic lab, not a complete authenticated service or transactional recovery implementation.
 
-The [standalone export rehearsal](delivery/WEBHOOK_EXPORT.md) now copies a pinned committed snapshot with MIT license, generated standalone README/CI and a file-hash manifest, then runs full verification in isolation. It passed 85 tests/nine walkthroughs on the checked source. This preparation does not itself create/deliver the fifth repository; transactional recovery remains unimplemented.
+The portfolio now contains 14 repositories (five runnable, nine planning), plus the separate contribution fork. [Delivery/provenance review](reviews/2026-12-12-webhook-delivery.md). The [old incubator](../experiments/webhook-failure/README.md) is preserved as a historical snapshot; future webhook code changes belong in the standalone repo. Do not recreate it in another daily/weekly task.
