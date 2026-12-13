@@ -101,3 +101,7 @@ Published [one reproduced unhashable-NaN subclass boundary](https://github.com/p
 The jsonschema issue author [requested a concrete applicable change and shorter updates](https://github.com/python-jsonschema/jsonschema/issues/1615#issuecomment-7508243133). Prepared an [attributed patch with exact-base apply/test commands](community/patches/jsonschema-1615/README.md): two new utility tests fail before the fix; 56 utility/type tests pass afterward and after application to a second clean checkout. Full upstream suite/lint not run. [One concise response](https://github.com/python-jsonschema/jsonschema/issues/1615#issuecomment-7516506828) was browser/reload/REST verified at 19:11:55 WIB after integration403.
 
 Evening 1/1; final daily **2/5, shortfall 3**. Future replies should use concrete changes and concise links, respecting the author's preference. No new PR/fork, generic acknowledgement or duplicate diagnosis. rank_bm25 PR67 remains open/unmerged without feedback; recipient restrictions above remain active.
+
+## Pallets participation boundary — checked 13 December 2026
+
+The current [Pallets LLM/AI policy](https://palletsprojects.com/contributing/llm-ai) applies to all community interactions and tells new contributors not to use LLM tools for contributions. Flask6190 was closed with a direct link to this policy. Do not post unattended generated comments/PRs or switch channels to bypass it; no account-specific warning to efanntyo is claimed.

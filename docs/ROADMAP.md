@@ -116,3 +116,7 @@ LMS now has a [self-checking evaluation walkthrough](https://github.com/efanntyo
 ### 13 December morning — aging-threshold sensitivity
 
 [Paired 30/60/120-minute evaluation](reviews/2026-12-13-morning.md) adds 270 threshold scenarios, saved trace hashes, summary/paired-seed intervals and a portable full-evidence walkthrough. Five new methods bring maintenance tests to 72. Scheduler/generator/bootstrap and previous reports/plots stay unchanged. Two-technician results show the mean/maximum/long-job trade-off; no universal optimum, individual deadline or staffing recommendation. Estimated-duration sensitivity remains pending. Keep five delivered showcases, the 14 December review/19 December candidate target and existing schedules unchanged.
+
+### 13 December midday — reproduced LMS dataset validation defect
+
+[Fixed and regression-tested](reviews/2026-12-13-midday.md): reject nonobject datasets/cases, boolean/float schema versions and missing/blank dataset identities before search. Four new methods bring LMS tests to 26; prior full evaluation and three demo snapshots remain identical. This corrects evaluation-input behavior, not retrieval quality or independent held-out judging. Preserve morning threshold results, five showcases and existing milestones/schedules.

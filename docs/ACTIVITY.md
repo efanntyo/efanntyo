@@ -399,3 +399,12 @@ Setup clarification: [README commit](https://github.com/efanntyo/gymflex-server-
 - Two technicians, 30 versus 60: mean wait +1.8747 minutes, maximum −7.5174, long-job mean −3.1363. 120 versus 60: mean −3.2457, maximum +25.9643, long-job mean +4.9108. Pointwise paired bootstrap intervals documented; no universal optimum, deadline or staffing recommendation.
 - Community: full eligible NumPy #33633/two comments and linspace source inspected; closed pending concrete use case, no distinct independently tested addition posted. PR #67 open/unmerged/no returned comments. New 0; morning 0/2; daily 0/5 so far, five remaining. Recipient boundaries retained.
 - Next: estimated-duration sensitivity and existing showcase milestones; five showcases, 14 December review/19 December target and schedules retained. No LinkedIn or unobserved engagement claim.
+
+## 13 December 2026 — midday reproduced LMS evaluator input defect
+
+- Verified efanntyo identity/profile and LMS push permissions, fresh profile 8d78798/LMS 52d357a and matching successful CI. Read latest docs/history/review/journal; preserved morning audit/threshold work and prior worktrees. No duplicate repo, metric snapshot or schedule.
+- Reproduced boolean/float schema acceptance and missing dataset ID failing only after retrieval. Fixed dataset object/schema/identity/case-container validation before any search. Four regressions fail on baseline and pass after fix; 26 tests and actual evaluate/offline/HTTP/evaluation walkthroughs pass. Four old output snapshots, ranking/service/data/vendor/notices/dependencies remain byte-identical. [Implementation](https://github.com/efanntyo/LMS-laravel-/commit/170dbfc9ac81e8daa36370b47ad46bb2ca7cae0f); all six files remotely byte-verified. [Review](reviews/2026-12-13-midday.md).
+- Community: eligible Flask #6190/full policy-link comment and official Pallets participation policy read; recipient boundary recorded, no generated public contribution or upstream-reproduction claim. PR #67 open/unmerged/no returned comments. New 0; midday 0/2; daily 0/5 so far, five remaining; existing boundaries retained.
+- Continue existing held-out/embedding, credential lifecycle, maintenance estimated-duration and Data Quality milestones. Five showcases and 14 December review/19 December target unchanged. No LinkedIn or unobserved engagement claim.
+
+- [LMS CI 49075144772](https://github.com/efanntyo/LMS-laravel-/actions/runs/49075144772) succeeded at the exact implementation SHA, including all 26 tests and old output comparisons.
