@@ -408,3 +408,10 @@ Setup clarification: [README commit](https://github.com/efanntyo/gymflex-server-
 - Continue existing held-out/embedding, credential lifecycle, maintenance estimated-duration and Data Quality milestones. Five showcases and 14 December review/19 December target unchanged. No LinkedIn or unobserved engagement claim.
 
 - [LMS CI 49075144772](https://github.com/efanntyo/LMS-laravel-/actions/runs/49075144772) succeeded at the exact implementation SHA, including all 26 tests and old output comparisons.
+
+## 13 December 2026 — evening verified threshold visualization
+
+- Verified efanntyo identity/profile push access, fresh docs/history/journal at df971b6 and matching successful CI 49075338933. Preserved earlier worktrees, morning threshold report and midday LMS fix. No duplicate audit, consolidated metrics, repo or schedule.
+- Added verified two-technician threshold SVG with mean/maximum/long-job paired changes, pointwise intervals, zero reference and explicit different panel scales. Plot check regenerates full evidence/aging baseline before comparing SVG bytes; existing source/reports/plots unchanged. 75 local tests pass with plotting dependency, three new data/portable-check/corruption methods. Exact SVG check and PNG visual inspection passed. [Protocol](../experiments/maintenance/THRESHOLDS.md#verified-visualization) · [Review](reviews/2026-12-13-evening.md).
+- Community: fake-timers eligible search empty; full recent urllib3 #5423/empty comments and connectionpool timing paths inspected. Existing reproduction/diagnosis/contributor plan already covers observation; no distinct local upstream run or addition posted. PR #67 open/unmerged/no returned comments. New 0; evening 0/1; final daily 0/5, shortfall 5. Recipient boundaries retained.
+- Continue duration-estimate and other existing showcase milestones; five delivered showcases and 14 December review/19 December target retained. No LinkedIn or unobserved engagement claim.

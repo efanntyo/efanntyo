@@ -46,3 +46,20 @@ Five new test methods check 0/60/large-threshold controls against existing polic
 Earlier scheduler/generator/bootstrap source and historical reports/plots are preserved. This report assumes exact repair durations known at arrival and a finite synthetic workload; it does not implement duration-estimate errors, priority classes, preventive maintenance or prove starvation freedom under infinite arrivals. Snapshot equality establishes consistency, not authenticated provenance. Continue duration-estimate sensitivity before operational interpretation.
 
 Original Efanntyo evaluation code under MIT, reusing this repository's scheduler/generator/bootstrap helpers; no adapted upstream implementation or confidential data. This is new portfolio work, not historical client delivery or another showcase repository.
+
+## Verified visualization
+
+![Two-technician paired threshold differences and pointwise intervals](threshold_comparison.svg)
+
+After installing the existing optional plotting dependency, verify the committed figure:
+
+```sh
+python -m pip install -r experiments/maintenance/requirements-plot.txt
+python experiments/maintenance/plot_thresholds.py --check
+```
+
+Without `--check`, the command regenerates the SVG after validating the full regenerated threshold report and original aging baseline. Optional `--preview /tmp/threshold-preview.png` writes a PNG for inspection; it cannot be combined with `--check`. Check mode writes nothing and fails without success output if the evidence or SVG differs. No measurement or original evidence file is rewritten.
+
+Three panels show the two-technician case only: mean wait, average per-seed maximum wait and long-job mean wait. The horizontal coordinate is threshold minus 60 minutes, with an explicit zero reference; lower values mean shorter waits for that metric. Dots are paired-seed means and whiskers are pointwise 95% percentile bootstrap intervals. **Panel scales differ**; compare values/units, not apparent whisker lengths between panels. Colors identify 30 and 120 minutes, not a universally better policy. The full report retains all three capacities and all 270 scenarios.
+
+Matplotlib 3.10.8 uses a fixed SVG hash salt, no date metadata and text labels. Three new chart tests check the selected verified rows, portable exact SVG reproduction/context, and changed report/SVG failures without rewriting the chart. Local suite: 75 tests with optional plotting dependencies. This adds visual explanation, not new results, confidence coverage, an optimized policy or an operational recommendation.

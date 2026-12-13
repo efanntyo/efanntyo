@@ -120,3 +120,7 @@ LMS now has a [self-checking evaluation walkthrough](https://github.com/efanntyo
 ### 13 December midday — reproduced LMS dataset validation defect
 
 [Fixed and regression-tested](reviews/2026-12-13-midday.md): reject nonobject datasets/cases, boolean/float schema versions and missing/blank dataset identities before search. Four new methods bring LMS tests to 26; prior full evaluation and three demo snapshots remain identical. This corrects evaluation-input behavior, not retrieval quality or independent held-out judging. Preserve morning threshold results, five showcases and existing milestones/schedules.
+
+### 13 December evening — verified threshold visualization
+
+[Three-panel threshold chart](../experiments/maintenance/THRESHOLDS.md#verified-visualization) now explains the existing two-technician paired mean/maximum/long-job changes with pointwise intervals, zero references and explicit different scales. Full regenerated threshold/aging-baseline evidence is checked before SVG comparison. Three new chart controls bring local maintenance tests to 75 with plotting dependencies. No scheduler, measured report or prior plot changed; duration-estimate sensitivity remains pending. [Review](reviews/2026-12-13-evening.md). Keep five showcases and existing 14 December review/19 December target/schedules.
