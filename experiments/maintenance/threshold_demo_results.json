@@ -1,0 +1,64 @@
+{
+  "checks_passed": true,
+  "synthetic": true,
+  "aging_baseline_preserved": true,
+  "scenario_count": 270,
+  "two_technician_changes": [
+    {
+      "baseline_threshold_minutes": 60,
+      "threshold_minutes": 30,
+      "technicians": 2,
+      "metrics": {
+        "mean_wait_minutes_all_arrivals": {
+          "mean": 1.8747,
+          "bootstrap_percentile_95": [
+            1.4546,
+            2.285
+          ]
+        },
+        "max_wait_minutes": {
+          "mean": -7.5174,
+          "bootstrap_percentile_95": [
+            -10.6914,
+            -4.4484
+          ]
+        },
+        "long_job_mean_wait_minutes": {
+          "mean": -3.1363,
+          "bootstrap_percentile_95": [
+            -4.308,
+            -1.9704
+          ]
+        }
+      }
+    },
+    {
+      "baseline_threshold_minutes": 60,
+      "threshold_minutes": 120,
+      "technicians": 2,
+      "metrics": {
+        "mean_wait_minutes_all_arrivals": {
+          "mean": -3.2457,
+          "bootstrap_percentile_95": [
+            -4.4031,
+            -2.1543
+          ]
+        },
+        "max_wait_minutes": {
+          "mean": 25.9643,
+          "bootstrap_percentile_95": [
+            19.0758,
+            32.4632
+          ]
+        },
+        "long_job_mean_wait_minutes": {
+          "mean": 4.9108,
+          "bootstrap_percentile_95": [
+            2.8702,
+            7.089
+          ]
+        }
+      }
+    }
+  ]
+}

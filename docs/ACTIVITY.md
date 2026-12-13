@@ -391,3 +391,11 @@ Setup clarification: [README commit](https://github.com/efanntyo/gymflex-server-
 - Keep independently judged held-out/embedding and existing showcase milestones pending. Five delivered showcases and 14 December review/19 December target unchanged. No LinkedIn or unobserved engagement/traffic claim.
 
 - [LMS CI 48972201013](https://github.com/efanntyo/LMS-laravel-/actions/runs/48972201013) succeeded at the exact implementation SHA, including22 tests and both full/compact evaluation snapshot comparisons.
+
+## 13 December 2026 — morning audit and aging-threshold sensitivity
+
+- Verified efanntyo identity/profile push access and fresh docs/history/journal at 4bd31e9; matching baseline CI 48972390037 succeeded. [Audit](reviews/2026-12-13-audit.json): 15 public repos, five runnable/nine planning plus separate fork; all showcase heads have matching successful push CI. README targets/commands, source boundaries, licenses/notices, tracked temporary paths and declared narrow credential checks reviewed; scope/private exclusions explicit.
+- Added paired 30/60/120-minute maintenance threshold sensitivity: 270 scenarios, metrics/trace hashes, seed-level intervals and portable full-report/baseline walkthrough. 72 tests pass, five new methods. Earlier source/results/plots remain byte-identical. [Review](reviews/2026-12-13-morning.md).
+- Two technicians, 30 versus 60: mean wait +1.8747 minutes, maximum −7.5174, long-job mean −3.1363. 120 versus 60: mean −3.2457, maximum +25.9643, long-job mean +4.9108. Pointwise paired bootstrap intervals documented; no universal optimum, deadline or staffing recommendation.
+- Community: full eligible NumPy #33633/two comments and linspace source inspected; closed pending concrete use case, no distinct independently tested addition posted. PR #67 open/unmerged/no returned comments. New 0; morning 0/2; daily 0/5 so far, five remaining. Recipient boundaries retained.
+- Next: estimated-duration sensitivity and existing showcase milestones; five showcases, 14 December review/19 December target and schedules retained. No LinkedIn or unobserved engagement claim.

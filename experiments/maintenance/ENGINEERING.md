@@ -40,3 +40,5 @@ The [separate FCFS/shortest-available scheduler](POLICIES.md) adds job-preservin
 ## Job-level reviewer evidence — 8 December evening
 
 [The trace walkthrough](VERIFYING_POLICY_TRACES.md) now exposes the schedule rows behind saved hashes, checks physical job/technician constraints independently and reports paired per-job costs in fixed seed0. It preserves raw verified traces under `--full`; display rounding is separate from raw mean differences. Six portability/drift/physical-invariant/CLI controls bring the suite to 55 without changing the scheduler or previous reports.
+
+The [threshold sensitivity evaluation](THRESHOLDS.md) reuses the aging scheduler without changing its decisions or assumptions. It preserves the full 60-minute report digest and matching control scenarios while comparing additional override settings on paired seeds. It does not implement a duration-estimation model or optimize a production policy.

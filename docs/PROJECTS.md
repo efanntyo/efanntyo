@@ -1,6 +1,6 @@
 # Repository index
 
-Inventory updated: 12 December 2026; see the dated review for commit-specific checks. Status describes published contents, not historical client delivery.
+Inventory updated: 13 December 2026; see the dated review for commit-specific checks. Status describes published contents, not historical client delivery.
 
 | Repository | Current status |
 | --- | --- |
@@ -17,7 +17,7 @@ Inventory updated: 12 December 2026; see the dated review for commit-specific ch
 | [videbuck-web-](https://github.com/efanntyo/videbuck-web-) | Planning; no application source |
 | [Laundry-flutter-](https://github.com/efanntyo/Laundry-flutter-) | Planning; no application source |
 | [PHP-PDF-processing-](https://github.com/efanntyo/PHP-PDF-processing-) | Planning; no application source |
-| [efanntyo](https://github.com/efanntyo/efanntyo) | Profile, case studies + 30-seed simulation, job-count/repair-duration/arrival-pattern sensitivity, bootstrap intervals, finite-input/overflow guards, paired FCFS/shortest-available policy evaluation, inspectable paired job/technician traces, a verified policy timeline, a 270-scenario aging-policy evaluation and 67 tests with optional plotting dependencies |
+| [efanntyo](https://github.com/efanntyo/efanntyo) | Profile, case studies + 30-seed simulation, job-count/repair-duration/arrival-pattern sensitivity, bootstrap intervals, finite-input/overflow guards, paired FCFS/shortest-available policy evaluation, inspectable paired job/technician traces, a verified policy timeline, a 270-scenario aging-policy evaluation plus paired 30/60/120-minute threshold sensitivity and 72 tests with optional plotting dependencies |
 
 The 14 portfolio repositories above are indexed by their published contents; shared documentation conventions do not establish application readiness. Keep the working labs as the primary entry points. Planning repositories should be promoted only when a runnable implementation and evidence have been published.
 

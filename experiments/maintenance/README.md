@@ -102,3 +102,7 @@ To inspect the actual paired jobs behind these averages, run `python3 experiment
 ## Test a waiting-age override
 
 Run `python experiments/maintenance/demo_aging.py` from the repository root for the [270-scenario aging evaluation](AGING.md). The new scheduler chooses the oldest waiting job once its age reaches 60 minutes at a technician dispatch; otherwise it chooses the shortest available repair. All 30 seeds use identical jobs across three capacities and three policies. The report exposes average/maximum/long-job wait changes against both existing controls, with paired bootstrap intervals. Earlier simulation reports remain unchanged. The current suite has 67 tests with optional plotting dependencies installed.
+
+## Aging-threshold sensitivity
+
+[Compare 30/60/120-minute overrides](THRESHOLDS.md) on identical workloads and inspect paired pointwise intervals with `python demo_thresholds.py` from this directory (or `python experiments/maintenance/demo_thresholds.py` from the repository root). The prior 60-minute report is preserved; these are trade-offs, not recommended operating parameters.

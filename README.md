@@ -44,6 +44,8 @@ The [verified maintenance timeline](experiments/maintenance/POLICY_TIMELINE.md) 
 
 A separate [aging-policy evaluation](experiments/maintenance/AGING.md) tests a 60-minute waiting-age override on the same 30 paired synthetic workloads. It reports the average/maximum-wait trade-off against both FCFS and shortest-available repair; the threshold is a dispatch priority, not a deadline guarantee.
 
+The [aging-threshold sensitivity](experiments/maintenance/THRESHOLDS.md) compares 30/60/120-minute overrides on 270 paired synthetic scenarios, exposing the mean-wait versus maximum/long-job-delay trade-off. Verify it with `python3 experiments/maintenance/demo_thresholds.py`.
+
 [Webhook Failure Lab](https://github.com/efanntyo/webhook-failure-lab) was delivered as a standalone synthetic lab on **12 December 2026**: 85 runtime tests and nine self-checking walkthroughs, with successful default-branch CI. Interrupted active events remain blocked; reconciliation plans/exports are read-only and transactional recovery remains unfinished. [Delivery evidence](docs/reviews/2026-12-12-webhook-delivery.md).
 
 The earlier [profile incubator](experiments/webhook-failure/README.md) is retained as a historical source snapshot. Future webhook implementation work belongs in the standalone repository. The [export verifier](docs/delivery/WEBHOOK_EXPORT.md) preserves reproducibility; it does not replace remote delivery checks.
