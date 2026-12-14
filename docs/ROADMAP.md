@@ -136,3 +136,7 @@ LMS now has a [self-checking evaluation walkthrough](https://github.com/efanntyo
 Next daily increments: concrete witness payloads/consumer assumptions, negative controls for unmodeled constraints, then deliberately choose an expanded schema subset or keep a precise normalized-format delivery boundary. Before 19 December delivery rehearse export/quickstart/license/provenance, create the standalone repo exactly once, verify its own default-branch CI and actual demo before changing count. Do not duplicate Data Quality/Webhook/LMS or rename a planning skeleton as delivered. Existing Gymflex lifecycle/migrations, independent held-out/embedding retrieval, maintenance paired estimate-error study and Data Quality sensitivity remain active.
 
 Next consolidated review 17 December. Use this review's observed metrics instead of a separate Monday snapshot; do not take daily community quotas or change schedules.
+
+### 14 December midday — concrete contract-change witnesses
+
+[Implemented witness CLI/control walkthrough](reviews/2026-12-14-midday.md): field-presence counterexamples explain modeled added-request/removed-response guarantees, and operation-presence proof explains removed routes. Fifteen tests pass, six new methods; original checker/default report remain byte-identical. Placeholder payload values carry no type/OpenAPI/runtime validity promise. Continue unmodeled-constraint negative controls and the bounded delivery decision before export; five delivered showcases and 17 December review/19 December target unchanged.

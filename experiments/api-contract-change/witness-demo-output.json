@@ -1,0 +1,125 @@
+{
+  "checks_passed": true,
+  "synthetic": true,
+  "results": [
+    {
+      "fixture": "breaking",
+      "exit_status": 2,
+      "explanation": {
+        "witness_version": 1,
+        "report": {
+          "policy_version": 1,
+          "scope": "normalized flat required-field contract only; no runtime/OpenAPI compatibility guarantee",
+          "modeled_breaking_count": 3,
+          "findings": [
+            {
+              "method": "GET",
+              "path": "/tickets/{id}",
+              "code": "operation_removed",
+              "modeled_breaking": true,
+              "field": null
+            },
+            {
+              "method": "POST",
+              "path": "/tickets",
+              "code": "request_requirement_added",
+              "modeled_breaking": true,
+              "field": "owner"
+            },
+            {
+              "method": "POST",
+              "path": "/tickets",
+              "code": "response_guarantee_removed",
+              "modeled_breaking": true,
+              "field": "state"
+            }
+          ]
+        },
+        "witnesses": [
+          {
+            "finding_index": 0,
+            "kind": "operation_presence",
+            "old_operation_present": true,
+            "new_operation_present": false
+          },
+          {
+            "finding_index": 1,
+            "kind": "request_field_presence",
+            "payload": {
+              "title": "synthetic"
+            },
+            "checks": {
+              "old_required_satisfied": true,
+              "new_required_satisfied": false,
+              "missing_old_required": [],
+              "missing_new_required": [
+                "owner"
+              ]
+            }
+          },
+          {
+            "finding_index": 2,
+            "kind": "response_field_presence",
+            "payload": {
+              "id": "synthetic"
+            },
+            "checks": {
+              "old_required_satisfied": false,
+              "new_required_satisfied": true,
+              "missing_old_required": [
+                "state"
+              ],
+              "missing_new_required": []
+            }
+          }
+        ],
+        "limit": "Field presence only; placeholder values have no type/runtime validity guarantee.",
+        "inputs_sha256": {
+          "old": "5e9db7a5ec694893ce87b595a5ce720ca96981041ea6025cc6bd5d6bf8277787",
+          "new": "fa1b0fe0438640776423bc8c0cbd1867123ed2826ce2f2384a0b9fe0d10b7fcb"
+        }
+      }
+    },
+    {
+      "fixture": "additive",
+      "exit_status": 0,
+      "explanation": {
+        "witness_version": 1,
+        "report": {
+          "policy_version": 1,
+          "scope": "normalized flat required-field contract only; no runtime/OpenAPI compatibility guarantee",
+          "modeled_breaking_count": 0,
+          "findings": [
+            {
+              "method": "GET",
+              "path": "/health",
+              "code": "operation_added",
+              "modeled_breaking": false,
+              "field": null
+            },
+            {
+              "method": "POST",
+              "path": "/tickets",
+              "code": "request_requirement_removed",
+              "modeled_breaking": false,
+              "field": "title"
+            },
+            {
+              "method": "POST",
+              "path": "/tickets",
+              "code": "response_guarantee_added",
+              "modeled_breaking": false,
+              "field": "created"
+            }
+          ]
+        },
+        "witnesses": [],
+        "limit": "Field presence only; placeholder values have no type/runtime validity guarantee.",
+        "inputs_sha256": {
+          "old": "5e9db7a5ec694893ce87b595a5ce720ca96981041ea6025cc6bd5d6bf8277787",
+          "new": "c80fa45fa6a1575304ca546f5389ae4b077f9f39b4924b9522caa23d618133af"
+        }
+      }
+    }
+  ]
+}

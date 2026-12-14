@@ -97,3 +97,7 @@ jobs:
         run: |
           python experiments/api-contract-change/demo.py > /tmp/contract-change-demo.json
           diff -u experiments/api-contract-change/demo-output.json /tmp/contract-change-demo.json
+      - name: Verify concrete field-presence witnesses
+        run: |
+          python experiments/api-contract-change/demo_witnesses.py > /tmp/contract-witness-demo.json
+          diff -u experiments/api-contract-change/witness-demo-output.json /tmp/contract-witness-demo.json
