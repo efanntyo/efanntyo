@@ -1,0 +1,105 @@
+{
+  "synthetic": true,
+  "technicians": 1,
+  "threshold_minutes": 60,
+  "actual_repair_minutes": 42,
+  "perfect_duration_control": {
+    "metrics": {
+      "technicians": 1,
+      "arrivals": 3,
+      "completed_in_shift": 3,
+      "unfinished_at_shift_end": 0,
+      "mean_wait_minutes_all_arrivals": 6.33,
+      "utilization_in_shift": 0.0875,
+      "p95_wait_minutes": 10.7,
+      "max_wait_minutes": 11.0,
+      "long_jobs": 1,
+      "long_job_mean_wait_minutes": 11.0,
+      "aged_dispatches": 0
+    },
+    "trace": [
+      {
+        "job_id": 0,
+        "technician": 0,
+        "arrival": 0,
+        "duration": 10,
+        "start": 0.0,
+        "end": 10.0,
+        "wait": 0.0,
+        "selection": "shortest_available"
+      },
+      {
+        "job_id": 2,
+        "technician": 0,
+        "arrival": 2,
+        "duration": 2,
+        "start": 10.0,
+        "end": 12.0,
+        "wait": 8.0,
+        "selection": "shortest_available"
+      },
+      {
+        "job_id": 1,
+        "technician": 0,
+        "arrival": 1,
+        "duration": 30,
+        "start": 12.0,
+        "end": 42.0,
+        "wait": 11.0,
+        "selection": "shortest_available"
+      }
+    ]
+  },
+  "supplied_estimate_case": {
+    "metrics": {
+      "technicians": 1,
+      "arrivals": 3,
+      "completed_in_shift": 3,
+      "unfinished_at_shift_end": 0,
+      "mean_wait_minutes_all_arrivals": 15.67,
+      "utilization_in_shift": 0.0875,
+      "p95_wait_minutes": 35.1,
+      "max_wait_minutes": 38.0,
+      "long_jobs": 1,
+      "long_job_mean_wait_minutes": 9.0,
+      "aged_dispatches": 0
+    },
+    "trace": [
+      {
+        "job_id": 0,
+        "technician": 0,
+        "arrival": 0,
+        "duration": 10,
+        "start": 0.0,
+        "end": 10.0,
+        "wait": 0.0,
+        "selection": "shortest_estimated",
+        "estimated_duration": 10
+      },
+      {
+        "job_id": 1,
+        "technician": 0,
+        "arrival": 1,
+        "duration": 30,
+        "start": 10.0,
+        "end": 40.0,
+        "wait": 9.0,
+        "selection": "shortest_estimated",
+        "estimated_duration": 1
+      },
+      {
+        "job_id": 2,
+        "technician": 0,
+        "arrival": 2,
+        "duration": 2,
+        "start": 40.0,
+        "end": 42.0,
+        "wait": 38.0,
+        "selection": "shortest_estimated",
+        "estimated_duration": 20
+      }
+    ]
+  },
+  "checks_passed": true,
+  "limit": "Three hand-authored jobs, not a multi-seed error model or operational forecast."
+}

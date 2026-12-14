@@ -108,3 +108,7 @@ Run `python experiments/maintenance/demo_aging.py` from the repository root for 
 [Compare 30/60/120-minute overrides](THRESHOLDS.md) on identical workloads and inspect paired pointwise intervals with `python demo_thresholds.py` from this directory (or `python experiments/maintenance/demo_thresholds.py` from the repository root). The prior 60-minute report is preserved; these are trade-offs, not recommended operating parameters.
 
 The [verified threshold figure](THRESHOLDS.md#verified-visualization) presents the two-technician paired mean/maximum/long-job trade-offs with pointwise intervals. Its check command recomputes full evidence before comparing SVG bytes; existing reports remain unchanged.
+
+## Supplied duration estimates
+
+[Run the hand-calculated estimate example](ESTIMATES.md): `python demo_estimates.py` here, or `python experiments/maintenance/demo_estimates.py` from the repository root. It separates estimated selection from actual service times and preserves the old default path. No multi-seed estimate-error model or operational forecast is claimed.

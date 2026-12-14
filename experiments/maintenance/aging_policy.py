@@ -9,11 +9,20 @@ from policy_comparison import METRICS, digest, run_policy_experiment
 POLICY = 'shortest_with_aging'
 
 
-def schedule_aging(jobs, technicians, threshold=60, horizon=480):
+def schedule_aging(jobs, technicians, threshold=60, horizon=480, *, estimates=None):
     if not finite_number(threshold) or threshold < 0:
         raise ValueError('finite nonnegative aging threshold required')
     jobs = list(jobs)
     simulate(jobs, technicians, horizon)  # Existing finite input/capacity checks.
+    estimated = estimates is not None
+    if estimated:
+        try:
+            estimates = list(estimates)
+        except TypeError as error:
+            raise ValueError('one finite positive estimate per input job required') from error
+        if len(estimates) != len(jobs) or any(not finite_number(d) or d <= 0 for d in estimates):
+            raise ValueError('one finite positive estimate per input job required')
+    ranking_duration = estimates if estimated else [duration for _, duration in jobs]
     pending = sorted((a, d, i) for i, (a, d) in enumerate(jobs) if a < horizon)
     available = [(0.0, tech) for tech in range(technicians)]
     heapq.heapify(available)
@@ -26,7 +35,8 @@ def schedule_aging(jobs, technicians, threshold=60, horizon=480):
         while index < len(pending) and pending[index][0] <= clock:
             waiting.append(pending[index]); index += 1
         aged = [row for row in waiting if clock - row[0] >= threshold]
-        selected = min(aged) if aged else min(waiting, key=lambda row: (row[1], row[0], row[2]))
+        selected = min(aged, key=lambda row: (row[0], ranking_duration[row[2]], row[2])) if aged else min(
+            waiting, key=lambda row: (ranking_duration[row[2]], row[0], row[2]))
         waiting.remove(selected)
         arrival, duration, job_id = selected
         end = clock + duration
@@ -34,7 +44,9 @@ def schedule_aging(jobs, technicians, threshold=60, horizon=480):
             raise ValueError('scheduled completion exceeds finite numeric range')
         trace.append({'job_id': job_id, 'technician': tech, 'arrival': arrival, 'duration': duration,
                       'start': clock, 'end': end, 'wait': clock - arrival,
-                      'selection': 'aged_fcfs' if aged else 'shortest_available'})
+                      'selection': 'aged_fcfs' if aged else 'shortest_estimated' if estimated else 'shortest_available'})
+        if estimated:
+            trace[-1]['estimated_duration'] = estimates[job_id]
         heapq.heappush(available, (end, tech))
     waits = [r['wait'] for r in trace]
     long_waits = [r['wait'] for r in trace if r['duration'] > 25]

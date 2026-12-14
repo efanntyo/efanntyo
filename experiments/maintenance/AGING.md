@@ -54,3 +54,7 @@ CPython3.12.16/Linux: **67 maintenance tests passed** with optional Matplotlib i
 The scheduler uses list scans suitable for this small experiment, not an optimized production queue. Exact repair durations are assumed known at arrival. A separate [threshold sweep](THRESHOLDS.md) now compares 30/60/120 minutes while preserving this report. No estimated-duration error model, priority classes, preemption or preventive maintenance is implemented. Next: evaluate duration-estimate sensitivity before operational interpretation.
 
 Original Efanntyo simulation/evaluation code under the repository MIT license. It reuses this portfolio's validation, generator, hashing and bootstrap helpers; no upstream implementation or confidential operational records were adapted. This is new synthetic portfolio work, not historical client delivery, and it does not add a fifth showcase repository.
+
+## 14 December — optional supplied estimates
+
+The [estimated-duration API increment](ESTIMATES.md) adds keyword-only `estimates` for dispatch ranking while actual service/metrics still use true repair durations. Omitted estimates reproduce this historical report and trace format. The existing results do not evaluate estimation errors; that paired study remains pending.

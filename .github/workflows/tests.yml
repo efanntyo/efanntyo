@@ -19,6 +19,10 @@ jobs:
       - run: python experiments/maintenance/demo_policy_trace.py
       - run: python experiments/maintenance/demo_aging.py
       - run: python experiments/maintenance/demo_thresholds.py
+      - name: Verify supplied-estimate walkthrough
+        run: |
+          python experiments/maintenance/demo_estimates.py > /tmp/maintenance-estimates.json
+          diff -u experiments/maintenance/estimates_demo_results.json /tmp/maintenance-estimates.json
       - name: Reproduce multi-seed results
         run: |
           python experiments/maintenance/batch.py > /tmp/maintenance-batch.json
