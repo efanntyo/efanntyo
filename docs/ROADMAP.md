@@ -140,3 +140,7 @@ Next consolidated review 17 December. Use this review's observed metrics instead
 ### 14 December midday — concrete contract-change witnesses
 
 [Implemented witness CLI/control walkthrough](reviews/2026-12-14-midday.md): field-presence counterexamples explain modeled added-request/removed-response guarantees, and operation-presence proof explains removed routes. Fifteen tests pass, six new methods; original checker/default report remain byte-identical. Placeholder payload values carry no type/OpenAPI/runtime validity promise. Continue unmodeled-constraint negative controls and the bounded delivery decision before export; five delivered showcases and 17 December review/19 December target unchanged.
+
+### 14 December evening — executable acceptance boundary
+
+[Scope walkthrough](../experiments/api-contract-change/SCOPE.md) verifies both CLIs reject four unsupported constraints on either side without a report, then demonstrates lost type information can yield zero modeled findings despite a changed acceptance rule. Eighteen candidate tests pass; original checker/witness code and prior demo outputs stay unchanged. Retain the strict normalized manifest for the first delivery rather than silently dropping constraints. Export/license/provenance rehearsal and standalone publication/own CI remain pending for 19 December. [Review](reviews/2026-12-14-evening.md). Existing showcase milestones, counts and 17 December review/schedules unchanged.

@@ -1,0 +1,138 @@
+{
+  "checks_passed": true,
+  "synthetic": true,
+  "rejections": [
+    {
+      "constraint": "request_types",
+      "side": "old",
+      "cli": "contract_diff.py",
+      "exit_status": 1,
+      "report_emitted": false
+    },
+    {
+      "constraint": "request_types",
+      "side": "old",
+      "cli": "explain.py",
+      "exit_status": 1,
+      "report_emitted": false
+    },
+    {
+      "constraint": "request_types",
+      "side": "new",
+      "cli": "contract_diff.py",
+      "exit_status": 1,
+      "report_emitted": false
+    },
+    {
+      "constraint": "request_types",
+      "side": "new",
+      "cli": "explain.py",
+      "exit_status": 1,
+      "report_emitted": false
+    },
+    {
+      "constraint": "response_enum",
+      "side": "old",
+      "cli": "contract_diff.py",
+      "exit_status": 1,
+      "report_emitted": false
+    },
+    {
+      "constraint": "response_enum",
+      "side": "old",
+      "cli": "explain.py",
+      "exit_status": 1,
+      "report_emitted": false
+    },
+    {
+      "constraint": "response_enum",
+      "side": "new",
+      "cli": "contract_diff.py",
+      "exit_status": 1,
+      "report_emitted": false
+    },
+    {
+      "constraint": "response_enum",
+      "side": "new",
+      "cli": "explain.py",
+      "exit_status": 1,
+      "report_emitted": false
+    },
+    {
+      "constraint": "response_additional_properties",
+      "side": "old",
+      "cli": "contract_diff.py",
+      "exit_status": 1,
+      "report_emitted": false
+    },
+    {
+      "constraint": "response_additional_properties",
+      "side": "old",
+      "cli": "explain.py",
+      "exit_status": 1,
+      "report_emitted": false
+    },
+    {
+      "constraint": "response_additional_properties",
+      "side": "new",
+      "cli": "contract_diff.py",
+      "exit_status": 1,
+      "report_emitted": false
+    },
+    {
+      "constraint": "response_additional_properties",
+      "side": "new",
+      "cli": "explain.py",
+      "exit_status": 1,
+      "report_emitted": false
+    },
+    {
+      "constraint": "response_status",
+      "side": "old",
+      "cli": "contract_diff.py",
+      "exit_status": 1,
+      "report_emitted": false
+    },
+    {
+      "constraint": "response_status",
+      "side": "old",
+      "cli": "explain.py",
+      "exit_status": 1,
+      "report_emitted": false
+    },
+    {
+      "constraint": "response_status",
+      "side": "new",
+      "cli": "contract_diff.py",
+      "exit_status": 1,
+      "report_emitted": false
+    },
+    {
+      "constraint": "response_status",
+      "side": "new",
+      "cli": "explain.py",
+      "exit_status": 1,
+      "report_emitted": false
+    }
+  ],
+  "lossy_projection_control": {
+    "payload": {
+      "title": "synthetic"
+    },
+    "old_string_rule_accepts": true,
+    "new_integer_rule_accepts": false,
+    "normalized_gates": [
+      {
+        "cli": "contract_diff.py",
+        "exit_status": 0,
+        "modeled_breaking_count": 0
+      },
+      {
+        "cli": "explain.py",
+        "exit_status": 0,
+        "modeled_breaking_count": 0
+      }
+    ],
+    "runtime_compatibility_established": false
+  }
+}

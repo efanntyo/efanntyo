@@ -43,8 +43,12 @@ The synthetic ticket example exposes three failures: an endpoint disappears, a r
 
 The initial nine test methods cover directional rules, operation removal/addition, deterministic ordering/empty contracts, fail-closed unknown/schema/container/field handling, invalid later operations on either side, input preservation, real invalid-file/duplicate-JSON CLI paths and portable demo/hash/status evidence. Both complete documents are validated before comparison; no partial report is emitted after malformed input.
 
-Before standalone delivery: add concrete witness payloads, document consumer assumptions with negative controls, extend a deliberately chosen schema subset or retain this normalized format with a precise acceptance boundary, preserve license/source notes, rehearse export, publish once and verify its own default-branch CI. A future OpenAPI adapter must reject unsupported constraints and pin its specification/dependencies; none exists now. All data is synthetic and this is new portfolio work, not client history. See [selection sources](SOURCES.md).
+Concrete witness payloads and executable consumer/scope negative controls are now implemented. Retain the strict normalized format for the first delivery; full schema/OpenAPI support remains unsupported. Before standalone delivery: preserve license/source notes, rehearse export, publish once and verify its own default-branch CI. A future OpenAPI adapter must reject unsupported constraints and pin its specification/dependencies; none exists now. All data is synthetic and this is new portfolio work, not client history. See [selection sources](SOURCES.md).
 
 ## Field-presence explanations — 14 December midday
 
 [Run the witness walkthrough](WITNESSES.md): `python experiments/api-contract-change/demo_witnesses.py` from the repository root. A separate CLI adds concrete presence-only counterexamples for modeled breaking findings while preserving the original checker/output. Six more methods bring the suite to 15. Placeholder values do not establish type/runtime validity, and zero findings remains no full compatibility claim.
+
+## Executable scope controls — 14 December evening
+
+[Boundary walkthrough](SCOPE.md): `python experiments/api-contract-change/demo_scope.py`. Sixteen real rejection invocations plus a lossy-type-projection control explain why zero findings cannot approve a release. Three added methods bring the candidate suite to 18. Both earlier CLI/demo snapshots remain unchanged.

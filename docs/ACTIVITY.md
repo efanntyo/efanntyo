@@ -437,3 +437,10 @@ Setup clarification: [README commit](https://github.com/efanntyo/gymflex-server-
 - Added separate witness CLI/verifier/demo: old request missing new owner, new response missing old state, removed-operation presence proof. Placeholder values establish field presence only. 15 tests pass (six new methods), original and new full subprocess demo outputs reproduce. [Protocol](../experiments/api-contract-change/WITNESSES.md) · [Review](reviews/2026-12-14-midday.md). Five showcases remain delivered; full OpenAPI and standalone candidate delivery unimplemented.
 - Community: full recent Ajv #2719/one comment and contains source inspected; existing contributor patch/controls cover observation, no independently executed upstream addition prepared. PR #67 open/unmerged/no returned comments. New 0; midday 0/2; daily 0/5 so far, five remaining. Recipient boundaries retained.
 - Continue unmodeled-constraint controls and bounded 19 December delivery milestones plus existing showcases. 17 December review/schedules unchanged; no LinkedIn or new engagement/traffic claim.
+
+## 14 December 2026 — evening executable contract boundary
+
+- Verified identity/access and fresh remote 0f77d1b/matching successful CI. Preserved prior worktrees and all existing checker/witness/fixture bytes.
+- Added [scope walkthrough](../experiments/api-contract-change/SCOPE.md), 16 real fail-closed invocations and a lost-type-information counterexample. 18 tests pass; all three full demos reproduce. Retain strict normalized format for first delivery; no full OpenAPI/runtime guarantee. [Review](reviews/2026-12-14-evening.md).
+- Recent oasdiff #1576 already supplies repro/diagnosis/proposal; inspected ignore.go but no distinct independently executed addition prepared. jsonschema applicable-patch reply unchanged; PR67 open/unmerged/no returned comments. New 0; evening 0/1; daily 0/5, shortfall 5. No quota filler or claimed unsent draft.
+- Five delivered showcases, pending showcase milestones, 17 December review/19 December delivery and schedules retained. No new audience/traffic or LinkedIn claim.

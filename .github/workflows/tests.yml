@@ -101,3 +101,7 @@ jobs:
         run: |
           python experiments/api-contract-change/demo_witnesses.py > /tmp/contract-witness-demo.json
           diff -u experiments/api-contract-change/witness-demo-output.json /tmp/contract-witness-demo.json
+      - name: Verify fail-closed scope and lossy-projection controls
+        run: |
+          python experiments/api-contract-change/demo_scope.py > /tmp/contract-scope-demo.json
+          diff -u experiments/api-contract-change/scope-demo-output.json /tmp/contract-scope-demo.json
