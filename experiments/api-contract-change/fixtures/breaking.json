@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "operations": [
+    {"method": "POST", "path": "/tickets", "request_required": ["title", "owner"], "response_required": ["id"]}
+  ]
+}

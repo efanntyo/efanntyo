@@ -84,3 +84,16 @@ jobs:
           node-version: '24'
       - run: python -m unittest discover -s scripts -p test_export_webhook_candidate.py -v
       - run: python scripts/export_webhook_candidate.py --verify
+
+  contract-change:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s experiments/api-contract-change -v
+      - name: Verify real contract checker gates
+        run: |
+          python experiments/api-contract-change/demo.py > /tmp/contract-change-demo.json
+          diff -u experiments/api-contract-change/demo-output.json /tmp/contract-change-demo.json

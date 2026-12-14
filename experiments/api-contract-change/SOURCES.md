@@ -1,0 +1,9 @@
+# Selection context and origin
+
+Checked **14 December 2026 (Asia/Jakarta)**. These primary sources establish recent engineering activity and useful problem context, not verified Trending, star growth, adoption, market demand or local performance.
+
+- [oasdiff v1.44.0](https://github.com/oasdiff/oasdiff/releases/tag/v1.44.0), published 13 December 2026 at 20:52:06 UTC: shared-schema required-property findings and Go API changes. [v1.43.0](https://github.com/oasdiff/oasdiff/releases/tag/v1.43.0), published 10 December at 20:22:00 UTC, discusses request/response direction, closed-object and webhook semantics. This motivates explicitly bounded directional checks; this lab does not implement those full semantics.
+- [Qdrant v1.20.3](https://github.com/qdrant/qdrant/releases/tag/v1.20.3), published 1 December at 12:51:01 UTC: current retrieval/filter engineering context. A new retrieval repo would duplicate LMS; prefer a held-out/embedding comparison there.
+- [Ultralytics v8.4.237](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.237), published 13 December at 22:29:54 UTC: tracking and export fixes/guidance. Vision fits the research CV but dataset/model rights, labels and CPU evaluation protocol remain unresolved. No model/code/dataset is imported.
+
+All implementation, manifests and tests here are original Efanntyo work under the root MIT license. No oasdiff code, test fixture, release prose or upstream algorithm implementation is copied or vendored. Its Apache-2.0 code is referenced as context, not adapted or claimed as our work. No new third-party runtime dependency. A future adaptation must record its exact source commit, original license/notices and modifications before publication. The release tags above pin context URLs, not this implementation's code provenance; use the implementation Git commit to reproduce this lab.

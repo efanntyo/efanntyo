@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "operations": [
+    {"method": "POST", "path": "/tickets", "request_required": [], "response_required": ["id", "state", "created"]},
+    {"method": "GET", "path": "/tickets/{id}", "request_required": [], "response_required": ["id", "state"]},
+    {"method": "GET", "path": "/health", "request_required": [], "response_required": ["status"]}
+  ]
+}
