@@ -23,6 +23,10 @@ jobs:
         run: |
           python experiments/maintenance/demo_estimates.py > /tmp/maintenance-estimates.json
           diff -u experiments/maintenance/estimates_demo_results.json /tmp/maintenance-estimates.json
+      - name: Verify paired estimate-error evidence
+        run: |
+          python experiments/maintenance/demo_estimate_errors.py > /tmp/maintenance-estimate-errors.json
+          diff -u experiments/maintenance/estimate_error_demo.json /tmp/maintenance-estimate-errors.json
       - name: Reproduce multi-seed results
         run: |
           python experiments/maintenance/batch.py > /tmp/maintenance-batch.json

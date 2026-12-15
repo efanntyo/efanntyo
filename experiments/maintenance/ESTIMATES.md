@@ -49,6 +49,6 @@ These are **three deliberately chosen jobs**, not a multi-seed error sensitivity
 
 Six new test methods cover the hand example, perfect-estimate compatibility across seeds/capacities/thresholds, independent eligible-set dispatch and physical non-overlap controls, estimated aged ties/no preemption/lookahead, invalid domains/counts/input preservation/horizon alignment, and actual portable demo output. The previous 60-minute/threshold reports and SVG checks remain active with estimates omitted.
 
-Next define an explicit synthetic estimate-error protocol on paired fixed workloads, then report full seed-level mean/maximum/long-job trade-offs and pointwise uncertainty. Do not treat this API/demo increment as that completed experiment or a learned forecasting model. Existing exact-duration reports remain valid for their stated assumptions; they do not establish robustness to estimate errors.
+A [paired 30-seed estimate-error study](ESTIMATE_ERRORS.md) now implements a specific perfect/common-double/binary-noise protocol with seed-level trade-offs and pointwise uncertainty. Next vary severity and add replicated errors within workload. Do not treat this API/demo increment as that completed experiment or a learned forecasting model. Existing exact-duration reports remain valid for their stated assumptions; they do not establish robustness to estimate errors.
 
 Original Efanntyo simulation work under MIT, extending this repository's scheduler. No upstream implementation adapted, confidential records or historical client-delivery claim.

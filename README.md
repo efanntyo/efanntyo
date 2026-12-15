@@ -50,7 +50,7 @@ The [aging-threshold sensitivity](experiments/maintenance/THRESHOLDS.md) compare
 
 The [threshold chart verification](experiments/maintenance/THRESHOLDS.md#verified-visualization) regenerates the full evidence before checking SVG bytes.
 
-The [supplied-duration-estimate walkthrough](experiments/maintenance/ESTIMATES.md) now separates estimated dispatch priorities from actual repair times. Run `python3 experiments/maintenance/demo_estimates.py` for the three-job control; a multi-seed estimate-error evaluation remains pending.
+The [supplied-duration-estimate walkthrough](experiments/maintenance/ESTIMATES.md) now separates estimated dispatch priorities from actual repair times. Run `python3 experiments/maintenance/demo_estimates.py` for the three-job control; a [270-scenario paired estimate-error study](experiments/maintenance/ESTIMATE_ERRORS.md) now tests perfect/common-scale/binary-noise inputs. Verify it with `python3 experiments/maintenance/demo_estimate_errors.py`.
 
 [Webhook Failure Lab](https://github.com/efanntyo/webhook-failure-lab) was delivered as a standalone synthetic lab on **12 December 2026**: 85 runtime tests and nine self-checking walkthroughs, with successful default-branch CI. Interrupted active events remain blocked; reconciliation plans/exports are read-only and transactional recovery remains unfinished. [Delivery evidence](docs/reviews/2026-12-12-webhook-delivery.md).
 

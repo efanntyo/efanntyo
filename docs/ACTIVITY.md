@@ -444,3 +444,10 @@ Setup clarification: [README commit](https://github.com/efanntyo/gymflex-server-
 - Added [scope walkthrough](../experiments/api-contract-change/SCOPE.md), 16 real fail-closed invocations and a lost-type-information counterexample. 18 tests pass; all three full demos reproduce. Retain strict normalized format for first delivery; no full OpenAPI/runtime guarantee. [Review](reviews/2026-12-14-evening.md).
 - Recent oasdiff #1576 already supplies repro/diagnosis/proposal; inspected ignore.go but no distinct independently executed addition prepared. jsonschema applicable-patch reply unchanged; PR67 open/unmerged/no returned comments. New 0; evening 0/1; daily 0/5, shortfall 5. No quota filler or claimed unsent draft.
 - Five delivered showcases, pending showcase milestones, 17 December review/19 December delivery and schedules retained. No new audience/traffic or LinkedIn claim.
+
+## 15 December 2026 — morning paired estimate-error evaluation
+
+- Verified efanntyo access, fresh public heads/README/tree/CI audit across 15 repos; five showcase CI heads successful, nine planning plus contribution fork unchanged. [Audit](reviews/2026-12-15-audit.json). Direct Git TLS failed; connector reads and exact Git-blob matching used without weakening certificate verification.
+- Added 270 paired synthetic estimate-error scenarios, complete hashed evidence, pointwise paired intervals and portable walkthrough; five new methods bring maintenance to 86. [Protocol](../experiments/maintenance/ESTIMATE_ERRORS.md) · [Review](reviews/2026-12-15-morning.md). Scheduler/prior results unchanged; one noise realization per seed is a sensitivity control, not a learned forecast.
+- Community roadmap 1484 read in full with no comments/new distinct verified addition; PR 67 open/unmerged/no returned comments. New 0; morning 0/2; daily 0/5 so far. Recipient boundaries retained; no quota filler or claimed unsent draft.
+- Keep five showcases, candidate 19 December/export rehearsal,17 December review and schedules; next estimate severity/replication study. No new audience/traffic or LinkedIn claims.
