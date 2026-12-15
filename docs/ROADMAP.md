@@ -148,3 +148,7 @@ Next consolidated review 17 December. Use this review's observed metrics instead
 ### 15 December morning — paired estimate-error evaluation
 
 [270-scenario protocol and result](../experiments/maintenance/ESTIMATE_ERRORS.md) pair 30 fixed workloads across three capacities/models. Common-scale control preserves ordering; binary-noise two-technician mean wait rises 1.6807 minutes while long-job mean falls 2.7530. Pointwise paired intervals and the synthetic actual-duration-corruption assumptions remain explicit. Five new tests bring maintenance to 86 methods; prior scheduler/results unchanged. [Review/audit](reviews/2026-12-15-morning.md). Keep candidate export/19 December delivery, other showcase milestones and 17 December review/schedules unchanged.
+
+### 15 December midday — contract export rehearsal
+
+[Implemented pinned exporter](delivery/CONTRACT_EXPORT.md) preserves candidate source/test/fixtures/MIT license, adapts only Markdown command paths and generates a standalone quickstart plus Python matrix configuration. Six exporter methods pass; an isolated 22-file export passes all 18 candidate tests/three complete demo comparisons. Source pin bfd312b is candidate-byte-identical to the current morning head. No new repository or full OpenAPI support. Next inspect final export and perform actual standalone publication/own matrix verification on 19 December before changing counts. Morning maintenance study, other showcase gaps, 17 December review and schedules retained. [Review](reviews/2026-12-15-midday.md).

@@ -85,3 +85,5 @@ My [Freelancer profile](https://www.freelancer.com/u/efanntyo) shows a 4.9/5 rat
 - [LinkedIn](https://www.linkedin.com/in/efanntyo)
 - [Freelancer](https://www.freelancer.com/u/efanntyo)
 - Email: efantyo@gmail.com
+
+The [pinned contract-lab export rehearsal](docs/delivery/CONTRACT_EXPORT.md) builds and verifies a standalone candidate with preserved source/license, manifest hashes and three demos; standalone publication remains pending.

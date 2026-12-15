@@ -451,3 +451,10 @@ Setup clarification: [README commit](https://github.com/efanntyo/gymflex-server-
 - Added 270 paired synthetic estimate-error scenarios, complete hashed evidence, pointwise paired intervals and portable walkthrough; five new methods bring maintenance to 86. [Protocol](../experiments/maintenance/ESTIMATE_ERRORS.md) · [Review](reviews/2026-12-15-morning.md). Scheduler/prior results unchanged; one noise realization per seed is a sensitivity control, not a learned forecast.
 - Community roadmap 1484 read in full with no comments/new distinct verified addition; PR 67 open/unmerged/no returned comments. New 0; morning 0/2; daily 0/5 so far. Recipient boundaries retained; no quota filler or claimed unsent draft.
 - Keep five showcases, candidate 19 December/export rehearsal,17 December review and schedules; next estimate severity/replication study. No new audience/traffic or LinkedIn claims.
+
+## 15 December 2026 — midday pinned contract export rehearsal
+
+- Authenticated efanntyo/access, read current remote baseline 613f5cb and successful matching CI. Preserved morning study and prior worktrees; exact remote Git-blob comparisons established the local working baseline despite direct Git TLS failure.
+- Added [isolated 22-file export rehearsal](delivery/CONTRACT_EXPORT.md), six exporter methods and dedicated CI job. Exported lab passes 18 tests/three complete demos; source/test/fixtures/MIT retained, Markdown command paths adapted, generated quickstart/matrix and source/output hashes recorded. [Review](reviews/2026-12-15-midday.md). No standalone delivery/count change.
+- Community Ajv #2731 full report/no comments read; existing reporter controls/results not independently rerun, no distinct addition prepared. PR #67 open/unmerged/no returned comments. New 0; midday 0/2; daily 0/5 so far, five remaining. No quota filler/unsent useful draft or 403 claim.
+- Next final export inspection/19 December publication/own CI verification, alongside existing showcase work. 17 December review/schedules unchanged; no LinkedIn or new traffic/audience claim.
