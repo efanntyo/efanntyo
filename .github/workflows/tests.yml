@@ -75,6 +75,7 @@ jobs:
       - run: python -m unittest discover -s experiments/maintenance -p "test_plot*.py" -v
       - run: python experiments/maintenance/plot_policy_trace.py --check
       - run: python experiments/maintenance/plot_thresholds.py --check
+      - run: python experiments/maintenance/plot_estimate_errors.py --check
 
   webhook-export:
     runs-on: ubuntu-latest

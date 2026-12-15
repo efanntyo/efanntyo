@@ -52,6 +52,10 @@ The [threshold chart verification](experiments/maintenance/THRESHOLDS.md#verifie
 
 The [supplied-duration-estimate walkthrough](experiments/maintenance/ESTIMATES.md) now separates estimated dispatch priorities from actual repair times. Run `python3 experiments/maintenance/demo_estimates.py` for the three-job control; a [270-scenario paired estimate-error study](experiments/maintenance/ESTIMATE_ERRORS.md) now tests perfect/common-scale/binary-noise inputs. Verify it with `python3 experiments/maintenance/demo_estimate_errors.py`.
 
+The [verified estimate-error chart](experiments/maintenance/ESTIMATE_ERRORS.md#verified-visualization) makes the paired mean/maximum/long-job trade-off visible. Its check regenerates the full 270-scenario evidence before comparing the SVG.
+
+![Synthetic maintenance estimate-error trade-offs with pointwise intervals](experiments/maintenance/estimate_error_comparison.svg)
+
 [Webhook Failure Lab](https://github.com/efanntyo/webhook-failure-lab) was delivered as a standalone synthetic lab on **12 December 2026**: 85 runtime tests and nine self-checking walkthroughs, with successful default-branch CI. Interrupted active events remain blocked; reconciliation plans/exports are read-only and transactional recovery remains unfinished. [Delivery evidence](docs/reviews/2026-12-12-webhook-delivery.md).
 
 The earlier [profile incubator](experiments/webhook-failure/README.md) is retained as a historical source snapshot. Future webhook implementation work belongs in the standalone repository. The [export verifier](docs/delivery/WEBHOOK_EXPORT.md) preserves reproducibility; it does not replace remote delivery checks.

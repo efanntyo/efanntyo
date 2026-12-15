@@ -32,3 +32,20 @@ Each scenario records estimate/trace SHA-256, actual repair minutes and three wa
 Common doubling gives exactly zero paired changes at every capacity, as expected for order-only use of estimates. Binary errors increase overall mean wait while lowering long-job mean wait in this design; maximum-wait interval spans zero. These are different metrics and a deliberately limited workload/error model, not evidence of a generally better policy, operational forecast quality or staffing advice.
 
 Five new methods verify input/model controls, perfect/common-scale ordering versus the existing exact-duration scheduler, preserved physical work, paired arithmetic, deterministic regeneration, invalid configurations, corrupt evidence and actual portable CLI output. Scheduler/generator/bootstrap and all earlier reports remain unchanged. Next vary error severity, add independently replicated errors per workload and inspect dispatch/aging mechanisms before broader conclusions. Original Efanntyo MIT work, synthetic data only.
+
+## Verified visualization
+
+![Verified paired estimate-error differences with pointwise intervals](estimate_error_comparison.svg)
+
+The three panels show the same two-technician paired differences as the table. Common doubling stays at zero; binary noise moves mean and long-job waits in opposite directions, while the maximum-wait interval crosses zero. Each panel has its own horizontal scale, labeled in minutes. Points are mean paired differences; whiskers are pointwise 95% bootstrap intervals, not individual waiting-time bounds. Labels round displayed means to two decimals; the report/table retain four.
+
+Install the existing optional plotting dependency, then check without rewriting:
+
+```sh
+python -m pip install -r experiments/maintenance/requirements-plot.txt
+python experiments/maintenance/plot_estimate_errors.py --check
+```
+
+To regenerate: `python experiments/maintenance/plot_estimate_errors.py`. Optional `--preview /tmp/estimate-errors.png` saves a PNG for inspection and cannot be combined with --check. All script paths are resolved relative to the file, so absolute invocation works from another directory.
+
+Before drawing, the script recomputes **all 270 scenarios**, hashes and paired summaries and compares the entire result with saved evidence. Only then does it select the two-technician rows and render deterministic SVG bytes with the existing pinned Matplotlib configuration. --check compares those bytes without writing the chart. Three new controls verify exact plotted rows/intervals, real portable byte checks/context labels, and failure without rewriting/success output after unplotted seed-evidence or SVG corruption. The PNG preview was visually inspected for label clipping and readable scales. No scheduler, measured report, bootstrap or earlier chart changed. This improves explanation of the existing synthetic study; error-severity/replication experiments remain pending.

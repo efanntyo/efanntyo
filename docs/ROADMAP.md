@@ -152,3 +152,7 @@ Next consolidated review 17 December. Use this review's observed metrics instead
 ### 15 December midday — contract export rehearsal
 
 [Implemented pinned exporter](delivery/CONTRACT_EXPORT.md) preserves candidate source/test/fixtures/MIT license, adapts only Markdown command paths and generates a standalone quickstart plus Python matrix configuration. Six exporter methods pass; an isolated 22-file export passes all 18 candidate tests/three complete demo comparisons. Source pin bfd312b is candidate-byte-identical to the current morning head. No new repository or full OpenAPI support. Next inspect final export and perform actual standalone publication/own matrix verification on 19 December before changing counts. Morning maintenance study, other showcase gaps, 17 December review and schedules retained. [Review](reviews/2026-12-15-midday.md).
+
+### 15 December evening — verified estimate-error visualization
+
+[Three-panel chart/check](../experiments/maintenance/ESTIMATE_ERRORS.md#verified-visualization) now explains the morning study: zero common-scale control, opposite mean/long-job changes under binary noise, and a maximum-wait interval spanning zero. Full regenerated evidence is checked before deterministic SVG comparison. Three chart methods bring maintenance to 89 with optional plotting dependencies. No scheduler, measured result or earlier chart changed. Keep error-severity/replication study pending, candidate export/19 December delivery, other showcase milestones and 17 December review/schedules. [Review](reviews/2026-12-15-evening.md).
