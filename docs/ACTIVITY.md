@@ -479,3 +479,10 @@ Setup clarification: [README commit](https://github.com/efanntyo/gymflex-server-
 - Reproduced caller mutation rewriting evidence/citation after indexing. Three new regressions fail on old source; fixed constructor/private source and detached metadata/token/result views. 29 tests/four demos pass; prior full evaluation/three demos remain byte-identical. [Review](reviews/2026-12-16-midday.md). No ranking, labels, vendor or evaluator formula change.
 - Full jsonschema #1610/one reply already contains patch/tests; #1615 all five comments unchanged, applicable patch remains latest. No distinct independently tested addition/duplicate comment. PR #67 open/unmerged/no returned comments; new 0, midday 0/2, daily 0/5 so far. Recipient restrictions retained.
 - Independent evaluation and other showcase gaps remain pending; preserve five showcases, 17 December review/19 December contract target/schedules. No LinkedIn/new traffic or audience claim.
+
+## 16 December 2026 — evening real-process revocation reset evidence
+
+- Verified efanntyo/Gymflex access, profile 1719c50 and Gymflex 759694d/matching successful CIs; all isolated baseline files matched remote Git blobs. Current docs/midday review/journal read; prior worktrees/morning auth/midday LMS repair retained.
+- Added two-process SQLite walkthrough: 201/401 before restart, 401/409/200 after restart, retained owner booking and unknown-token auth control. 36 tests/seven demos; three new portable/failure/environment controls pass. [Review](reviews/2026-12-16-evening.md). Production source/old snapshots unchanged; durable/shared revocation remains pending.
+- Full recent Fastify #7348/one reply and route abort source inspected; existing reproduction/controls/patch proposal cover observation, no distinct independently tested addition prepared. PR #67 open/unmerged/no returned comments; new 0, evening 0/1, daily 0/5, shortfall 5. Recipient restrictions retained; no quota filler/unsent useful draft or 403 claim.
+- Keep five showcases, existing gaps, 17 December review/19 December candidate/schedules. No LinkedIn/new engagement or traffic claim.

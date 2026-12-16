@@ -28,6 +28,8 @@ Based in Tangerang, Indonesia (UTC+7). Open to scoped remote freelance collabora
 
 ![Synthetic multi-seed maintenance queue comparison](experiments/maintenance/batch_comparison.svg)
 
+Gymflex's [two-process revocation boundary walkthrough](https://github.com/efanntyo/gymflex-server-/blob/main/docs/REVOCATION_RESTART.md) now demonstrates that SQLite bookings persist while instance-local revocation resets on restart. This makes the current limitation directly testable.
+
 Open each project for its clone/setup instructions, a self-checking walkthrough and an engineering contribution map.
 
 The maintenance lab also includes a [270-scenario workload evaluation](experiments/maintenance/SENSITIVITY.md) with a chart and a one-command verification walkthrough: `python3 experiments/maintenance/demo_sensitivity.py`.

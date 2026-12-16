@@ -164,3 +164,7 @@ Next consolidated review 17 December. Use this review's observed metrics instead
 ### 16 December midday — reproduced LMS evidence-ownership defect
 
 [Fixed and regression-tested](reviews/2026-12-16-midday.md): caller-owned lesson mutations could rewrite source IDs/content/citations after BM25 indexing. Constructor/private source and detached metadata/token/result copies now preserve indexed evidence; 29 tests/four walkthroughs pass, including real HTTP/evaluation checks. Three new regressions fail on unchanged old source; prior full reports/demos, ranking and labels remain identical. Independent held-out judging/embedding comparison remain pending. Preserve morning Gymflex work, other showcase milestones, five-showcase count, 17 December review and 19 December candidate/schedules.
+
+### 16 December evening — real-process revocation-reset walkthrough
+
+[Two-process SQLite evidence](reviews/2026-12-16-evening.md) now verifies that the same configured token is reauthorized after a complete restart while its booking persists; an unknown-token control confirms auth remains enabled. Three new methods bring Gymflex to 36 tests/seven walkthroughs. Production auth/store/schema and previous reports stay unchanged. This demonstrates the known instance-local boundary; durable/shared revocation, issuer/rotation/migrations remain pending. Preserve midday LMS repair, all other showcase milestones, five-showcase count, 17 December review and 19 December candidate/schedules.
