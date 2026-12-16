@@ -472,3 +472,10 @@ Setup clarification: [README commit](https://github.com/efanntyo/gymflex-server-
 - Added trusted in-process revocation methods with current-state POST recheck, generic denial and retained owner bookings. 33 runtime tests/six walkthroughs/strict TypeScript checks pass. [Review](reviews/2026-12-16-morning.md). Revocation resets on a new instance, is not shared/persisted, and does not cancel existing bookings. Durable lifecycle/migrations remain pending.
 - Fastify #7383 full question/one reply already covers lifecycle/encapsulation/callNotFound; no distinct independently tested addition prepared. PR #67 open/unmerged/no returned comments. New 0; morning 0/2; daily 0/5 so far. Recipient restrictions retained; no quota filler/unsent useful draft.
 - Keep five showcases, maintenance/retrieval/Data Quality/Webhook gaps, 17 December review/19 December contract delivery and schedules. No LinkedIn or new traffic/audience claim.
+
+## 16 December 2026 — midday reproduced LMS source-ownership defect
+
+- Verified efanntyo/LMS access and remote baseline 170dbfc/successful CI; profile 33fe43f morning work retained. Exact Git-blob baseline matching and remote final-review read used; no fresh clone claim.
+- Reproduced caller mutation rewriting evidence/citation after indexing. Three new regressions fail on old source; fixed constructor/private source and detached metadata/token/result views. 29 tests/four demos pass; prior full evaluation/three demos remain byte-identical. [Review](reviews/2026-12-16-midday.md). No ranking, labels, vendor or evaluator formula change.
+- Full jsonschema #1610/one reply already contains patch/tests; #1615 all five comments unchanged, applicable patch remains latest. No distinct independently tested addition/duplicate comment. PR #67 open/unmerged/no returned comments; new 0, midday 0/2, daily 0/5 so far. Recipient restrictions retained.
+- Independent evaluation and other showcase gaps remain pending; preserve five showcases, 17 December review/19 December contract target/schedules. No LinkedIn/new traffic or audience claim.
