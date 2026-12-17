@@ -21,11 +21,22 @@ def presence(payload, old_required, new_required):
             'missing_old_required': missing_old, 'missing_new_required': missing_new}
 
 
+def same_json(actual, expected):
+    """Compare the checker's JSON-shaped data without Python numeric coercions."""
+    if type(actual) is not type(expected):
+        return False
+    if isinstance(expected, dict):
+        return actual.keys() == expected.keys() and all(same_json(actual[k], v) for k, v in expected.items())
+    if isinstance(expected, list):
+        return len(actual) == len(expected) and all(same_json(a, b) for a, b in zip(actual, expected))
+    return actual == expected
+
+
 def verify(old, new, result):
     expected = compare(old, new)
     if not isinstance(result, dict) or type(result.get('witness_version')) is not int or result['witness_version'] != 1:
         raise ValueError('unsupported witness structure/version')
-    if result.get('report') != expected:
+    if not same_json(result.get('report'), expected):
         raise ValueError('classification report differs')
     before, after = operations(old), operations(new)
     indices = [i for i, r in enumerate(expected['findings']) if r['modeled_breaking']]

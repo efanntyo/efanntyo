@@ -37,3 +37,11 @@ From the candidate directory (or with it on your Python path), `explain(old, new
 Six added test methods cover request/response directions, operation-presence proof, additive and multi-field cases, changed payload/claim/direction/index/coverage controls and real portable CLI output plus invalid-manifest failure. All fifteen tests pass locally; old inputs/default report remain byte-identical. CI also compares the new complete witness demo output. No upstream implementation or confidential data used; original work under the root MIT license.
 
 Next: broaden negative controls for explicitly unmodeled constraints and decide the delivery's bounded schema/normalization contract before export. Full OpenAPI support and standalone repository delivery are still pending.
+
+## Strict classification report types — 17 December repair
+
+The verifier recomputes the base report and compares its complete JSON-shaped structure with **type-sensitive** equality. Python normally considers True equal to 1, False equal to 0, and 3.0 equal to 3. The earlier report equality therefore accepted a forged policy_version:true, modeled_breaking_count:3.0 or integer/float finding flags even though the checker emits integer versions/counts and boolean flags. Direct verify() calls reproduced this; generated CLI output itself was correctly typed.
+
+Two new methods cover seven pre-fix accepted substitutions (seven failing subtests on unchanged source), plus valid JSON round trips/dictionary reordering and a correctly typed wrong-value control. The full candidate suite now has 20 methods; all three previous CLI snapshots remain byte-identical. Dictionary key order is irrelevant; array order and exact expected values/types remain required. Witness logic, payload assumptions, hashes and statuses are unchanged. This is not authenticated provenance or full OpenAPI/runtime validation.
+
+Run `python -m unittest discover -s experiments/api-contract-change -p test_report_types.py -v` from the profile root, or `python -m unittest -v test_report_types` inside the standalone export. Use a post-fix source commit for delivery; the older bfd312b rehearsal pin predates this repair.

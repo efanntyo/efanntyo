@@ -1,0 +1,247 @@
+{
+  "date_wib": "2026-12-17",
+  "identity": {
+    "login": "efanntyo",
+    "id": 85188226,
+    "admin": true,
+    "push": true
+  },
+  "baseline_head": "2ad9e3a92f9602ac30709aef9b60bc390566d753",
+  "repositories": [
+    {
+      "repository": "efanntyo/rank_bm25",
+      "head": "47aa3ddf8dc1ebeb7ef4e65f2b4536af44594099",
+      "stars": 0,
+      "forks": 0,
+      "ci": {
+        "workflow_runs": []
+      }
+    },
+    {
+      "repository": "efanntyo/gymflex-server-",
+      "head": "a2bad6899316c69e4aac4350406805f624f29c91",
+      "stars": 0,
+      "forks": 0,
+      "ci": {
+        "workflow_runs": [
+          {
+            "id": 49791994729,
+            "name": "Tests",
+            "status": "completed",
+            "conclusion": "success",
+            "run_number": 14,
+            "jobs_url": "https://api.github.com/repos/efanntyo/gymflex-server-/actions/runs/49791994729/jobs",
+            "logs_url": "https://api.github.com/repos/efanntyo/gymflex-server-/actions/runs/49791994729/logs",
+            "workflow_id": 434771220
+          }
+        ]
+      }
+    },
+    {
+      "repository": "efanntyo/gymflex-admin-panel-",
+      "head": "a1e9db5a6812f9ad0e680ed2ce31acce7505f4da",
+      "stars": 0,
+      "forks": 0,
+      "ci": {
+        "workflow_runs": []
+      }
+    },
+    {
+      "repository": "efanntyo/webhook-failure-lab",
+      "head": "baa920eeaf8a6a4dc2db5305c7e21aa6fbfc57ed",
+      "stars": 0,
+      "forks": 0,
+      "ci": {
+        "workflow_runs": [
+          {
+            "id": 48911026996,
+            "name": "Tests",
+            "status": "completed",
+            "conclusion": "success",
+            "run_number": 1,
+            "jobs_url": "https://api.github.com/repos/efanntyo/webhook-failure-lab/actions/runs/48911026996/jobs",
+            "logs_url": "https://api.github.com/repos/efanntyo/webhook-failure-lab/actions/runs/48911026996/logs",
+            "workflow_id": 450571427
+          }
+        ]
+      }
+    },
+    {
+      "repository": "efanntyo/LMS-laravel-",
+      "head": "aec3fa9e4d251c62d6d8c2572ee2c814d433465b",
+      "stars": 0,
+      "forks": 0,
+      "ci": {
+        "workflow_runs": [
+          {
+            "id": 49730975234,
+            "name": "Tests",
+            "status": "completed",
+            "conclusion": "success",
+            "run_number": 11,
+            "jobs_url": "https://api.github.com/repos/efanntyo/LMS-laravel-/actions/runs/49730975234/jobs",
+            "logs_url": "https://api.github.com/repos/efanntyo/LMS-laravel-/actions/runs/49730975234/logs",
+            "workflow_id": 434769380
+          }
+        ]
+      }
+    },
+    {
+      "repository": "efanntyo/efanntyo",
+      "head": "2ad9e3a92f9602ac30709aef9b60bc390566d753",
+      "stars": 0,
+      "forks": 0,
+      "ci": {
+        "workflow_runs": [
+          {
+            "id": 49948636982,
+            "name": "Tests",
+            "status": "completed",
+            "conclusion": "success",
+            "run_number": 98,
+            "jobs_url": "https://api.github.com/repos/efanntyo/efanntyo/actions/runs/49948636982/jobs",
+            "logs_url": "https://api.github.com/repos/efanntyo/efanntyo/actions/runs/49948636982/logs",
+            "workflow_id": 434769172
+          }
+        ]
+      }
+    },
+    {
+      "repository": "efanntyo/videbucks-server-",
+      "head": "a5afb70cd9e782cf04678eb1734df7a121dea172",
+      "stars": 0,
+      "forks": 0,
+      "ci": {
+        "workflow_runs": []
+      }
+    },
+    {
+      "repository": "efanntyo/python-data-quality-lab",
+      "head": "dff0dcaadbe88662ae9d419b18d48bab60412a1f",
+      "stars": 0,
+      "forks": 0,
+      "ci": {
+        "workflow_runs": [
+          {
+            "id": 47647424351,
+            "name": "Tests",
+            "status": "completed",
+            "conclusion": "success",
+            "run_number": 5,
+            "jobs_url": "https://api.github.com/repos/efanntyo/python-data-quality-lab/actions/runs/47647424351/jobs",
+            "logs_url": "https://api.github.com/repos/efanntyo/python-data-quality-lab/actions/runs/47647424351/logs",
+            "workflow_id": 441238588
+          }
+        ]
+      }
+    },
+    {
+      "repository": "efanntyo/videbuck-web-",
+      "head": "1897cc82206407123687cc81dc5658326c26eb80",
+      "stars": 0,
+      "forks": 0,
+      "ci": {
+        "workflow_runs": []
+      }
+    },
+    {
+      "repository": "efanntyo/Videbuck-mobile-",
+      "head": "ebc44697fb8410df8cffc35f0320088576da167f",
+      "stars": 0,
+      "forks": 0,
+      "ci": {
+        "workflow_runs": []
+      }
+    },
+    {
+      "repository": "efanntyo/gymfelx-Mobile-",
+      "head": "32451c03b96343e880824178ca44dd954f074fe3",
+      "stars": 0,
+      "forks": 0,
+      "ci": {
+        "workflow_runs": []
+      }
+    },
+    {
+      "repository": "efanntyo/videbucks-admin-",
+      "head": "a32decf2bfd38dc2bf632054730608b2c9a1da62",
+      "stars": 0,
+      "forks": 0,
+      "ci": {
+        "workflow_runs": []
+      }
+    },
+    {
+      "repository": "efanntyo/Laundry-flutter-",
+      "head": "6f13398648dcf0f87adc49f251071d575c081b79",
+      "stars": 0,
+      "forks": 0,
+      "ci": {
+        "workflow_runs": []
+      }
+    },
+    {
+      "repository": "efanntyo/gymflex-localadminpanel-",
+      "head": "b4f6e6a777584546b270c18ba3f9665037b67d0b",
+      "stars": 0,
+      "forks": 0,
+      "ci": {
+        "workflow_runs": []
+      }
+    },
+    {
+      "repository": "efanntyo/PHP-PDF-processing-",
+      "head": "0f802ecf408648c51a03169ec169037ddf517e05",
+      "stars": 0,
+      "forks": 0,
+      "ci": {
+        "workflow_runs": []
+      }
+    }
+  ],
+  "account": {
+    "source": "https://api.github.com/users/efanntyo",
+    "transport": "Python urllib with normal TLS verification",
+    "followers": 0,
+    "following": 1,
+    "public_repositories": 15
+  },
+  "external_merged_pr_search": {
+    "query": "author:efanntyo is:pr is:merged -user:efanntyo",
+    "returned_count": 0,
+    "limit": "Public accessible/indexed search only; not proof about private/unindexed history"
+  },
+  "rank_bm25_pr67": {
+    "url": "https://github.com/dorianbrown/rank_bm25/pull/67",
+    "state": "open",
+    "merged": false,
+    "issue_comments": 0,
+    "review_comments": 0
+  },
+  "traffic": {
+    "status": "unavailable",
+    "reason": "Connector /traffic/views endpoint rejected with HTTP400 unsupported endpoint; no views/clones/window bounds obtained",
+    "aggregation": "None; rolling14-day UTC windows must not be summed when overlapping"
+  },
+  "adoption": {
+    "status": "unavailable",
+    "reason": "No verified external installations/customer use/operational adoption evidence"
+  },
+  "primary_sources": [
+    {
+      "url": "https://github.com/oasdiff/oasdiff/releases/tag/v1.46.0",
+      "published_at": "2026-12-16T22:28:37Z",
+      "role": "Recent contract/report engineering activity, not popularity growth"
+    },
+    {
+      "url": "https://github.com/qdrant/qdrant/releases/tag/v1.20.4",
+      "published_at": "2026-12-15T13:04:42Z",
+      "role": "Recent retrieval engineering activity, not our performance"
+    },
+    {
+      "url": "https://github.com/ultralytics/ultralytics/releases/tag/v8.4.244",
+      "published_at": "2026-12-16T21:55:32Z",
+      "role": "Recent tracking/OCR/export engineering activity, not our benchmarks"
+    }
+  ]
+}

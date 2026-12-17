@@ -3,16 +3,14 @@
 From a Git clone of this profile, Python 3.11+ and Git, no packages or network service:
 
 ```sh
-python scripts/export_contract_candidate.py --ref bfd312b2a693aeb6fda2089564eb83781c063ea8 --verify
+python scripts/export_contract_candidate.py --ref HEAD --verify
 ```
 
-This immutable published commit contains the same candidate and license bytes as the 15 December morning profile head. The running generator is separately hashed. Use `--ref HEAD` (the default) to select the current committed candidate in a later checkout. Uncommitted/untracked candidate files are never read. A shallow clone might not contain the historical pin; fetch it or select an available verified commit explicitly. No network fetch is performed by the exporter.
+Use the exact post-fix committed source selected for delivery; HEAD selects the current committed candidate. Uncommitted/untracked files are never read. The running generator is separately hashed and no network fetch is performed. Inspect EXPORT_MANIFEST.json for the resolved source commit before publication.
 
-The command creates a temporary standalone directory, checks its manifest hashes/local Markdown links, executes all 18 candidate methods and compares all three **complete** demo outputs, then removes the temporary directory. Test diagnostics go to stderr; stdout contains one JSON result with source_commit, exported_files, verified and delivered_repository. Actual local result on Python 3.12.16/Linux:
+As of the 17 December repair the candidate has 20 methods and produces 23 exported files. The command verifies manifest/local Markdown links, executes all methods and compares all three complete demo outputs before removing its temporary directory. The original bfd312b pin and its 18-test/22-file result are historical 15 December evidence and **predate the strict report-type fix**; do not use that pin as the final delivery candidate.
 
-```json
-{"checks_passed":true,"source_commit":"bfd312b2a693aeb6fda2089564eb83781c063ea8","exported_files":22,"verified":true,"delivered_repository":false}
-```
+The 17 December local rehearsal used a temporary local Git snapshot built from remote-verified source plus the current fix, not a fresh clone of the newer remote commit. It passed 20 methods/three demos with 23 files. CI runs the exporter again at the actual published checkout. Hashes identify content; successful local export does not establish standalone publication or its own Python matrix.
 
 Keep an inspectable export in a **new** directory whose parent already exists:
 

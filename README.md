@@ -64,7 +64,7 @@ The [verified estimate-error chart](experiments/maintenance/ESTIMATE_ERRORS.md#v
 
 The earlier [profile incubator](experiments/webhook-failure/README.md) is retained as a historical source snapshot. Future webhook implementation work belongs in the standalone repository. The [export verifier](docs/delivery/WEBHOOK_EXPORT.md) preserves reproducibility; it does not replace remote delivery checks.
 
-The next weekly candidate, [API Contract Change Lab](experiments/api-contract-change/README.md), now has a Python CLI, self-checking directional-change fixtures and field-presence witness explanations inside this profile. It targets 19 December; it is not a sixth delivered repository or a full OpenAPI compatibility checker.
+The next weekly candidate, [API Contract Change Lab](experiments/api-contract-change/README.md), now has a Python CLI, self-checking directional-change fixtures and field-presence witness explanations and strict report-type verification inside this profile. It targets 19 December; it is not a sixth delivered repository or a full OpenAPI compatibility checker.
 
 These are new portfolio demonstrations using synthetic data. [Full repository index](docs/PROJECTS.md) · [Development roadmap](docs/ROADMAP.md) · [Source and contribution policy](CONTRIBUTING.md) · [Community contributions](docs/COMMUNITY.md)
 

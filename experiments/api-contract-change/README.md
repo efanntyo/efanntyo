@@ -52,3 +52,7 @@ Concrete witness payloads and executable consumer/scope negative controls are no
 ## Executable scope controls — 14 December evening
 
 [Boundary walkthrough](SCOPE.md): `python experiments/api-contract-change/demo_scope.py`. Sixteen real rejection invocations plus a lossy-type-projection control explain why zero findings cannot approve a release. Three added methods bring the candidate suite to 18. Both earlier CLI/demo snapshots remain unchanged.
+
+## 17 December verification repair
+
+The [strict report-type regression](WITNESSES.md#strict-classification-report-types--17-december-repair) closes Python boolean/integer/float coercion in the logical verifier. The candidate now has 20 test methods; its three previous demo outputs remain identical. Export a post-fix source commit for delivery.
