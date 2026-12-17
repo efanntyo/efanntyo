@@ -48,3 +48,20 @@ This is original analysis over Efanntyo's synthetic lab, not client data or an u
 Intervals describe variability across these synthetic workloads **conditional on five fixed paired error draws**. They are pointwise, not simultaneous bounds, individual-job ranges, a nested bootstrap over estimation errors, or uncertainty calibrated against real maintenance observations. More inner draws and a justified hierarchical protocol remain future work; no operational forecast, optimal capacity/policy or universal severity effect is claimed.
 
 The four new test methods cover hand-calculated unequal within-workload spread, independent real-scenario arithmetic, broken pair/workload/finite-metric rejection, saved value/type corruption and a real subprocess demo from another working directory.
+
+## Verified visualization
+
+![Direct paired severity differences for one, two and three technicians, with pointwise workload-bootstrap intervals](estimate_severity_contrast.svg)
+
+Each row is a technician count; the three panels show all-arrival mean wait, the seed-level maximum wait and long-job mean wait. Points and whiskers come directly from the verified contrast report. Dashed zero lines make direction visible: the maximum-wait intervals for two and three technicians include zero. Panels deliberately use different scales, so compare numeric values rather than apparent line lengths across panels. The exact zero maximum-wait contrast for one technician belongs to these workloads; it is not a general invariant of error-sensitive scheduling.
+
+The plot is optional. The simulation and compact demo remain standard-library only. To reproduce/check the SVG from the repository root:
+
+```bash
+python3 -m pip install -r experiments/maintenance/requirements-plot.txt
+python3 experiments/maintenance/plot_estimate_severity_contrast.py --check
+```
+
+Use a virtual environment for the optional installation. The pinned Matplotlib version is 3.10.8. The check command works from another directory via an absolute script path, writes nothing and exits nonzero if the source report, direct contrast report or SVG differs. It first regenerates all 990 scenarios and historical perfect controls, then the full contrast report, before rendering and comparing deterministic SVG bytes. It does not validate a figure against a trusted summary alone.
+
+Run without `--check` to regenerate the SVG, or add `--preview /tmp/severity.png` to generate a local PNG for inspection. `--check` and `--preview` cannot be combined. The three new chart tests check exact selected report rows, labels/numeric values, a real portable check and independent corruption of the source report, contrast report and SVG. These are added to the existing suite; prior plots and measurements are retained.

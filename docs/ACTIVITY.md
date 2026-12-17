@@ -507,3 +507,10 @@ Setup clarification: [README commit](https://github.com/efanntyo/gymflex-server-
 - Read full recent Undici#6399/no comments plus pinned dispatcher/wrapper/contribution source. Reporter already supplies controls/diagnosis/planned fix; no distinct independently executed addition prepared. PR67 open/unmerged/no returned comments. New0, midday0/2, daily0/5so far, five remaining; recipient restrictions retained, no duplicate/quota filler/useful unsent draft or403 claim.
 - README now reflects implemented priority/error evaluations and historical test counts. Five showcases, existing gaps,19 December contract delivery/20 December consolidated review/schedules retained. No new metrics/traffic aggregation or LinkedIn publication.
 
+## 17 December 2026 — evening verified severity-contrast figure
+
+- Verified efanntyo/admin/push and profile fee89b2 with successful head CI; all 308 isolated baseline files matched remote Git blobs. Read current docs, midday/consolidated reviews and journal; earlier worktrees and studies preserved.
+- Added [three-capacity interval figure/check](../experiments/maintenance/ESTIMATE_SEVERITY_CONTRAST.md#verified-visualization): regenerate full 990-scenario source, historical controls and direct contrast before comparing SVG bytes. Three new methods cover exact data, portable CLI and source/report/SVG corruption; PNG preview visually inspected. [Review](reviews/2026-12-17-evening.md). Numeric reports, scheduler and earlier charts unchanged; synthetic/conditional/pointwise limits remain explicit.
+- Read full recent Undici #6395/one reply and pinned fetch negotiation source. Existing controls/caveats and older-thread pointer leave no distinct independently tested addition prepared. PR #67 open/unmerged/no returned comments. New 0, evening 0/1, final journal daily 0/5, shortfall 5. Recipient restrictions retained; no duplicate comment, useful unsent draft or 403 claim.
+- Five showcases, remaining quality gaps, 19 December contract delivery, 20 December consolidated review and schedules retained. No new engagement/traffic aggregation or LinkedIn publication.
+

@@ -1717,6 +1717,33 @@
         "jsonschema concise concrete preference"
       ],
       "outcome": "New 0; midday 0/2; daily 0/5 so far, five remaining. PR67 open/unmerged/no returned comments; fork unchanged. No posting attempt,403 claim,useful unsent draft or quota filler."
+    },
+    {
+      "date_wib": "2026-12-17",
+      "checked_at_wib": "2026-12-17T18:58:44+07:00",
+      "session": "evening",
+      "new_verified_comments": 0,
+      "evening_target": 1,
+      "daily_verified_comments": 0,
+      "daily_target": 5,
+      "candidates": [
+        {
+          "repository": "nodejs/undici",
+          "number": 6395,
+          "url": "https://github.com/nodejs/undici/issues/6395",
+          "thread_created_at": "2026-12-15T11:35:15Z",
+          "signal": "Recent backend/HTTP compatibility report with a15December reply; relevant engineering activity, not verified Trending or star growth.",
+          "decision": "Full report/all one reply read. Reporter supplies multi-version scheme/explicit-header controls and replacement-fetch caveats; reply points to older#959. Inspected reporter-pinned fetch source e2f8f0ddb4f33041a44e1b150f9f7da97f814a74, blob1177c077540a7960d520e19ecadf90383c8ad5f3, including Range/identity and existing-header guards. No independently executed TLS/Brotli case or distinct tested addition prepared; reported versions/results not claimed ours. No duplicate explanation or older-thread comment sent."
+        }
+      ],
+      "restrictions_honored": [
+        "CPython pause",
+        "pytest human review",
+        "pluggy human ownership",
+        "Pallets LLM participation boundary",
+        "jsonschema concise concrete preference"
+      ],
+      "outcome": "New 0; evening 0/1; final journal daily 0/5, shortfall 5. PR67 open/unmerged/no returned comments; fork untouched. No posting attempt,403 claim,useful unsent draft or quota filler."
     }
   ]
 }
