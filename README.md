@@ -28,6 +28,8 @@ Based in Tangerang, Indonesia (UTC+7). Open to scoped remote freelance collabora
 
 ![Synthetic multi-seed maintenance queue comparison](experiments/maintenance/batch_comparison.svg)
 
+The [replicated estimate-error study](experiments/maintenance/ESTIMATE_REPLICATIONS.md) now runs 990 scenarios at two error severities, averaging five noise replicates per workload before workload-level bootstrap intervals. Run `python3 experiments/maintenance/demo_estimate_replications.py` to verify the complete evidence and historical controls.
+
 Gymflex's [two-process revocation boundary walkthrough](https://github.com/efanntyo/gymflex-server-/blob/main/docs/REVOCATION_RESTART.md) now demonstrates that SQLite bookings persist while instance-local revocation resets on restart. This makes the current limitation directly testable.
 
 Open each project for its clone/setup instructions, a self-checking walkthrough and an engineering contribution map.
