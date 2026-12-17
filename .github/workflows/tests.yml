@@ -53,6 +53,11 @@ jobs:
           python experiments/maintenance/policy_comparison.py > /tmp/maintenance-policies.json
           diff -u experiments/maintenance/policy_comparison_results.json /tmp/maintenance-policies.json
 
+      - name: Verify direct paired severity contrast
+        run: |
+          python experiments/maintenance/demo_estimate_severity_contrast.py > /tmp/maintenance-severity-contrast.json
+          diff -u experiments/maintenance/estimate_severity_contrast_demo.json /tmp/maintenance-severity-contrast.json
+
   webhook-dispatch:
     runs-on: ubuntu-latest
     defaults:

@@ -29,7 +29,7 @@ Python 3.11+; standard library only. `sample_results.json` contains the actual s
 
 Model: 40 jobs with uniform arrival times during a 480-minute shift, uniform 10–40 minute service times, one shared first-come-first-served queue and identical technicians. Jobs are scheduled to completion even when service extends past shift end. Mean wait covers all admitted arrivals; utilization and completion counts are clipped to the shift. One job is not a full machine reliability model.
 
-These are illustrative assumptions, not measured factory performance or a staffing recommendation. No preventive maintenance, travel, skills, spares or repeat failures are modeled. The original seed-42 walkthrough remains unchanged; the separate multi-seed experiment below estimates simulation uncertainty. Priority and preventive/reactive policies remain planned.
+These are illustrative assumptions, not measured factory performance or a staffing recommendation. No preventive maintenance, travel, skills, spares or repeat failures are modeled. The original seed-42 walkthrough remains unchanged; the separate multi-seed experiment below estimates simulation uncertainty. Waiting-job priorities are evaluated below; preventive/reactive policies remain planned.
 
 ## Multi-seed experiment
 
@@ -69,7 +69,7 @@ Compare 20, 40 and 60 synthetic jobs with the same 30 seeds and three capacities
 python3 experiments/maintenance/sensitivity.py
 ```
 
-This adds 270 scenario results, seed-paired changes relative to 40 jobs, and 95% bootstrap intervals. For two technicians, mean wait rises from 36.7290 to 139.8013 minutes between 40 and 60 jobs; the paired increase is 103.0723 minutes [95.2238, 110.5761]. The original 40-job baseline is unchanged. [Quick verification, chart, full results and limitations](SENSITIVITY.md). The suite now has 55 maintenance tests; arrival-pattern and waiting-job policy evaluations are available below.
+This adds 270 scenario results, seed-paired changes relative to 40 jobs, and 95% bootstrap intervals. For two technicians, mean wait rises from 36.7290 to 139.8013 minutes between 40 and 60 jobs; the paired increase is 103.0723 minutes [95.2238, 110.5761]. The original 40-job baseline is unchanged. [Quick verification, chart, full results and limitations](SENSITIVITY.md). At that increment the suite had 55 maintenance tests; arrival-pattern and waiting-job policy evaluations are available below.
 
 To recompute and verify the complete evaluation with a compact result, run `python3 experiments/maintenance/demo_sensitivity.py` from the repository root (Windows: `py`). It checks all scenario traces and the independent 40-job baseline, then prints `checks_passed: true`, 270 scenarios and the two-technician results. It needs no external dependency or Unix command. [Expected output](sensitivity_demo_results.json).
 
@@ -95,13 +95,13 @@ To inspect the actual paired jobs behind these averages, run `python3 experiment
 
 ## See the policy trade-off on a timeline
 
-[Verified timeline and reproduction instructions](POLICY_TIMELINE.md) plot all 40 jobs for each policy at seed 0/two technicians, on one shared time scale. Highlighted job 16 waits longer even though the mean improves; after-shift work remains visible. The plot generator verifies the saved workload/trace hashes before rendering. The current maintenance suite has 59 tests when the optional pinned plotting dependency is installed; the core simulation remains dependency-free.
+[Verified timeline and reproduction instructions](POLICY_TIMELINE.md) plot all 40 jobs for each policy at seed 0/two technicians, on one shared time scale. Highlighted job 16 waits longer even though the mean improves; after-shift work remains visible. The plot generator verifies the saved workload/trace hashes before rendering. At that increment the maintenance suite had 59 tests when the optional pinned plotting dependency is installed; the core simulation remains dependency-free.
 
 ![Synthetic paired job timelines](policy_trace_comparison.svg)
 
 ## Test a waiting-age override
 
-Run `python experiments/maintenance/demo_aging.py` from the repository root for the [270-scenario aging evaluation](AGING.md). The new scheduler chooses the oldest waiting job once its age reaches 60 minutes at a technician dispatch; otherwise it chooses the shortest available repair. All 30 seeds use identical jobs across three capacities and three policies. The report exposes average/maximum/long-job wait changes against both existing controls, with paired bootstrap intervals. Earlier simulation reports remain unchanged. The current suite has 67 tests with optional plotting dependencies installed.
+Run `python experiments/maintenance/demo_aging.py` from the repository root for the [270-scenario aging evaluation](AGING.md). The new scheduler chooses the oldest waiting job once its age reaches 60 minutes at a technician dispatch; otherwise it chooses the shortest available repair. All 30 seeds use identical jobs across three capacities and three policies. The report exposes average/maximum/long-job wait changes against both existing controls, with paired bootstrap intervals. Earlier simulation reports remain unchanged. At that increment the suite had 67 tests with optional plotting dependencies installed.
 
 ## Aging-threshold sensitivity
 
@@ -111,4 +111,8 @@ The [verified threshold figure](THRESHOLDS.md#verified-visualization) presents t
 
 ## Supplied duration estimates
 
-[Run the hand-calculated estimate example](ESTIMATES.md): `python demo_estimates.py` here, or `python experiments/maintenance/demo_estimates.py` from the repository root. It separates estimated selection from actual service times and preserves the old default path. No multi-seed estimate-error model or operational forecast is claimed.
+[Run the hand-calculated estimate example](ESTIMATES.md): `python demo_estimates.py` here, or `python experiments/maintenance/demo_estimates.py` from the repository root. It separates estimated selection from actual service times and preserves the old default path. The [270-scenario error study](ESTIMATE_ERRORS.md) and [990-scenario replicated severity study](ESTIMATE_REPLICATIONS.md) extend this example; no operational forecast is claimed.
+
+## Direct severity differences
+
+[Compare ±50% with ±25% directly](ESTIMATE_SEVERITY_CONTRAST.md) using matched error draws within each of 30 workloads. Run `python3 experiments/maintenance/demo_estimate_severity_contrast.py` from the repository root to recompute all 990 source scenarios and the complete contrast report. For two technicians, all-arrival mean wait increases by 0.8801 minutes [0.6981, 1.0816], while the maximum-wait interval includes zero. These are conditional, pointwise synthetic intervals, not individual-job bounds. The current maintenance suite has 98 test methods with the optional plotting dependency installed.

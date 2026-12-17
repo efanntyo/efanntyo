@@ -1,0 +1,34 @@
+{
+  "checks_passed": true,
+  "synthetic": true,
+  "source_sha256": "79513f2c9c83ec0ca07985be2e04e2e57102f62828553dd0cd18b5d0fbf449b3",
+  "workload_count": 30,
+  "source_scenario_count": 990,
+  "two_technician_high_minus_low": {
+    "technicians": 2,
+    "workload_count": 30,
+    "metrics": {
+      "mean_wait_minutes_all_arrivals": {
+        "mean": 0.8801,
+        "bootstrap_percentile_95": [
+          0.6981,
+          1.0816
+        ]
+      },
+      "max_wait_minutes": {
+        "mean": 0.4312,
+        "bootstrap_percentile_95": [
+          -0.3351,
+          1.2256
+        ]
+      },
+      "long_job_mean_wait_minutes": {
+        "mean": -1.5653,
+        "bootstrap_percentile_95": [
+          -2.1519,
+          -1.0699
+        ]
+      }
+    }
+  }
+}
