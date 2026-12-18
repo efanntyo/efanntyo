@@ -528,3 +528,10 @@ Setup clarification: [README commit](https://github.com/efanntyo/gymflex-server-
 - Read full recent Ruff #32002/five replies and #31708/one reply. Existing formatting/quote cases and design discussion leave no distinct independently tested addition prepared. PR #67 open/unmerged/no returned comments. New 0; midday 0/2; daily 0/5 so far, five remaining. Recipient restrictions retained; no duplicate/quota filler/useful unsent draft or 403 claim.
 - Keep five delivered showcases, 19 December candidate delivery/own matrix and 20 December consolidated review. No new repository/schedule, engagement/traffic aggregation or LinkedIn publication.
 
+## 18 December 2026 — evening isolated database acceptance walkthrough
+
+- Verified efanntyo/admin/push and matching successful profile/Gymflex head CIs; all 319/51 isolated baseline files matched remote Git blobs. Current docs/midday review/journal read; morning repair and midday candidate evaluation retained.
+- Added Gymflex `demo:database-guard`: four actual CLI rejections with exact file/schema/row/version/lock preservation, plus separate empty-version-0 HTTP/startup positive control and owned cleanup. 42 tests/strict typecheck/eight walkthroughs pass; three new portable/isolation/copied-runtime failure controls prevent false success. [Review](reviews/2026-12-18-evening.md). Server/store/auth/schema/prior outputs unchanged; no migration or complete schema validator claim.
+- Read full Fastify #7348/two replies (including new HTTP/2 comparison) and #7349/two replies. Existing evidence/policy discussion leaves no distinct independently tested addition prepared. PR #67 open/unmerged/no returned comments. New 0; evening 0/1; final journal daily 0/5, shortfall 5. Recipient restrictions retained; no duplicate/quota filler/useful unsent draft or 403 claim.
+- Keep five delivered showcases, 19 December contract candidate delivery/own matrix and 20 December consolidated review. No new repository/schedule, engagement/traffic aggregation or LinkedIn publication.
+
