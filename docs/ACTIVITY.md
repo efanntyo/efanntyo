@@ -514,3 +514,10 @@ Setup clarification: [README commit](https://github.com/efanntyo/gymflex-server-
 - Read full recent Undici #6395/one reply and pinned fetch negotiation source. Existing controls/caveats and older-thread pointer leave no distinct independently tested addition prepared. PR #67 open/unmerged/no returned comments. New 0, evening 0/1, final journal daily 0/5, shortfall 5. Recipient restrictions retained; no duplicate comment, useful unsent draft or 403 claim.
 - Five showcases, remaining quality gaps, 19 December contract delivery, 20 December consolidated review and schedules retained. No new engagement/traffic aggregation or LinkedIn publication.
 
+## 18 December 2026 — morning negative SQLite marker preservation
+
+- Verified efanntyo/admin/push and fresh15-repository public audit; five runnable head CIs successful, nine planning plus separate contribution fork retained. [Audit](reviews/2026-12-18-audit.json) records static README/link/license/path checks and explicit content/history/traffic limits. Isolated profile312/Gymflex50 baseline files matched remote Git blobs; earlier worktrees retained.
+- Reproduced baseline Gymflex accepting a negative marker, adding demo tables and relabeling the file. Fixed initialization rejection before DDL/version writes.39 tests/strict typecheck/seven unchanged walkthroughs pass, including exact-byte/schema/row/version/lock preservation and actual CLI failure. [Review](reviews/2026-12-18-morning.md). Existing auth/schema1/report outputs unchanged; no complete schema validator or migration claim.
+- Read full Node#68303/two replies and#68050/no replies; existing proposals/reproductions leave no distinct independently verified addition prepared. Local Node24 lacks createModule; no upstream reproduction/fix claim. PR#67 open/unmerged/no returned comments. New0; morning0/2; daily0/5so far, five remaining. Recipient restrictions retained; no duplicate/quota filler/useful unsent draft or403 claim.
+- Keep five showcases,19 December contract delivery,20 December consolidated review and existing schedules. No new audience/traffic claim or LinkedIn publication.
+
