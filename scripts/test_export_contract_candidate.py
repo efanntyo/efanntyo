@@ -60,6 +60,26 @@ class ContractExportTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError,'regular tracked'):export(root,out)
                 self.assertFalse(out.exists())
 
+    def test_finite_evaluation_is_complete_or_absent_for_historical_sources(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)/'repo';self.fixture(root)
+            names=('finite_domain.py','finite-domain-output.json','test_finite_domain.py','FINITE_DOMAIN.md')
+            files,_=snapshot(root)
+            self.assertIn(b'python finite_domain.py',files['.github/workflows/tests.yml'])
+            self.assertIn(b'FINITE_DOMAIN.md',files['README.md'])
+            (root/PREFIX/'finite-domain-output.json').unlink();self.commit(root)
+            out=Path(tmp)/'out'
+            with self.assertRaisesRegex(ValueError,'incomplete finite-domain'):export(root,out)
+            self.assertFalse(out.exists())
+            for name in names:
+                (root/PREFIX/name).unlink(missing_ok=True)
+            readme=root/PREFIX/'README.md'
+            readme.write_text(readme.read_text().split('## 18 December finite-domain evaluation')[0])
+            self.commit(root);files,_=snapshot(root)
+            self.assertNotIn(b'finite_domain.py',files['.github/workflows/tests.yml'])
+            self.assertNotIn(b'FINITE_DOMAIN.md',files['README.md'])
+            manifest=export(root,out);verify_export(out,manifest)
+
     def test_bad_ref_and_incomplete_source_do_not_create_output(self):
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp)/'repo';self.fixture(root);out=Path(tmp)/'out'

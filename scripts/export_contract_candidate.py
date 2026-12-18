@@ -102,6 +102,13 @@ def snapshot(root, ref='HEAD'):
         raise ValueError('incomplete candidate')
     files['LICENSE']=git(root,'show',commit+':LICENSE')
     files['README.md']=README.encode();files['.github/workflows/tests.yml']=WORKFLOW.encode()
+    finite = {'finite_domain.py', 'finite-domain-output.json', 'test_finite_domain.py', 'FINITE_DOMAIN.md'}
+    if finite.intersection(files) and not finite.issubset(files):
+        raise ValueError('incomplete finite-domain evaluation')
+    if finite.issubset(files):
+        files['README.md'] = (README.replace('python demo_scope.py\n', 'python demo_scope.py\npython finite_domain.py\n').replace('Each self-checking demo runs the real CLIs in a temporary directory; failure exits nonzero.', 'The three earlier demos run real CLIs in temporary directories. The finite-domain command evaluates Python APIs and verifies saved evidence; all fail nonzero.')
+            + '\n[Finite-domain evaluation](FINITE_DOMAIN.md): 4,225 synthetic contract pairs and presence-only witnesses; not general compatibility proof.\n').encode()
+        files['.github/workflows/tests.yml'] = (WORKFLOW + '      - run: python finite_domain.py > actual-finite.json && diff -u finite-domain-output.json actual-finite.json\n').encode()
     manifest={'schema_version':1,'status':'export_candidate_not_delivered',
               'source_repository':'https://github.com/efanntyo/efanntyo','source_commit':commit,
               'source_prefix':PREFIX,'source_sha256':source_hashes,
@@ -133,7 +140,10 @@ def verify_export(directory, manifest):
                 if target and '://' not in target and not (directory/name).parent.joinpath(target).exists():
                     raise ValueError('missing documentation target: '+target)
     subprocess.run([sys.executable,'-m','unittest','discover','-s','.', '-v'],cwd=directory,check=True,timeout=60,stdout=sys.stderr,stderr=sys.stderr)
-    for demo,expected in [('demo.py','demo-output.json'),('demo_witnesses.py','witness-demo-output.json'),('demo_scope.py','scope-demo-output.json')]:
+    demos = [('demo.py','demo-output.json'),('demo_witnesses.py','witness-demo-output.json'),('demo_scope.py','scope-demo-output.json')]
+    if 'finite_domain.py' in manifest['files']:
+        demos.append(('finite_domain.py','finite-domain-output.json'))
+    for demo,expected in demos:
         run=subprocess.run([sys.executable,demo],cwd=directory,check=True,capture_output=True,timeout=40)
         if run.stdout!=(directory/expected).read_bytes():
             raise ValueError('demo snapshot mismatch: '+demo)

@@ -64,7 +64,7 @@ The [verified estimate-error chart](experiments/maintenance/ESTIMATE_ERRORS.md#v
 
 The earlier [profile incubator](experiments/webhook-failure/README.md) is retained as a historical source snapshot. Future webhook implementation work belongs in the standalone repository. The [export verifier](docs/delivery/WEBHOOK_EXPORT.md) preserves reproducibility; it does not replace remote delivery checks.
 
-The next weekly candidate, [API Contract Change Lab](experiments/api-contract-change/README.md), now has a Python CLI, self-checking directional-change fixtures and field-presence witness explanations and strict report-type verification inside this profile. It targets 19 December; it is not a sixth delivered repository or a full OpenAPI compatibility checker.
+The next weekly candidate, [API Contract Change Lab](experiments/api-contract-change/README.md), now has a Python CLI, self-checking directional-change fixtures and field-presence witness explanations and strict report-type verification inside this profile. Its [finite-domain evaluation](experiments/api-contract-change/FINITE_DOMAIN.md) checks 4,225 synthetic contract pairs against enumerated field-presence semantics. It targets 19 December; it is not a sixth delivered repository or a full OpenAPI compatibility checker.
 
 These are new portfolio demonstrations using synthetic data. [Full repository index](docs/PROJECTS.md) · [Development roadmap](docs/ROADMAP.md) · [Source and contribution policy](CONTRIBUTING.md) · [Community contributions](docs/COMMUNITY.md)
 
@@ -94,4 +94,4 @@ My [Freelancer profile](https://www.freelancer.com/u/efanntyo) shows a 4.9/5 rat
 - [Freelancer](https://www.freelancer.com/u/efanntyo)
 - Email: efantyo@gmail.com
 
-The [pinned contract-lab export rehearsal](docs/delivery/CONTRACT_EXPORT.md) builds and verifies a standalone candidate with preserved source/license, manifest hashes and three demos; standalone publication remains pending.
+The [pinned contract-lab export rehearsal](docs/delivery/CONTRACT_EXPORT.md) builds and verifies a standalone candidate with preserved source/license, manifest hashes and four self-checking commands; standalone publication remains pending.

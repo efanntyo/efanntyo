@@ -521,3 +521,10 @@ Setup clarification: [README commit](https://github.com/efanntyo/gymflex-server-
 - Read full Node#68303/two replies and#68050/no replies; existing proposals/reproductions leave no distinct independently verified addition prepared. Local Node24 lacks createModule; no upstream reproduction/fix claim. PR#67 open/unmerged/no returned comments. New0; morning0/2; daily0/5so far, five remaining. Recipient restrictions retained; no duplicate/quota filler/useful unsent draft or403 claim.
 - Keep five showcases,19 December contract delivery,20 December consolidated review and existing schedules. No new audience/traffic claim or LinkedIn publication.
 
+## 18 December 2026 — midday finite-domain contract evaluation
+
+- Verified efanntyo/admin/push and profile d78ecd6 with successful head CI; all 314 isolated baseline files matched remote Git blobs. Read current docs/morning review/journal; earlier worktrees and Gymflex repair retained.
+- Added [same-author finite-domain semantic evaluation](../experiments/api-contract-change/FINITE_DOMAIN.md): 4,225 synthetic pairs and 6,208 breaking witnesses, independently enumerated payload-presence semantics with mutant controls. Candidate 20→23 methods; seven exporter methods verify current/partial/historical sources. Isolated export: 27 files/four commands. [Review](reviews/2026-12-18-midday.md). Checker/verifier/old demos unchanged; no general compatibility or standalone-delivery claim.
+- Read full recent Ruff #32002/five replies and #31708/one reply. Existing formatting/quote cases and design discussion leave no distinct independently tested addition prepared. PR #67 open/unmerged/no returned comments. New 0; midday 0/2; daily 0/5 so far, five remaining. Recipient restrictions retained; no duplicate/quota filler/useful unsent draft or 403 claim.
+- Keep five delivered showcases, 19 December candidate delivery/own matrix and 20 December consolidated review. No new repository/schedule, engagement/traffic aggregation or LinkedIn publication.
+

@@ -121,6 +121,11 @@ jobs:
           python experiments/api-contract-change/demo_scope.py > /tmp/contract-scope-demo.json
           diff -u experiments/api-contract-change/scope-demo-output.json /tmp/contract-scope-demo.json
 
+      - name: Verify finite-domain policy evaluation
+        run: |
+          python experiments/api-contract-change/finite_domain.py > /tmp/contract-finite.json
+          diff -u experiments/api-contract-change/finite-domain-output.json /tmp/contract-finite.json
+
   contract-export:
     runs-on: ubuntu-latest
     steps:

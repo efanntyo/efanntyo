@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "checks_passed": true,
+  "protocol": {
+    "fields": [
+      "a",
+      "b",
+      "c"
+    ],
+    "payload_field_sets": 8,
+    "contracts_per_side": 65,
+    "method": "POST",
+    "path": "/probe",
+    "policy": "flat presence only; additional response fields allowed"
+  },
+  "cases_checked": 4225,
+  "gate_counts": {
+    "modeled_breaking": 3431,
+    "no_modeled_breaking": 794
+  },
+  "finding_counts": {
+    "operation_added": 64,
+    "operation_removed": 64,
+    "request_requirement_added": 3072,
+    "request_requirement_removed": 3072,
+    "response_guarantee_added": 3072,
+    "response_guarantee_removed": 3072
+  },
+  "witnesses_checked": 6208,
+  "ordered_case_evidence_sha256": "9883b07e8f97951f5467972a3b810cf1465c9fce7fac70b4ba196423bdddfb9d",
+  "limit": "Exhaustive only in this three-field single-operation presence universe; no OpenAPI, value/type, runtime or release-approval guarantee."
+}

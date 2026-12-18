@@ -56,3 +56,7 @@ Concrete witness payloads and executable consumer/scope negative controls are no
 ## 17 December verification repair
 
 The [strict report-type regression](WITNESSES.md#strict-classification-report-types--17-december-repair) closes Python boolean/integer/float coercion in the logical verifier. The candidate now has 20 test methods; its three previous demo outputs remain identical. Export a post-fix source commit for delivery.
+
+## 18 December finite-domain evaluation
+
+[Run the enumerated policy check](FINITE_DOMAIN.md): `python experiments/api-contract-change/finite_domain.py` recomputes 4,225 old/new contract pairs and verifies 6,208 presence-only breaking witnesses against independently enumerated accepted payloads. Three added methods bring the candidate to 23; earlier checker/verifier/demo bytes remain unchanged. Deliberately wrong classifications/witnesses and corrupted saved evidence are rejected. This is exhaustive only for the documented three-field, fixed-operation universe; it is not full API compatibility proof. The export rehearsal now includes this fourth self-checking command before standalone delivery.

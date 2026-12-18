@@ -20,6 +20,7 @@ cd /tmp/contract-candidate
 python demo.py
 python demo_witnesses.py
 python demo_scope.py
+python finite_domain.py
 python -m unittest discover -s . -v
 ```
 
@@ -30,3 +31,9 @@ EXPORT_MANIFEST.json records source commit, original candidate SHA-256 values, g
 Six exporter tests cover pinned-old-ref/dirty/untracked isolation, source/license/hash preservation, existing destination retention, tracked symlink/collision/incomplete/bad-ref rejection, corrupted hashes/missing documentation targets before execution, and real portable CLI verification/reuse failure.
 
 This is original Efanntyo MIT work and synthetic data, not an adapted upstream codebase or historical client delivery. The lab retains its strict normalized required-field format and open-consumer assumptions; full OpenAPI/types/enums/auth/closed-object/runtime compatibility remain unsupported. Zero findings is not release approval. No repository was created; five delivered showcases remain. Before 19 December delivery inspect the final exact export, publish the standalone repository once, verify its own default-branch matrix and all demos, then update counts. Existing daily showcase maintenance and the 17 December review continue.
+
+## 18 December evaluation extension
+
+Current-source exports include the [finite-domain evaluator](../../experiments/api-contract-change/FINITE_DOMAIN.md), saved evidence, tests and protocol: **27 files, 23 candidate methods and four self-checking commands**. The generator adds its quickstart/CI invocation only when the complete four-file evaluation is present; incomplete evaluation sources fail before an output directory is created. Historical refs with none of those files retain the earlier three-command export. This distinction preserves the earlier 23-file/20-method evidence rather than rewriting it as a current result.
+
+Seven exporter test methods now cover the original isolation/preservation controls plus complete/partial/historical evaluation sources. The local rehearsal uses a temporary Git snapshot of the remote-verified baseline plus this increment; remote CI must still verify the published commit. A generated Python 3.11–3.13 workflow remains configuration until the standalone repository's matrix actually runs. Repository/showcase counts and the 19 December delivery target are unchanged.
