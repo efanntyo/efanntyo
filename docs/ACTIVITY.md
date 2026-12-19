@@ -535,3 +535,10 @@ Setup clarification: [README commit](https://github.com/efanntyo/gymflex-server-
 - Read full Fastify #7348/two replies (including new HTTP/2 comparison) and #7349/two replies. Existing evidence/policy discussion leaves no distinct independently tested addition prepared. PR #67 open/unmerged/no returned comments. New 0; evening 0/1; final journal daily 0/5, shortfall 5. Recipient restrictions retained; no duplicate/quota filler/useful unsent draft or 403 claim.
 - Keep five delivered showcases, 19 December contract candidate delivery/own matrix and 20 December consolidated review. No new repository/schedule, engagement/traffic aggregation or LinkedIn publication.
 
+## 19 December 2026 — morning LMS request-target error repair
+
+- Verified efanntyo/admin/push and fresh 15-repository public audit: five runnable head CIs successful, nine planning plus separate contribution fork retained. [Audit](reviews/2026-12-19-audit.json) records static README/link/license/path checks and explicit secret-content/history/traffic limits. Profile320/LMS38 isolated baseline files matched remote Git blobs; earlier worktrees retained.
+- Reproduced malformed absolute-form HTTP targets closing without a response and raising worker errors. Added narrow parser-error 400 JSON handling before routing/search, with raw-socket negative/positive/continued-health controls.31 tests/four unchanged full demo outputs pass; ranking/evaluator/corpus/labels/vendor unchanged. [Review](reviews/2026-12-19-morning.md). No complete URL validator, ranking improvement or Laravel/production-service claim.
+- Read full HTTPX #3941/one reply; existing six-anchor patch/PR pointer and no-duplication request leave no distinct independently tested addition prepared. PR #67 open/unmerged/no returned comments. New0; morning0/2; daily0/5 so far, five remaining. Recipient restrictions retained; no duplicate/quota filler/useful unsent draft or403 claim.
+- Keep today's separate contract delivery/own matrix track and20 December consolidated review; no duplicate repository, new schedule, audience/traffic aggregation or LinkedIn publication.
+

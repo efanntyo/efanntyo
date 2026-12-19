@@ -1,10 +1,10 @@
 # Repository index
 
-Inventory updated: 18 December 2026; see the dated review for commit-specific checks. Status describes published contents, not historical client delivery.
+Inventory updated: 19 December 2026; see the dated review for commit-specific checks. Status describes published contents, not historical client delivery.
 
 | Repository | Current status |
 | --- | --- |
-| [LMS-laravel-](https://github.com/efanntyo/LMS-laravel-) | Offline retrieval + local HTTP success/error walkthrough, 29 tests, detached corpus/view/result snapshots, early malformed-dataset rejection and 16-case synthetic recall/precision/MRR/abstention evaluation, plus a real-CLI full-snapshot walkthrough and explicit cutoff denominators |
+| [LMS-laravel-](https://github.com/efanntyo/LMS-laravel-) | Offline retrieval + local HTTP success/error walkthrough, 31 tests including malformed-target JSON rejection, detached corpus/view/result snapshots, early malformed-dataset rejection and 16-case synthetic recall/precision/MRR/abstention evaluation, plus a real-CLI full-snapshot walkthrough and explicit cutoff denominators |
 | [gymflex-server-](https://github.com/efanntyo/gymflex-server-) | Strict TypeScript + SQLite + optional member-token auth/expiry; post-body expiry recheck, database setup guard including negative-marker rejection, 42 runtime tests and eight walkthroughs, including isolated database acceptance/preservation, trusted in-process revocation, a two-process reset/retained-booking check and three-process manual provisioning |
 | [python-data-quality-lab](https://github.com/efanntyo/python-data-quality-lab) | Runnable Python CSV validation CLI; inventory/maintenance schemas, clean/reject reports, 52 tests, explicit numeric/date cross-field rules, nine isolated scaling measurements with a saved-evidence verifier, three reproducible demos and passing Python 3.11–3.13 CI |
 | [webhook-failure-lab](https://github.com/efanntyo/webhook-failure-lab) | Delivered 12 December: strict TypeScript, memory/SQLite replay receipts, loopback HTTP, bounded opt-in retries, read-only planning/export, 85 runtime tests and nine walkthroughs; interrupted recovery remains pending |
