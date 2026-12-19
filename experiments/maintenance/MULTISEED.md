@@ -40,3 +40,7 @@ Next compare reactive/preventive or priority policies with explicit assumptions 
 The separate [2 December job-count evaluation](SENSITIVITY.md) now adds 20/40/60-job sensitivity and four sensitivity tests. The portable verification walkthrough adds four further checks (18 total). This original 40-job batch and its published snapshots remain unchanged; arrival/service-distribution and policy changes are still future work.
 
 The separate [4 December repair-duration evaluation](SERVICE_VARIABILITY.md) now compares uniform, constant and two-point service while preserving this original experiment. The full maintenance suite has 26 tests; arrival-process and policy comparisons remain future work.
+
+## Shared statistical helper repair — 19 December 2026
+
+The [finite statistics boundary](STATISTICS_BOUNDARY.md) now extends validation to percentile/bootstrap observations and probabilities. Three regression methods reproduce prior acceptance of non-finite/boolean data and overflowing opposite-sign interpolation. Weighted interpolation is used only across zero; ordinary finite-input reports remain unchanged. This corrects the reusable helper, not the published synthetic workload generation or interval interpretation. Earlier test counts above are historical.

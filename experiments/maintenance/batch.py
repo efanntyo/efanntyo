@@ -4,23 +4,32 @@ import json
 import math
 import random
 from statistics import mean
-from simulate import events, simulate
+from simulate import events, simulate, finite_number
 
 
 def percentile(values, probability):
     """Linear interpolation at (n - 1) * probability, including both endpoints."""
+    values = list(values)
+    if (not values or any(not finite_number(v) for v in values)
+            or not finite_number(probability) or not 0 <= probability <= 1):
+        raise ValueError('finite numeric observations and probability in [0, 1] required')
     ordered = sorted(values)
-    if not ordered or not 0 <= probability <= 1:
-        raise ValueError('nonempty values and probability in [0, 1] required')
     position = (len(ordered) - 1) * probability
     lower = math.floor(position)
     upper = math.ceil(position)
-    return ordered[lower] + (ordered[upper] - ordered[lower]) * (position - lower)
+    fraction = position - lower
+    a, b = ordered[lower], ordered[upper]
+    if a < 0 < b:
+        # Subtracting opposite finite extremes can overflow; weighted terms cannot.
+        return a * (1 - fraction) + b * fraction
+    return a + (b - a) * fraction
 
 
 def bootstrap_mean(values, resamples=2000, seed=20261130):
     if len(values) < 2 or type(resamples) is not int or resamples < 100:
         raise ValueError('at least two observations and 100 bootstrap resamples required')
+    if any(not finite_number(v) for v in values):
+        raise ValueError('finite plain integer/float observations required')
     rng = random.Random(seed)
     draws = [mean(rng.choices(values, k=len(values))) for _ in range(resamples)]
     return {'mean': round(mean(values), 4),

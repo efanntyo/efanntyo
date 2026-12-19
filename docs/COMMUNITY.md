@@ -105,3 +105,7 @@ Evening 1/1; final daily **2/5, shortfall 3**. Future replies should use concret
 ## Pallets participation boundary — checked 13 December 2026
 
 The current [Pallets LLM/AI policy](https://palletsprojects.com/contributing/llm-ai) applies to all community interactions and tells new contributors not to use LLM tools for contributions. Flask6190 was closed with a direct link to this policy. Do not post unattended generated comments/PRs or switch channels to bypass it; no account-specific warning to efanntyo is claimed.
+
+## SciPy participation boundary — checked 19 December 2026
+
+The [official AI policy](https://scipy.github.io/devdocs/dev/conduct/ai_policy.html), linked by current CONTRIBUTING.rst, requires human developer communication (except translation/grammar assistance) and human checking/submission of generated-code PRs. Do not send autonomous generated comments or PRs there or bypass the boundary through another channel. This is recipient policy, not an account-specific efanntyo warning. The midday journal records the recent threads reviewed without posting.

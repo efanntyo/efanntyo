@@ -1,4 +1,6 @@
 import unittest
+import math
+import json
 from unittest.mock import patch
 from batch import bootstrap_mean, percentile, run_batch
 
@@ -8,6 +10,32 @@ class BatchTests(unittest.TestCase):
         self.assertEqual(percentile([30, 0, 10, 20], .25), 7.5)
         self.assertEqual(percentile([30, 0], 0), 0)
         self.assertEqual(percentile([30, 0], 1), 30)
+
+    def test_statistics_reject_nonfinite_boolean_and_nonnumeric_observations(self):
+        for bad in (float('nan'), float('inf'), -float('inf'), True, False,
+                    '1', None, 10**1000):
+            for function in (lambda xs: percentile(xs, .5),
+                             lambda xs: bootstrap_mean(xs, 100)):
+                with self.subTest(value=repr(bad), function=function), self.assertRaises(ValueError):
+                    function([1, bad])
+
+    def test_percentile_probability_requires_finite_plain_number_in_range(self):
+        for probability in (True, False, '0.5', None, float('nan'),
+                            float('inf'), -.1, 1.1, 10**1000):
+            with self.subTest(probability=repr(probability)), self.assertRaises(ValueError):
+                percentile([0, 10], probability)
+
+    def test_opposite_extreme_finite_values_interpolate_without_overflow(self):
+        values = [-1e308, 1e308]
+        for probability, expected in ((0, -1e308), (.25, -5e307),
+                                      (.5, 0), (.75, 5e307), (1, 1e308)):
+            with self.subTest(probability=probability):
+                self.assertEqual(percentile(values, probability), expected)
+        report = bootstrap_mean(values, 100)
+        self.assertEqual(report['mean'], 0)
+        self.assertTrue(all(math.isfinite(x) for x in report['bootstrap_percentile_95']))
+        json.dumps(report, allow_nan=False)
+        self.assertEqual(values, [-1e308, 1e308])
 
     def test_constant_data_has_zero_width_interval(self):
         self.assertEqual(bootstrap_mean([4, 4, 4], 100),

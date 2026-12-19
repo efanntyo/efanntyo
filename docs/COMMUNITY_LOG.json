@@ -540,6 +540,15 @@
       "checked_at_wib": "2026-12-13T13:08:15+07:00",
       "reason": "Official current policy covers all interactions and tells new contributors not to use LLM tools. Flask6190 was closed with a policy link. This is recipient policy, not an account-specific efanntyo warning.",
       "resume_condition": "Do not submit unattended generated contributions or bypass channels. Any future human participation must comply with the actual current recipient policy; do not invent personal authorship or review."
+    },
+    {
+      "repository": "scipy/scipy",
+      "scope": "Autonomous generated developer communication and contribution PRs",
+      "status": "human_communication_and_review_required_repository_policy",
+      "source_url": "https://scipy.github.io/devdocs/dev/conduct/ai_policy.html",
+      "checked_at_wib": "2026-12-19T13:02:22+07:00",
+      "reason": "Official Communication section disallows AI speaking for contributors except translation/grammar; AI Agents section requires human checking and submission of generated-code PRs. This is recipient policy, not an efanntyo account warning.",
+      "resume_condition": "Do not send unattended generated comments or autonomous PRs. Human participation must satisfy current recipient policy; do not invent human review or move channels to bypass it."
     }
   ],
   "daily_outcomes": [
@@ -1877,6 +1886,47 @@
         "Avoid duplicating the patch already reported on HTTPX3941"
       ],
       "outcome": "New0; morning0/2; daily0/5 so far, five remaining. PR67 open/unmerged/no returned comments; fork untouched. No posting attempt,403 claim,useful unsent draft or quota filler."
+    },
+    {
+      "date_wib": "2026-12-19",
+      "checked_at_wib": "2026-12-19T13:02:22+07:00",
+      "session": "midday",
+      "new_verified_comments": 0,
+      "midday_target": 2,
+      "daily_verified_comments": 0,
+      "daily_target": 5,
+      "candidates": [
+        {
+          "repository": "scipy/scipy",
+          "number": 27186,
+          "url": "https://github.com/scipy/scipy/issues/27186",
+          "thread_created_at": "2026-12-14T11:44:25Z",
+          "signal": "Recent Sobol/bootstrap regression and 14 December reply, directly relevant to simulation/testing; not verified Trending or star growth.",
+          "decision": "Full report/one reply read; contributor already investigating caching/RNG. Inspected current _sensitivity_analysis.py bootstrap_result reuse and CONTRIBUTING AI-policy pointer; official policy disallows generated developer communication/autonomous PRs. No upstream reproduction or comment submitted; installed SciPy1.17 capability is not proof of main behavior."
+        },
+        {
+          "repository": "scipy/scipy",
+          "number": 27195,
+          "url": "https://github.com/scipy/scipy/issues/27195",
+          "thread_created_at": "2026-12-14T19:04:44Z",
+          "signal": "Recent array/callback RFC with three replies through15December; testing/backend-type relevance, not verified Trending/star growth.",
+          "decision": "Full report/three comments read; callback precision/backend/shape trade-offs already discussed. Same official communication boundary; no automated reply or policy workaround."
+        },
+        {
+          "repository": "nodejs/undici",
+          "number": 6409,
+          "url": "https://github.com/nodejs/undici/issues/6409",
+          "thread_created_at": "2026-12-19T03:00:39Z",
+          "signal": "Same-day WebSocket decompression/close report with standalone reproduction; current backend/testing activity, not verified Trending/star growth.",
+          "decision": "Full report/all comments(none) read. Reporter already gives compressed/uncompressed/delayed-FIN controls and asynchronous inflate diagnosis. Read CONTRIBUTING and receiver.js at9d483e88cdae2e02afe1a963aab2e66ddbc18c68 (blobbb368a118b045371d14a067077c17f92c3adfb3a). No independently executed modern-Undici replay, deterministic callback control or distinct tested addition prepared; author results not claimed ours. No duplicate diagnosis/generic advice posted."
+        }
+      ],
+      "restrictions_honored": [
+        "Existing CPython/pytest/pluggy/Pallets boundaries",
+        "SciPy human-to-human communication and agent contribution policy",
+        "jsonschema concise concrete preference"
+      ],
+      "outcome": "New0; midday0/2; daily0/5 so far, five remaining. PR67 freshly open/unmerged/no returned comments; fork untouched. No posting attempt,403 claim,useful unsent draft or quota filler."
     }
   ]
 }
