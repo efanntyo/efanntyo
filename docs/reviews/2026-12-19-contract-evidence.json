@@ -1,0 +1,61 @@
+{
+  "date_wib": "2026-12-19",
+  "source_commit": "fd20a1035bb25bba76518b4d4e2006f751be9847",
+  "delivery_commit": "3c1c31bdc6c67b71aae8de1380807200dbc7c6d4",
+  "showcases": {
+    "efanntyo": [
+      {
+        "head_sha": "fd20a1035bb25bba76518b4d4e2006f751be9847",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/efanntyo/efanntyo/actions/runs/50422990323"
+      }
+    ],
+    "gymflex-server-": [
+      {
+        "head_sha": "f98d40190d06e7389629ef8153d00274f361f219",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/efanntyo/gymflex-server-/actions/runs/50292176792"
+      }
+    ],
+    "LMS-laravel-": [
+      {
+        "head_sha": "4c99618bd2b0c3907af80222f461955966cb8998",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/efanntyo/LMS-laravel-/actions/runs/50422677547"
+      }
+    ],
+    "python-data-quality-lab": [
+      {
+        "head_sha": "dff0dcaadbe88662ae9d419b18d48bab60412a1f",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/efanntyo/python-data-quality-lab/actions/runs/47647424351"
+      }
+    ],
+    "webhook-failure-lab": [
+      {
+        "head_sha": "baa920eeaf8a6a4dc2db5305c7e21aa6fbfc57ed",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/efanntyo/webhook-failure-lab/actions/runs/48911026996"
+      }
+    ],
+    "api-contract-change-lab": [
+      {
+        "head_sha": "3c1c31bdc6c67b71aae8de1380807200dbc7c6d4",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/efanntyo/api-contract-change-lab/actions/runs/50436287672"
+      }
+    ]
+  },
+  "next_candidate_source": {
+    "tag": "5.1.0",
+    "published_at": "2026-11-06T09:58:19Z",
+    "url": "https://github.com/opencv/opencv/releases/tag/5.1.0",
+    "body": "OpenCV 5.1.0 has been released.\r\n\r\n:hammer_and_wrench: Change log is [here](https://github.com/opencv/opencv/wiki/OpenCV-Change-Logs#version510)."
+  }
+}

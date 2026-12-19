@@ -24,6 +24,7 @@ Based in Tangerang, Indonesia (UTC+7). Open to scoped remote freelance collabora
 | [LMS Retrieval Lab](https://github.com/efanntyo/LMS-laravel-) | BM25 evidence/citations with detached corpus snapshots, local HTTP adapter and labeled evaluation | `python demo.py` |
 | [Python Data Quality Lab](https://github.com/efanntyo/python-data-quality-lab) | Schema-driven CSV checks, complete duplicate rejection, deterministic quality reports | `python3 demo.py` |
 | [Webhook Failure Lab](https://github.com/efanntyo/webhook-failure-lab) | TypeScript partial-failure/replay lab, local SQLite receipts, bounded retries and read-only plans | `node demo-http.mjs` |
+| [API Contract Change Lab](https://github.com/efanntyo/api-contract-change-lab) | Python directional field-presence checks, concrete witnesses and finite-domain evaluation | `python demo.py` |
 | [Maintenance Queue Simulation](https://github.com/efanntyo/efanntyo/tree/main/experiments/maintenance) | 30-seed queue, workload/repair/arrival-pattern sensitivity and bootstrap intervals | `python3 experiments/maintenance/demo.py` |
 
 ![Synthetic multi-seed maintenance queue comparison](experiments/maintenance/batch_comparison.svg)
@@ -64,7 +65,7 @@ The [verified estimate-error chart](experiments/maintenance/ESTIMATE_ERRORS.md#v
 
 The earlier [profile incubator](experiments/webhook-failure/README.md) is retained as a historical source snapshot. Future webhook implementation work belongs in the standalone repository. The [export verifier](docs/delivery/WEBHOOK_EXPORT.md) preserves reproducibility; it does not replace remote delivery checks.
 
-The next weekly candidate, [API Contract Change Lab](experiments/api-contract-change/README.md), now has a Python CLI, self-checking directional-change fixtures and field-presence witness explanations and strict report-type verification inside this profile. Its [finite-domain evaluation](experiments/api-contract-change/FINITE_DOMAIN.md) checks 4,225 synthetic contract pairs against enumerated field-presence semantics. It targets 19 December; it is not a sixth delivered repository or a full OpenAPI compatibility checker.
+[API Contract Change Lab](https://github.com/efanntyo/api-contract-change-lab) was delivered on **19 December 2026** with 23 tests, four self-checking commands and successful Python 3.11–3.13 CI. The [delivery review](docs/reviews/2026-12-19-contract-delivery.md) records source provenance, all 29 verified files and limits. Its normalized field-presence format is not full OpenAPI compatibility checking. The profile incubator remains a historical source snapshot; further implementation belongs in the standalone repo.
 
 These are new portfolio demonstrations using synthetic data. [Full repository index](docs/PROJECTS.md) · [Development roadmap](docs/ROADMAP.md) · [Source and contribution policy](CONTRIBUTING.md) · [Community contributions](docs/COMMUNITY.md)
 
@@ -94,4 +95,4 @@ My [Freelancer profile](https://www.freelancer.com/u/efanntyo) shows a 4.9/5 rat
 - [Freelancer](https://www.freelancer.com/u/efanntyo)
 - Email: efantyo@gmail.com
 
-The [pinned contract-lab export rehearsal](docs/delivery/CONTRACT_EXPORT.md) builds and verifies a standalone candidate with preserved source/license, manifest hashes and four self-checking commands; standalone publication remains pending.
+The [pinned contract-lab exporter](docs/delivery/CONTRACT_EXPORT.md) preserves reproducible historical source extraction. Standalone publication and its own matrix are now verified in the delivery review.
