@@ -1,0 +1,52 @@
+{
+  "synthetic": true,
+  "checks_passed": true,
+  "rejected_cases": [
+    "percentile:nan",
+    "bootstrap:nan",
+    "percentile:positive_infinity",
+    "bootstrap:positive_infinity",
+    "percentile:negative_infinity",
+    "bootstrap:negative_infinity",
+    "percentile:boolean",
+    "bootstrap:boolean",
+    "percentile:string",
+    "bootstrap:string",
+    "percentile:null",
+    "bootstrap:null",
+    "percentile:oversized_integer",
+    "bootstrap:oversized_integer",
+    "probability:boolean",
+    "probability:nan",
+    "probability:above_one",
+    "probability:below_zero"
+  ],
+  "rejected_case_count": 18,
+  "extreme_quartiles": [
+    -1e+308,
+    -5e+307,
+    0.0,
+    5e+307,
+    1e+308
+  ],
+  "extreme_bootstrap": {
+    "mean": 0.0,
+    "bootstrap_percentile_95": [
+      -1e+308,
+      1e+308
+    ]
+  },
+  "constant_control": {
+    "mean": 4,
+    "bootstrap_percentile_95": [
+      4.0,
+      4.0
+    ]
+  },
+  "historical_control": {
+    "workload_seeds": 30,
+    "scenarios": 90,
+    "complete_report_preserved": true
+  },
+  "limit": "Arithmetic boundary controls, not plausible repair times or calibrated interval coverage."
+}

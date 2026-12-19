@@ -10,6 +10,18 @@ Python 3.11+, no packages. From the repository root:
 python -m unittest discover -s experiments/maintenance -p test_batch.py -v
 ```
 
+For a compact self-checking walkthrough from any working directory:
+
+```sh
+python experiments/maintenance/demo_statistics.py
+```
+
+Use an absolute script path when outside the clone. Python 3.11+ is sufficient; no package installation, API key or network service. [Complete actual output](statistics_demo_results.json) contains the names of all **18 rejected cases**, five extreme quartiles, a finite bootstrap interval, a constant-sample control and verification of the **complete historical 30-seed/90-scenario batch report**. It compares typed JSON so boolean/integer substitutions do not pass as equal. The existing report is read from the script's directory; the caller's directory and saved report are never rewritten.
+
+Success prints JSON with `checks_passed: true`. A rejected valid control, accepted invalid input, overflowing result, missing/corrupted historical evidence or unexpected type error exits nonzero with stderr and **no success stdout**. CLI errors do not get converted into a partial success report. CI compares the entire demo stdout against its saved output.
+
+Three real-process methods verify a temporary caller directory with a retained sentinel, complete stdout/empty stderr, corrupt and type-coerced historical reports, and two copied-helper regressions (accept NaN; restore overflowing interpolation). Negative controls run isolated copies and preserve corrupted evidence rather than repairing it. These are new walkthrough controls; midday helper/runtime behavior is unchanged.
+
 Eight methods check interpolation/endpoints, constant samples, paired workload inference, deterministic capacity/order behavior, invalid settings, rejected observation/probability types and finite extreme interpolation. The three added methods fail on the pre-fix source (15 failed subtests/eight errors); they pass on the corrected helper.
 
 For the complete maintenance suite, including optional plotting controls when Matplotlib is installed:

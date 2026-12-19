@@ -12,6 +12,10 @@ jobs:
           python-version: "3.12"
       - run: python -m unittest discover -s experiments/maintenance -v
       - run: python experiments/maintenance/demo.py
+      - name: Verify finite-statistics walkthrough and historical batch control
+        run: |
+          python experiments/maintenance/demo_statistics.py > /tmp/maintenance-statistics.json
+          diff -u experiments/maintenance/statistics_demo_results.json /tmp/maintenance-statistics.json
       - run: python experiments/maintenance/demo_sensitivity.py
       - run: python experiments/maintenance/demo_service_variability.py
       - run: python experiments/maintenance/demo_arrivals.py

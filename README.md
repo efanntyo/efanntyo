@@ -35,6 +35,8 @@ Gymflex's [two-process revocation boundary walkthrough](https://github.com/efann
 
 Open each project for its clone/setup instructions, a self-checking walkthrough and an engineering contribution map.
 
+Maintenance's [finite-statistics walkthrough](experiments/maintenance/STATISTICS_BOUNDARY.md) now checks 18 rejected cases, finite arithmetic controls and the full historical 90-scenario report. Run `python3 experiments/maintenance/demo_statistics.py`; corrupted evidence or regressed helper behavior fails without success output.
+
 The maintenance lab also includes a [270-scenario workload evaluation](experiments/maintenance/SENSITIVITY.md) with a chart and a one-command verification walkthrough: `python3 experiments/maintenance/demo_sensitivity.py`.
 
 A separate [repair-duration evaluation](experiments/maintenance/SERVICE_VARIABILITY.md) compares three equal-mean service models using paired workloads, realized repair totals and uncertainty intervals. Verify it with `python3 experiments/maintenance/demo_service_variability.py`.
