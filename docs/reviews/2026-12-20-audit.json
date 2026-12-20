@@ -1,0 +1,396 @@
+{
+  "date_wib": "2026-12-20",
+  "scope": "16 public repositories; private excluded; read-only static audit and actual current-head push CI",
+  "limits": "No fresh installs/tests for unchanged repos; README local targets only, external/anchor targets not validated; narrow credential patterns and names only, no complete secret/history/binary audit. Planning/fork absent runs are not CI failure. No traffic/adoption/follower remeasurement.",
+  "repositories": [
+    {
+      "repository": "efanntyo/LMS-laravel-",
+      "head": "4c99618bd2b0c3907af80222f461955966cb8998",
+      "description": "LMS Retrieval Lab: offline Python BM25 lesson search with source citations, input validation and regression tests. Laravel application source remains unpublished.",
+      "topics": [
+        "bm25",
+        "information-retrieval",
+        "python"
+      ],
+      "fork": false,
+      "status": "runnable",
+      "tracked_files": 39,
+      "root_readme": true,
+      "readme_has_setup_or_status": true,
+      "broken_readme_local_targets": [],
+      "license_notice_paths": [
+        "LICENSE",
+        "THIRD_PARTY_NOTICES.md",
+        "vendor/LICENSE.rank_bm25"
+      ],
+      "suspicious_tracked_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "latest_push_runs": [
+        {
+          "id": 50422677547,
+          "head_sha": "4c99618bd2b0c3907af80222f461955966cb8998",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/efanntyo/LMS-laravel-/actions/runs/50422677547"
+        }
+      ],
+      "matching_successful_head_ci": true
+    },
+    {
+      "repository": "efanntyo/gymflex-server-",
+      "head": "f98d40190d06e7389629ef8153d00274f361f219",
+      "description": "Gymflex API Lab: runnable Node.js booking API with request validation, capacity limits and concurrent regression tests. Synthetic portfolio demo.",
+      "topics": [
+        "nodejs",
+        "rest-api",
+        "software-testing"
+      ],
+      "fork": false,
+      "status": "runnable",
+      "tracked_files": 54,
+      "root_readme": true,
+      "readme_has_setup_or_status": true,
+      "broken_readme_local_targets": [],
+      "license_notice_paths": [
+        "LICENSE",
+        "THIRD_PARTY_NOTICES.md"
+      ],
+      "suspicious_tracked_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "latest_push_runs": [
+        {
+          "id": 50292176792,
+          "head_sha": "f98d40190d06e7389629ef8153d00274f361f219",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/efanntyo/gymflex-server-/actions/runs/50292176792"
+        }
+      ],
+      "matching_successful_head_ci": true
+    },
+    {
+      "repository": "efanntyo/gymfelx-Mobile-",
+      "head": "32451c03b96343e880824178ca44dd954f074fe3",
+      "description": "Gymflex Mobile: planned class discovery and booking interface. Planning documentation only; application source is not yet published.",
+      "topics": [
+        "project-planning"
+      ],
+      "fork": false,
+      "status": "planning",
+      "tracked_files": 5,
+      "root_readme": true,
+      "readme_has_setup_or_status": true,
+      "broken_readme_local_targets": [],
+      "license_notice_paths": [],
+      "suspicious_tracked_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "latest_push_runs": [],
+      "matching_successful_head_ci": false
+    },
+    {
+      "repository": "efanntyo/gymflex-admin-panel-",
+      "head": "a1e9db5a6812f9ad0e680ed2ce31acce7505f4da",
+      "description": "Gymflex Admin Panel: planned class, capacity and booking administration. Planning documentation only; application source is not yet published.",
+      "topics": [
+        "project-planning"
+      ],
+      "fork": false,
+      "status": "planning",
+      "tracked_files": 5,
+      "root_readme": true,
+      "readme_has_setup_or_status": true,
+      "broken_readme_local_targets": [],
+      "license_notice_paths": [],
+      "suspicious_tracked_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "latest_push_runs": [],
+      "matching_successful_head_ci": false
+    },
+    {
+      "repository": "efanntyo/gymflex-localadminpanel-",
+      "head": "b4f6e6a777584546b270c18ba3f9665037b67d0b",
+      "description": "Gymflex Local Admin Panel: planned branch attendance and capacity workflows. Planning documentation only; application source is not yet published.",
+      "topics": [
+        "project-planning"
+      ],
+      "fork": false,
+      "status": "planning",
+      "tracked_files": 5,
+      "root_readme": true,
+      "readme_has_setup_or_status": true,
+      "broken_readme_local_targets": [],
+      "license_notice_paths": [],
+      "suspicious_tracked_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "latest_push_runs": [],
+      "matching_successful_head_ci": false
+    },
+    {
+      "repository": "efanntyo/Videbuck-mobile-",
+      "head": "ebc44697fb8410df8cffc35f0320088576da167f",
+      "description": "Videbuck Mobile: planned video-content mobile client. Planning documentation only; application source is not yet published.",
+      "topics": [
+        "project-planning"
+      ],
+      "fork": false,
+      "status": "planning",
+      "tracked_files": 5,
+      "root_readme": true,
+      "readme_has_setup_or_status": true,
+      "broken_readme_local_targets": [],
+      "license_notice_paths": [],
+      "suspicious_tracked_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "latest_push_runs": [],
+      "matching_successful_head_ci": false
+    },
+    {
+      "repository": "efanntyo/videbucks-admin-",
+      "head": "a32decf2bfd38dc2bf632054730608b2c9a1da62",
+      "description": "Videbucks Administration: planned content and account management interface. Planning documentation only; application source is not yet published.",
+      "topics": [
+        "project-planning"
+      ],
+      "fork": false,
+      "status": "planning",
+      "tracked_files": 5,
+      "root_readme": true,
+      "readme_has_setup_or_status": true,
+      "broken_readme_local_targets": [],
+      "license_notice_paths": [],
+      "suspicious_tracked_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "latest_push_runs": [],
+      "matching_successful_head_ci": false
+    },
+    {
+      "repository": "efanntyo/videbucks-server-",
+      "head": "a5afb70cd9e782cf04678eb1734df7a121dea172",
+      "description": "Videbucks Backend: planned content metadata and account API. Planning documentation only; application source is not yet published.",
+      "topics": [
+        "project-planning"
+      ],
+      "fork": false,
+      "status": "planning",
+      "tracked_files": 5,
+      "root_readme": true,
+      "readme_has_setup_or_status": true,
+      "broken_readme_local_targets": [],
+      "license_notice_paths": [],
+      "suspicious_tracked_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "latest_push_runs": [],
+      "matching_successful_head_ci": false
+    },
+    {
+      "repository": "efanntyo/videbuck-web-",
+      "head": "1897cc82206407123687cc81dc5658326c26eb80",
+      "description": "Videbuck Web: planned browser interface for video-content discovery. Planning documentation only; application source is not yet published.",
+      "topics": [
+        "project-planning"
+      ],
+      "fork": false,
+      "status": "planning",
+      "tracked_files": 5,
+      "root_readme": true,
+      "readme_has_setup_or_status": true,
+      "broken_readme_local_targets": [],
+      "license_notice_paths": [],
+      "suspicious_tracked_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "latest_push_runs": [],
+      "matching_successful_head_ci": false
+    },
+    {
+      "repository": "efanntyo/Laundry-flutter-",
+      "head": "6f13398648dcf0f87adc49f251071d575c081b79",
+      "description": "Laundry Flutter: planned order intake and laundry-status mobile workflow. Planning documentation only; application source is not yet published.",
+      "topics": [
+        "project-planning"
+      ],
+      "fork": false,
+      "status": "planning",
+      "tracked_files": 5,
+      "root_readme": true,
+      "readme_has_setup_or_status": true,
+      "broken_readme_local_targets": [],
+      "license_notice_paths": [],
+      "suspicious_tracked_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "latest_push_runs": [],
+      "matching_successful_head_ci": false
+    },
+    {
+      "repository": "efanntyo/PHP-PDF-processing-",
+      "head": "0f802ecf408648c51a03169ec169037ddf517e05",
+      "description": "PHP PDF Processing: planned input-validation and document-generation tools. Planning documentation only; application source is not yet published.",
+      "topics": [
+        "project-planning"
+      ],
+      "fork": false,
+      "status": "planning",
+      "tracked_files": 5,
+      "root_readme": true,
+      "readme_has_setup_or_status": true,
+      "broken_readme_local_targets": [],
+      "license_notice_paths": [],
+      "suspicious_tracked_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "latest_push_runs": [],
+      "matching_successful_head_ci": false
+    },
+    {
+      "repository": "efanntyo/efanntyo",
+      "head": "046f94dd753c2397458e1c2f84b42679635f3df8",
+      "description": "Software development and applied AI portfolio with selected client engagements, technical background and professional links.",
+      "topics": [
+        "applied-ai",
+        "automation",
+        "portfolio",
+        "python",
+        "software-development"
+      ],
+      "fork": false,
+      "status": "runnable",
+      "tracked_files": 330,
+      "root_readme": true,
+      "readme_has_setup_or_status": true,
+      "broken_readme_local_targets": [],
+      "license_notice_paths": [
+        "LICENSE"
+      ],
+      "suspicious_tracked_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "latest_push_runs": [
+        {
+          "id": 50485306626,
+          "head_sha": "046f94dd753c2397458e1c2f84b42679635f3df8",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/efanntyo/efanntyo/actions/runs/50485306626"
+        }
+      ],
+      "matching_successful_head_ci": true
+    },
+    {
+      "repository": "efanntyo/rank_bm25",
+      "head": "47aa3ddf8dc1ebeb7ef4e65f2b4536af44594099",
+      "description": "Contribution fork of dorianbrown/rank_bm25 for documentation examples and regression verification.",
+      "topics": [],
+      "fork": true,
+      "status": "contribution_fork",
+      "tracked_files": 11,
+      "root_readme": true,
+      "readme_has_setup_or_status": true,
+      "broken_readme_local_targets": [],
+      "license_notice_paths": [
+        "LICENSE"
+      ],
+      "suspicious_tracked_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "latest_push_runs": [],
+      "matching_successful_head_ci": false
+    },
+    {
+      "repository": "efanntyo/python-data-quality-lab",
+      "head": "dff0dcaadbe88662ae9d419b18d48bab60412a1f",
+      "description": "Deterministic CSV validation and normalization for synthetic inventory and maintenance exports. Python CLI, clean/reject reports, tests and reproducible demos.",
+      "topics": [
+        "csv-validation",
+        "data-quality",
+        "python",
+        "software-testing"
+      ],
+      "fork": false,
+      "status": "runnable",
+      "tracked_files": 27,
+      "root_readme": true,
+      "readme_has_setup_or_status": true,
+      "broken_readme_local_targets": [],
+      "license_notice_paths": [
+        "LICENSE"
+      ],
+      "suspicious_tracked_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "latest_push_runs": [
+        {
+          "id": 47647424351,
+          "head_sha": "dff0dcaadbe88662ae9d419b18d48bab60412a1f",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/efanntyo/python-data-quality-lab/actions/runs/47647424351"
+        }
+      ],
+      "matching_successful_head_ci": true
+    },
+    {
+      "repository": "efanntyo/webhook-failure-lab",
+      "head": "baa920eeaf8a6a4dc2db5305c7e21aa6fbfc57ed",
+      "description": "Synthetic TypeScript webhook lab: partial failures, SQLite replay receipts, bounded retries and read-only reconciliation plans. Runnable demos and tests; no production recovery claim.",
+      "topics": [
+        "typescript"
+      ],
+      "fork": false,
+      "status": "runnable",
+      "tracked_files": 55,
+      "root_readme": true,
+      "readme_has_setup_or_status": true,
+      "broken_readme_local_targets": [],
+      "license_notice_paths": [
+        "LICENSE"
+      ],
+      "suspicious_tracked_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "latest_push_runs": [
+        {
+          "id": 48911026996,
+          "head_sha": "baa920eeaf8a6a4dc2db5305c7e21aa6fbfc57ed",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/efanntyo/webhook-failure-lab/actions/runs/48911026996"
+        }
+      ],
+      "matching_successful_head_ci": true
+    },
+    {
+      "repository": "efanntyo/api-contract-change-lab",
+      "head": "3c1c31bdc6c67b71aae8de1380807200dbc7c6d4",
+      "description": "Python lab for directional API required-field changes, concrete witnesses and finite-domain evaluation. Synthetic data; explicit normalized format.",
+      "topics": [],
+      "fork": false,
+      "status": "runnable",
+      "tracked_files": 29,
+      "root_readme": true,
+      "readme_has_setup_or_status": true,
+      "broken_readme_local_targets": [],
+      "license_notice_paths": [
+        "LICENSE"
+      ],
+      "suspicious_tracked_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "latest_push_runs": [
+        {
+          "id": 50436287672,
+          "head_sha": "3c1c31bdc6c67b71aae8de1380807200dbc7c6d4",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/efanntyo/api-contract-change-lab/actions/runs/50436287672"
+        }
+      ],
+      "matching_successful_head_ci": true
+    }
+  ],
+  "checked_at_wib": "2026-12-20T08:06:58+07:00",
+  "post_audit_changes": [
+    {
+      "repository": "efanntyo/gymflex-server-",
+      "commit": "b7ded3f6793c39c0310a98e97861588b1cd08d55",
+      "url": "https://github.com/efanntyo/gymflex-server-/commit/b7ded3f6793c39c0310a98e97861588b1cd08d55",
+      "ci": "https://github.com/efanntyo/gymflex-server-/actions/runs/50562919176",
+      "ci_status": "completed",
+      "ci_conclusion": "success",
+      "verified_changed_files": 5,
+      "validation": "Strict typecheck, 46 runtime tests and all eight complete demo outputs passed; exact remote bytes matched."
+    }
+  ]
+}

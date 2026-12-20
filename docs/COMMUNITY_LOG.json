@@ -450,7 +450,7 @@
       "head": "efanntyo:docs/persist-tokenized-corpus",
       "state": "open",
       "merged": false,
-      "status_verified_date_wib": "2026-12-08",
+      "status_verified_date_wib": "2026-12-20",
       "validation": "Complete README example executed on Python 3.12.14 and NumPy 2.3.5; allclose passed and doc-2 was returned."
     }
   ],
@@ -1961,6 +1961,42 @@
         "jsonschema concise concrete preference"
       ],
       "outcome": "New 0; evening 0/1; final journal daily 0/5, shortfall 5. PR67 open/unmerged/no returned comments; contribution fork untouched. No posting attempt, 403 claim, useful unsent draft, quota filler or policy workaround."
+    },
+    {
+      "date_wib": "2026-12-20",
+      "checked_at_wib": "2026-12-20T08:06:58+07:00",
+      "session": "morning",
+      "new_verified_comments": 0,
+      "morning_target": 2,
+      "daily_verified_comments": 0,
+      "daily_target": 5,
+      "candidates": [
+        {
+          "repository": "fastify/fastify",
+          "number": 7422,
+          "url": "https://github.com/fastify/fastify/issues/7422",
+          "thread_created_at": "2026-12-19T18:48:56Z",
+          "signal": "Same-WIB-day lifecycle/shutdown report with real stream example; relevant backend/testing activity, not verified Trending/star growth.",
+          "decision": "Full report/all comments(none) read. Reporter already supplies hook sequencing and streamed-response controls, describes early exit and comparison with onClose. Inspected 5.x hooks.js blobb15fe31dac4f09bd6cccab0c34c190fd80e205ed. No independently executed Fastify branch/lifecycle reproduction or distinct tested addition prepared; reporter results not claimed ours. No repeated diagnosis/cleanup workaround or competing patch posted."
+        },
+        {
+          "repository": "fastify/fastify",
+          "number": 7419,
+          "url": "https://github.com/fastify/fastify/issues/7419",
+          "thread_created_at": "2026-12-19T11:23:16Z",
+          "signal": "Recent response-serialization benchmark/documentation discussion relevant to reproducible backend measurements; no verified Trending/star growth.",
+          "decision": "Full report/all comments(none) read, including complete reproducer, version/payload/protocol controls, paired raw-sample output and proposed wording. No independent ARM/Node26 or equivalent benchmark performed; reported rates are not ours. No distinct verified addition or duplicate benchmarking recommendation posted."
+        }
+      ],
+      "restrictions_honored": [
+        "CPython posting pause",
+        "pytest human review",
+        "pluggy human ownership",
+        "Pallets/SciPy generated communication restrictions",
+        "Pydantic external nontrivial PR/assignment-request boundary",
+        "jsonschema concise concrete preference"
+      ],
+      "outcome": "New 0; morning 0/2; daily 0/5 so far, five remaining. PR67 open/unmerged/no returned issue/review comments; contribution fork untouched. No posting attempt, new 403 claim, useful unsent draft or quota filler."
     }
   ]
 }
