@@ -37,7 +37,7 @@ Nine reject fixtures (empty, each of four borders, isolated noise, hole, separat
 
 The saved summary contains per-category counts, the complete finite parameter domain and a SHA-256 of the ordered full trace. Regeneration checks every case rather than merely trusting a digest. The hash is a consistency reference, not authenticated external execution evidence. `--trace` makes every contributing record inspectable. No timings are measured.
 
-Five evaluator methods supplement the earlier 13 CLI methods (**18 total**). They verify complete portable output/caller-file preservation, full trace coverage, unchanged damaged/type-coerced saved evidence, strict report controls and three separately compiled runtime mutants: off-by-one X extent, always-success exit and disabled rectangle-shape guard. Each mutant must compile and then fail the evaluator, with no success stdout. A compiler error alone does not count as a detected behavioral mutant.
+Five evaluator methods supplement the earlier 13 CLI methods (18 CLI/evaluator methods, plus the four visual methods below). They verify complete portable output/caller-file preservation, full trace coverage, unchanged damaged/type-coerced saved evidence, strict report controls and three separately compiled runtime mutants: off-by-one X extent, always-success exit and disabled rectangle-shape guard. Each mutant must compile and then fail the evaluator, with no success stdout. A compiler error alone does not count as a detected behavioral mutant.
 
 ## Limits and ownership
 
