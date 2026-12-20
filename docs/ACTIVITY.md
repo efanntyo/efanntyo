@@ -588,3 +588,11 @@ The existing [C++ inspection candidate](../experiments/dimensional-inspection/EV
 Preserve six delivered showcases, morning Gymflex repair and existing daily Gymflex/LMS/maintenance gaps; candidate remains incubation for 26 December, no new repo/task/schedule. Next candidate increment: build/demo presentation and pinned export; 23 December consolidated review retained.
 
 BM25 PR 70 actual head independently checked on 18 scorer/b/query combinations; [one query-shape feedback comment](https://github.com/dorianbrown/rank_bm25/pull/70#issuecomment-7881652211) published via verified efanntyo browser after connector403. Linked existing patch already covers issue68 delta semantics; superseded draft not posted. PR 67 remains open/unmerged/no comments. New 1; midday 1/2, daily 1/5 so far, four remaining; no quota filler, fork edit or LinkedIn publication.
+
+## 20 December evening — verified inspection rasters
+
+The existing [dimensional candidate](../experiments/dimensional-inspection/EVALUATION.md#verified-visual-walkthrough) now has a six-panel exact raster walkthrough: nominal/inclusive-boundary passes, X/Y tolerance failures and rejected hole/diamond inputs with no invented dimensions. The stdlib SVG generator compiles the real CLI and verifies all 459 cases/full midday summary before drawing; `--check` also compares saved SVG bytes without replacement. Four new portable/geometry/corruption/trace controls bring the candidate to 22 methods; C++ runtime, original demo, finite protocol/results and dependencies remain unchanged. [Review](reviews/2026-12-20-evening.md).
+
+Preserve six delivered showcases, existing Gymflex/LMS/maintenance daily tracks, 23 December consolidated review and 26 December candidate delivery. Next candidate milestone: pinned export/build reproducibility; incubation is not standalone delivery. No repo/task/schedule duplication or LinkedIn publication.
+
+Full recent Express 7625/no replies and Undici 6372/no replies read with relevant current source; existing reports already contain controls/diagnosis/patches, no distinct independently verified addition prepared. PR 70 still only our already-counted midday comment; PR 67 open/unmerged/no comments. New 0; evening 0/1; final journal daily 1/5, shortfall 4. No new posting attempt/403 claim/quota filler or fork edit.

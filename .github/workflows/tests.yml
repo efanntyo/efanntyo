@@ -154,3 +154,5 @@ jobs:
           diff -u experiments/dimensional-inspection/demo-output.json /tmp/inspection-demo.json
       - name: Recompute finite inspection evaluation
         run: python experiments/dimensional-inspection/evaluate.py --check
+      - name: Verify exact inspection rasters and observed CLI outcomes
+        run: python experiments/dimensional-inspection/render_demo.py --check

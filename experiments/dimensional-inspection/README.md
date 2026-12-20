@@ -2,6 +2,10 @@
 
 Original C++17 CPU-only image-measurement lab, incubated **20 December 2026 (WIB)** for the existing **26 December** standalone delivery target. This is implemented incubation, not a seventh delivered repository, factory accuracy evidence or historical client work. Root MIT license applies to all original source, fixtures and tests.
 
+![Six synthetic rasters with verified C++ measurement, tolerance and rejection outcomes](inspection_demo.svg)
+
+The [verified visual walkthrough](EVALUATION.md#verified-visual-walkthrough) makes the difference between a measured tolerance failure and an unsupported silhouette visible. Its generator reruns all 459 CLI cases before checking the saved SVG; no image package is required.
+
 ## Quickstart
 
 Linux with `g++` (C++17) and Python 3.11+; no Python packages, image libraries, model weights, registry access, camera or GPU required. Run from the profile repository root:
@@ -9,6 +13,7 @@ Linux with `g++` (C++17) and Python 3.11+; no Python packages, image libraries, 
 ```sh
 python3 experiments/dimensional-inspection/demo.py
 python3 -m unittest discover -s experiments/dimensional-inspection -v
+python3 experiments/dimensional-inspection/render_demo.py --check
 ```
 
 The demo compiles in an owned temporary directory, calls the actual CLI three times, checks complete reports/exit codes and leaves the fixture unchanged. It works from another current directory with an absolute script path. Compare complete stdout with [demo-output.json](demo-output.json).
@@ -42,4 +47,4 @@ Checked 20 December (WIB): official [OpenCV 5.1.0](https://github.com/opencv/ope
 
 C++/vision and dimensional acceptance fit the documented research/electrical/manufacturing background and add a visual domain distinct from CSV, contracts, booking and webhooks. [Qdrant v1.20.4](https://github.com/qdrant/qdrant/releases/tag/v1.20.4) (15 December) supports retrieval engineering context, but that work belongs in LMS. [oasdiff v1.46.0](https://github.com/oasdiff/oasdiff/releases/tag/v1.46.0) (16 December) supports API/report work already delivered in the contract lab; a new variant would duplicate it.
 
-The [finite construction-based evaluation](EVALUATION.md) now checks 459 real process cases across 108 geometry/calibration combinations, with a replayable full trace and five evaluator regression methods (18 total methods). Before standalone delivery: strengthen portability/build documentation; pin/export source/license; publish once with its own successful CI at the actual SHA. Real images, calibration uncertainty, perspective, subpixel edges and arbitrary angles remain out of scope until independently evaluated. Maintain Gymflex/LMS/maintenance in their existing tracks.
+The [finite construction-based evaluation](EVALUATION.md) now checks 459 real process cases across 108 geometry/calibration combinations, with a replayable full trace and five evaluator regression methods plus four visual controls (22 total methods). Before standalone delivery: strengthen portability/build documentation; pin/export source/license; publish once with its own successful CI at the actual SHA. Real images, calibration uncertainty, perspective, subpixel edges and arbitrary angles remain out of scope until independently evaluated. Maintain Gymflex/LMS/maintenance in their existing tracks.

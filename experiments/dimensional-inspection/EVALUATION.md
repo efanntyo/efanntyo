@@ -46,3 +46,21 @@ This is a same-author finite construction-based evaluation. Separate arithmetic/
 All evaluator, harness and fixtures are original synthetic Efanntyo work under the root MIT license. Python standard library and a system C++ compiler are the only requirements; no third-party image/model/data or upstream implementation is copied. Existing CV/client history and previous maintenance/retrieval results are unchanged.
 
 Next: improve build/demo presentation and pinned export, then complete the existing 26 December standalone publication/own-CI milestone. Continue Gymflex/LMS/maintenance in their existing tracks; six delivered showcases remain.
+
+## Verified visual walkthrough
+
+![Six exact synthetic rasters and observed CLI outcomes](inspection_demo.svg)
+
+Run from the repository root:
+
+```sh
+python3 experiments/dimensional-inspection/render_demo.py --check
+```
+
+The script compiles the actual C++ source, regenerates and checks all 459 process cases, compares the complete historical summary, then draws six selected input rasters with their observed reports/exits. `--check` also compares the entire generated SVG to the saved bytes without overwriting either evidence or image. To inspect generated SVG source, run without `--check`; stdout contains the complete SVG only after validation succeeds. Both modes work with an absolute script path from another current directory and use owned temporary build/fixture files.
+
+Each blue cell is one foreground sample, not an artist's outline. All 224 foreground/background cell positions in each of the six panels are retained on a shared cell scale. Selected input hashes and actual arguments bind the raster to the verified trace; labels show measured X/Y, supplied nominal dimensions, inclusive tolerance and real exit code. The four rectangular examples share the same measurement but have different acceptance parameters. The hole and diamond produce exit 2 and **no dimensions**, so no bounding-box measurement is invented for rejected input. Color is accompanied by text and exit labels.
+
+Four new methods verify every cell's position/value/color, case IDs and visible outcomes; complete portable checking/caller preservation; corrupt SVG or summary rejection without replacement or success stdout; and selected hash/exit/argument/measurement mismatch rejection. The lab now contains **22 methods**. The saved midday summary, original C++ runtime and original three-case demo remain unchanged. SVG geometry/text are deterministic; exact font rasterization can vary between viewers. No browser, plotting/image package, GPU or new runtime dependency is required.
+
+This is a visual explanation of the existing finite acceptance protocol, not new performance or accuracy evidence. The same-author/synthetic/axis-aligned limitations above still apply. Source, SVG and harness are original MIT-licensed portfolio work; no upstream image/data/model copied.
