@@ -1,0 +1,32 @@
+{
+  "cases": [
+    {
+      "case": "nominal",
+      "exit": 0,
+      "report": {
+        "x_pixels": 4,
+        "y_pixels": 3,
+        "x_mm": 2,
+        "y_mm": 1.5,
+        "within_tolerance": true
+      }
+    },
+    {
+      "case": "outside_tolerance",
+      "exit": 1,
+      "report": {
+        "x_pixels": 4,
+        "y_pixels": 3,
+        "x_mm": 2,
+        "y_mm": 1.5,
+        "within_tolerance": false
+      }
+    },
+    {
+      "case": "invalid_calibration",
+      "exit": 2,
+      "report": null
+    }
+  ],
+  "fixture_unchanged": true
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "repository": "opencv/opencv",
+    "url": "https://github.com/opencv/opencv/releases/tag/5.1.0",
+    "tag": "5.1.0",
+    "published_at": "2026-11-06T09:58:19Z",
+    "checked_date_wib": "2026-12-20"
+  },
+  {
+    "repository": "qdrant/qdrant",
+    "url": "https://github.com/qdrant/qdrant/releases/tag/v1.20.4",
+    "tag": "v1.20.4",
+    "published_at": "2026-12-15T13:04:42Z",
+    "checked_date_wib": "2026-12-20"
+  },
+  {
+    "repository": "oasdiff/oasdiff",
+    "url": "https://github.com/oasdiff/oasdiff/releases/tag/v1.46.0",
+    "tag": "v1.46.0",
+    "published_at": "2026-12-16T22:28:37Z",
+    "checked_date_wib": "2026-12-20"
+  }
+]

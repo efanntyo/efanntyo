@@ -139,3 +139,16 @@ jobs:
           python-version: '3.12'
       - run: python -m unittest discover -s scripts -p test_export_contract_candidate.py -v
       - run: python scripts/export_contract_candidate.py --verify
+
+  dimensional-inspection:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s experiments/dimensional-inspection -v
+      - name: Verify compiled inspection walkthrough
+        run: |
+          python experiments/dimensional-inspection/demo.py > /tmp/inspection-demo.json
+          diff -u experiments/dimensional-inspection/demo-output.json /tmp/inspection-demo.json

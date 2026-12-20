@@ -42,4 +42,4 @@ The portfolio now contains 14 repositories (five runnable, nine planning), plus 
 
 Current inventory: 15 public portfolio repositories (six runnable, nine planning), plus the separate contribution fork. The 12 December counts above are historical. The profile incubator/exporter is retained as source history; new contract implementation belongs only in the standalone repo.
 
-Next target: 26 December. Proposed candidate: synthetic dimensional inspection using C++/computer vision; selection and bounded CPU/data/license protocol remain for the existing 20 December review. No seventh delivery or second repository for this period is claimed.
+Next target: 26 December. The [20 December review](reviews/2026-12-20-portfolio-review.md) selected [Synthetic Dimensional Inspection](../experiments/dimensional-inspection/README.md): an implemented C++17 CPU-only rectangle/tolerance CLI with 13 process tests and a portable demo. It remains profile incubation; finite synthetic evaluation/export and standalone publication/own CI are pending. Six delivered showcases remain; no seventh delivery or duplicate repo is claimed.
