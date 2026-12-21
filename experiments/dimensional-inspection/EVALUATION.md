@@ -45,7 +45,7 @@ This is a same-author finite construction-based evaluation. Separate arithmetic/
 
 All evaluator, harness and fixtures are original synthetic Efanntyo work under the root MIT license. Python standard library and a system C++ compiler are the only requirements; no third-party image/model/data or upstream implementation is copied. Existing CV/client history and previous maintenance/retrieval results are unchanged.
 
-Next: improve build/demo presentation and pinned export, then complete the existing 26 December standalone publication/own-CI milestone. Continue Gymflex/LMS/maintenance in their existing tracks; six delivered showcases remain.
+Next: use the [pinned export rehearsal](https://github.com/efanntyo/efanntyo/blob/main/docs/delivery/INSPECTION_EXPORT.md), then complete the existing 26 December standalone publication/own-CI milestone. Continue Gymflex/LMS/maintenance in their existing tracks; six delivered showcases remain.
 
 ## Verified visual walkthrough
 

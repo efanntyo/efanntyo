@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "status": "export_candidate_not_delivered",
+  "source_repository": "https://github.com/efanntyo/efanntyo",
+  "source_commit": "8ade9e063c96c8a493110d34ef884586a7660ccd",
+  "source_prefix": "experiments/dimensional-inspection/",
+  "source_sha256": {
+    "LICENSE": "749f6122a2974c8c5b3baca1c9113cc5d6eccd354f44d2485d5ed4f9fedaeb3a",
+    "experiments/dimensional-inspection/EVALUATION.md": "7022aa49ca7cf1376b2d57c36e1374844e49c932be3ca313dddd041f8051fc0c",
+    "experiments/dimensional-inspection/README.md": "3f67e01ccd86cf9fa3c57c702ab5671f994212913b62b18c90647d5f00772cfb",
+    "experiments/dimensional-inspection/demo-output.json": "e2cfbc8433f1284c99198eddaad197b7993a99bb51c38d037567f1e98d23baf2",
+    "experiments/dimensional-inspection/demo.py": "5b8a050d299714bce44fdc7f73b767cac0722b642bef36f27b06ce00c4e80720",
+    "experiments/dimensional-inspection/evaluate.py": "893165a18841789218ab0bc7f5e6aa500880c7a8deb7a5a06cec59d9f7b0c23c",
+    "experiments/dimensional-inspection/evaluation-output.json": "ca030993c21d47dcdff4849c65e8f3a04ba872086f76ce26b694537d0c42f6af",
+    "experiments/dimensional-inspection/inspect.cpp": "cd4465a021874d901bc9c2f29b0f178c7753b988e010ad6833119d1ebd21a373",
+    "experiments/dimensional-inspection/inspection_demo.svg": "bffafb512b7d077429c697145fa5bdf137727e9bd1cc8a736522c0ac666f87b9",
+    "experiments/dimensional-inspection/rectangle.pgm": "0e56d466c843ac614d1c303362704eaaeac2741e2084d8cd8c28aa9d91c6a297",
+    "experiments/dimensional-inspection/render_demo.py": "846f32c3d92e12df8ddfa6afaed0c65604425ae70fab21fa40b9acb4acfd4b87",
+    "experiments/dimensional-inspection/test_evaluation.py": "e4f846ec5a69c56e6e91e176bec24898cbcd10195e8b667a8513011f20f36162",
+    "experiments/dimensional-inspection/test_inspection.py": "4b84777ad0b24ef8116f62c205333c01fce030443ec3215d42508436b272c302",
+    "experiments/dimensional-inspection/test_visual.py": "a51a33aedd0c3f701eab73f0e2b63296ff7412ae8ec079faf816a498ec6aabce"
+  },
+  "generator_sha256": "f793e0dc67ae9f27e7f5760e6f06d3a725504e46d62e7fde99f99e4ebb5d048d",
+  "files": {
+    ".github/workflows/tests.yml": "bee504a06fe75f2018c11692026ba8a34cb7773a8587253751d3617721f8392b",
+    ".gitignore": "1d8d2e528f590165b4846c70eeb0388cc93119d2147937e4888da84f06c4d9f4",
+    "EVALUATION.md": "1d3f7fe48796c87e084da17201cff095988e46457b053440e4558040f98c4431",
+    "LICENSE": "749f6122a2974c8c5b3baca1c9113cc5d6eccd354f44d2485d5ed4f9fedaeb3a",
+    "PROFILE_README.md": "4519da0705081e51d31c108cb677dddc121041e40cb1b0a8846b723f9d2631df",
+    "README.md": "04d996347387b7c60b963d30e1895fac2ebade5331a0dac49b244a26f54bf0e2",
+    "demo-output.json": "e2cfbc8433f1284c99198eddaad197b7993a99bb51c38d037567f1e98d23baf2",
+    "demo.py": "5b8a050d299714bce44fdc7f73b767cac0722b642bef36f27b06ce00c4e80720",
+    "evaluate.py": "893165a18841789218ab0bc7f5e6aa500880c7a8deb7a5a06cec59d9f7b0c23c",
+    "evaluation-output.json": "ca030993c21d47dcdff4849c65e8f3a04ba872086f76ce26b694537d0c42f6af",
+    "inspect.cpp": "cd4465a021874d901bc9c2f29b0f178c7753b988e010ad6833119d1ebd21a373",
+    "inspection_demo.svg": "bffafb512b7d077429c697145fa5bdf137727e9bd1cc8a736522c0ac666f87b9",
+    "rectangle.pgm": "0e56d466c843ac614d1c303362704eaaeac2741e2084d8cd8c28aa9d91c6a297",
+    "render_demo.py": "846f32c3d92e12df8ddfa6afaed0c65604425ae70fab21fa40b9acb4acfd4b87",
+    "test_evaluation.py": "e4f846ec5a69c56e6e91e176bec24898cbcd10195e8b667a8513011f20f36162",
+    "test_inspection.py": "4b84777ad0b24ef8116f62c205333c01fce030443ec3215d42508436b272c302",
+    "test_visual.py": "a51a33aedd0c3f701eab73f0e2b63296ff7412ae8ec079faf816a498ec6aabce"
+  }
+}
