@@ -614,3 +614,14 @@ The existing [inspection candidate exporter](delivery/INSPECTION_EXPORT.md) now 
 This is implemented rehearsal, not standalone publication or a verified own 3.11–3.13 matrix. Keep six showcases, morning Gymflex UTF-8 repair, existing daily maintenance tracks, 23 December consolidated review and 26 December single delivery. Final export/source/license pin, actual publication/own CI and fresh remote verification remain pending; no duplicate repo/task/schedule or LinkedIn publication.
 
 Full recent Undici 6399/no replies and Body-parser 803/one reply read; reporters/contributor already supply diagnosis/controls/planned guards, no distinct independently verified addition prepared. Morning Undici 6375 comment unchanged/no response; PR 67 open/unmerged/no returned comments. New 0; midday 0/2; daily 1/5 so far, four remaining. No quota filler, posting attempt/new 403 claim or contribution-fork edit.
+
+
+## 21 December evening — portable UTF-8 HTTP walkthrough
+
+Gymflex's new [one-command walkthrough](https://github.com/efanntyo/gymflex-server-/blob/main/docs/UTF8_BODY.md#one-command-walkthrough) embeds isolated memory/SQLite HTTP and checks four malformed encodings/BOM, exact 16 KiB acceptance/one-byte-over rejection without mutation, valid Unicode and a deliberately seeded class ID across actual incoming chunks. Complete deterministic output excludes ephemeral ports/UUIDs; owned server/store/temp storage is cleaned before success. Three subprocess methods cover portable output, inherited-config/caller-file preservation and separately copied permissive-decoder/missing-cap/broken-lookup failures. Strict typecheck, 54 tests and all nine full walkthrough comparisons pass; previous eight outputs and morning core source/auth/store/lockfile remain unchanged.
+
+[Commit 858d8e4](https://github.com/efanntyo/gymflex-server-/commit/858d8e4f79da7790d131dbf14828be3c470dce60), [successful SHA-matching CI](https://github.com/efanntyo/gymflex-server-/actions/runs/50796579480) and all eight changed remote bytes verified. [Review](reviews/2026-12-21-evening.md) records scope, evidence and limits. Current roadmap delivery summary now reflects the actual 19 December delivery and 26 December candidate instead of the superseded pending state; historical entries remain intact.
+
+Read full recent memfs 1334/no comments and relevant source. Reporter already supplies descriptor-ownership diagnosis/fix direction; no independently executed FSA/browser reproduction or distinct tested addition prepared. Undici 6375 still only our morning comment/no reply; PR 67 open/unmerged/no discussion. New 0; evening 0/1; final day 1/5, shortfall 4. No posting attempt/new 403 claim, duplicate advice or useful distinct unsent draft.
+
+Keep six delivered showcases, midday inspection export rehearsal, all existing maintenance tracks, 23 December consolidated review and one 26 December target. No new repo/task/schedule, contribution-fork change or LinkedIn publication.
