@@ -1,0 +1,118 @@
+{
+  "node": "v24.24.0",
+  "source": "9be89b8070bb8ea787016f866dbaf767406bfae1",
+  "undici": "6.29.2",
+  "rows": [
+    {
+      "name": "invalid-utf8",
+      "events": [
+        "message:m1",
+        "error",
+        "message:m2",
+        "close:1006"
+      ],
+      "repetition": 1
+    },
+    {
+      "name": "invalid-utf8",
+      "events": [
+        "message:m1",
+        "error",
+        "message:m2",
+        "close:1006"
+      ],
+      "repetition": 2
+    },
+    {
+      "name": "invalid-utf8",
+      "events": [
+        "message:m1",
+        "error",
+        "message:m2",
+        "close:1006"
+      ],
+      "repetition": 3
+    },
+    {
+      "name": "reserved-opcode",
+      "events": [
+        "message:m1",
+        "error",
+        "close:1006"
+      ],
+      "repetition": 1
+    },
+    {
+      "name": "reserved-opcode",
+      "events": [
+        "message:m1",
+        "error",
+        "close:1006"
+      ],
+      "repetition": 2
+    },
+    {
+      "name": "reserved-opcode",
+      "events": [
+        "message:m1",
+        "error",
+        "close:1006"
+      ],
+      "repetition": 3
+    },
+    {
+      "name": "unnegotiated-rsv1",
+      "events": [
+        "message:m1",
+        "error",
+        "close:1006"
+      ],
+      "repetition": 1
+    },
+    {
+      "name": "unnegotiated-rsv1",
+      "events": [
+        "message:m1",
+        "error",
+        "close:1006"
+      ],
+      "repetition": 2
+    },
+    {
+      "name": "unnegotiated-rsv1",
+      "events": [
+        "message:m1",
+        "error",
+        "close:1006"
+      ],
+      "repetition": 3
+    },
+    {
+      "name": "invalid-close-code",
+      "events": [
+        "message:m1",
+        "error",
+        "close:1006"
+      ],
+      "repetition": 1
+    },
+    {
+      "name": "invalid-close-code",
+      "events": [
+        "message:m1",
+        "error",
+        "close:1006"
+      ],
+      "repetition": 2
+    },
+    {
+      "name": "invalid-close-code",
+      "events": [
+        "message:m1",
+        "error",
+        "close:1006"
+      ],
+      "repetition": 3
+    }
+  ]
+}

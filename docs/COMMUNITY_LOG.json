@@ -454,6 +454,20 @@
       "evidence": "Python3.12/NumPy2.3.5:18 combinations finite under errstate(all=raise), unchanged nonempty scores and complete b=0.75 vectors, repeated/reordered batch equality. Full thread/patch/comments read; no earlier comments.",
       "delivery": "Connector issue68 comment rejected403; browser efanntyo verified. Existing linked PR70 already preserves delta baselines; superseded issue draft not reposted. Actual PR-head controls published once via browser, author/body/permalink verified in UI and connector.",
       "verified": true
+    },
+    {
+      "date_wib": "2026-12-21",
+      "time_wib": "08:08:47",
+      "repository": "nodejs/undici",
+      "thread": "Issue #6375",
+      "url": "https://github.com/nodejs/undici/issues/6375#issuecomment-7898323802",
+      "thread_created_at": "2026-12-11T15:45:01Z",
+      "checked_at_wib": "2026-12-21T08:12:10+07:00",
+      "priority_signal": "Recent WebSocket regression with20December open backport PR6415; relevant backend/input-testing activity, not verified Trending or star growth.",
+      "contribution": "Observed malformed UTF-8 emits a following message, while three parser-validation controls do not; suggested keeping controls with the existing backport regression.",
+      "evidence": "Unmodified v6.x9be89b8070bb8ea787016f866dbaf767406bfae1/6.29.2 on Node24.24.0/Linux; four cases, three repetitions each, full event assertions. Original harness/saved results in docs/community/reproductions/undici-6375-error-paths.*.",
+      "delivery": "Integration returned403, then verified efanntyo browser published once. UI permalink/body/author and connector readback verified. AI-assistance disclosure included; no proposed-fix/full-suite/merge claim.",
+      "verified": true
     }
   ],
   "pull_requests": [
@@ -2095,6 +2109,31 @@
         "No quota filler or duplicate diagnosis"
       ],
       "outcome": "New0; evening0/1; final journal daily1/5, shortfall4. PR70 only our already-counted midday comment/no new response; PR67 freshly open/unmerged/no returned issue/review comments. No posting attempt/new403 claim/useful unsent draft, fork edit, new task/schedule or LinkedIn publication."
+    },
+    {
+      "date_wib": "2026-12-21",
+      "checked_at_wib": "2026-12-21T08:12:10+07:00",
+      "session": "morning",
+      "new_verified_comments": 1,
+      "morning_target": 2,
+      "daily_verified_comments": 1,
+      "daily_target": 5,
+      "candidates": [
+        {
+          "repository": "nodejs/undici",
+          "number": 6375,
+          "url": "https://github.com/nodejs/undici/issues/6375",
+          "thread_created_at": "2026-12-11T15:45:01Z",
+          "signal": "Recent backend regression with open backport PR6415 created20December; current relevant participation, not verified Trending/star growth.",
+          "decision": "Full issue/all zero prior comments, main contributor guide, MIT license, pinned v6 source and linked PR6415 body/available Copilot quota review read. Four local frame cases with three repetitions each distinguish UTF-8 leakage from three parser-validation controls. One scoped comment published after403/browser fallback and verified. No competing patch/PR or generic repetition."
+        }
+      ],
+      "restrictions_honored": [
+        "Existing CPython/pytest/pluggy/Pallets/SciPy/Fastify recipient boundaries",
+        "Pydantic external PR/assignment restriction",
+        "No quota filler or duplicate diagnosis"
+      ],
+      "outcome": "New1; morning1/2(short1); daily1/5 so far, four remaining. Prior20December comment not counted today. PR67 open/unmerged/no returned discussion; PR70 only our old comment/no reply. No contribution-fork edit, new repo/task/schedule or LinkedIn publication."
     }
   ]
 }
