@@ -625,3 +625,14 @@ Gymflex's new [one-command walkthrough](https://github.com/efanntyo/gymflex-serv
 Read full recent memfs 1334/no comments and relevant source. Reporter already supplies descriptor-ownership diagnosis/fix direction; no independently executed FSA/browser reproduction or distinct tested addition prepared. Undici 6375 still only our morning comment/no reply; PR 67 open/unmerged/no discussion. New 0; evening 0/1; final day 1/5, shortfall 4. No posting attempt/new 403 claim, duplicate advice or useful distinct unsent draft.
 
 Keep six delivered showcases, midday inspection export rehearsal, all existing maintenance tracks, 23 December consolidated review and one 26 December target. No new repo/task/schedule, contribution-fork change or LinkedIn publication.
+
+
+## 22 December morning — public audit and strict LMS query decoding
+
+Verified efanntyo ID 85188226/admin/push and fresh profile/LMS heads before work. [Audit](reviews/2026-12-22-audit.json) checks all 16 public repos via fresh shallow clones: six runnable/nine planning plus separate contribution fork, all six successful exact-head push workflows, descriptions/topics/setup-status text/local README paths/notices and narrow tracked-file/credential patterns. No local-path/pattern issue observed; no full history/binary/secret or external-link assurance. Private contents excluded; no duplicate metric/traffic snapshot.
+
+Reproduced malformed percent-decoded UTF-8 becoming replacement characters and reaching the LMS engine. Strict query decoding now returns generic 400 before retrieval. Three new real-HTTP methods cover invalid values/keys/limits, no engine calls, continued health, valid Unicode/U+FFFD/reserved characters and 1,000/1,001-character controls. Two methods failed on baseline (10 assertions/subtests); 34 tests now pass, with four complete demos and evaluation unchanged. [Commit 8d3acbf](https://github.com/efanntyo/LMS-laravel-/commit/8d3acbf372398d1e66d488c1508c53f2f487971f), [successful CI](https://github.com/efanntyo/LMS-laravel-/actions/runs/50940532907) and four changed remote files verified. [Review](reviews/2026-12-22-morning.md) documents limits; corpus/labels/ranking/requirements/upstream notices and Gymflex/core maintenance retained.
+
+Read full eligible Undici 6406/no comments and 6395/one reply. Existing reports already supply reproduction, controls and diagnosis/design question; no distinct independently verified addition prepared. Undici 6375 still only our 21 December comment; PR 67 open/unmerged/no discussion. New 0; morning 0/2; today 0/5 so far, five remaining. Historical comments not counted today; no posting attempt/new 403 claim or useful distinct unsent draft, quota filler or fork modification. Existing recipient boundaries retained.
+
+Keep 23 December consolidated review and 26 December single inspection delivery; no new repo/task/schedule or LinkedIn publication.

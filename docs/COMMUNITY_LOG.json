@@ -2201,6 +2201,39 @@
         "No quota filler or duplicate diagnosis"
       ],
       "outcome": "New0; evening0/1; final journal day1/5, shortfall4. Undici6375 still only our already-counted morning comment/no reply; PR67 freshly open/unmerged/no discussion. No posting attempt/new403 claim/useful distinct unsent draft, contribution-fork change, new repo/task/schedule or LinkedIn publication."
+    },
+    {
+      "date_wib": "2026-12-22",
+      "checked_at_wib": "2026-12-22T08:02:00+07:00",
+      "session": "morning",
+      "new_verified_comments": 0,
+      "morning_target": 2,
+      "daily_verified_comments": 0,
+      "daily_target": 5,
+      "candidates": [
+        {
+          "repository": "nodejs/undici",
+          "number": 6406,
+          "url": "https://github.com/nodejs/undici/issues/6406",
+          "thread_created_at": "2026-12-18T11:03:01Z",
+          "signal": "Recent backend HTTP/2 reconnect report with exact reproduction/observed protocol contrast; relevant current activity, not verified Trending/star growth.",
+          "decision": "Full report and all zero comments read. Reporter already supplies randomized reproduction, HTTP/1.1 control, reconnect/replay-budget diagnosis, workaround and related-PR boundary. No independently executed additional case or distinct useful finding prepared; no duplicate diagnosis or competing patch."
+        },
+        {
+          "repository": "nodejs/undici",
+          "number": 6395,
+          "url": "https://github.com/nodejs/undici/issues/6395",
+          "thread_created_at": "2026-12-15T11:35:15Z",
+          "signal": "Recent content-negotiation discussion with same-day contributor reply; relevant backend compatibility activity, not verified Trending/star growth.",
+          "decision": "Full report/all one reply read. Reporter already supplies five-version default/explicit coding controls and pinned scheme branch; existing reply links prior discussion. No independently tested distinct compatibility case or unanswered actionable addition prepared; no generic repetition."
+        }
+      ],
+      "restrictions_honored": [
+        "CPython posting pause and pytest/pluggy/Pallets/SciPy recipient boundaries",
+        "Existing Fastify/Pydantic contribution boundaries",
+        "No quota filler or duplicate diagnosis"
+      ],
+      "outcome": "New 0; morning 0/2; day 0/5 so far, five remaining. Undici6375 only our old 21 December comment/no reply; PR67 freshly open/unmerged/no returned discussion. No posting attempt/new403 claim/useful distinct unsent draft, contribution-fork change or LinkedIn publication. Historical comments remain excluded from today."
     }
   ]
 }
