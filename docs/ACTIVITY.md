@@ -636,3 +636,12 @@ Reproduced malformed percent-decoded UTF-8 becoming replacement characters and r
 Read full eligible Undici 6406/no comments and 6395/one reply. Existing reports already supply reproduction, controls and diagnosis/design question; no distinct independently verified addition prepared. Undici 6375 still only our 21 December comment; PR 67 open/unmerged/no discussion. New 0; morning 0/2; today 0/5 so far, five remaining. Historical comments not counted today; no posting attempt/new 403 claim or useful distinct unsent draft, quota filler or fork modification. Existing recipient boundaries retained.
 
 Keep 23 December consolidated review and 26 December single inspection delivery; no new repo/task/schedule or LinkedIn publication.
+
+
+## 22 December midday — synthetic inspection pitch sensitivity
+
+Implemented a separate exact-rational interval study for the existing four-by-three-cell raster. Twelve actual C++ CLI cases distinguish one ideal all-pass, two sensitive and one all-fail scenario across a chosen 3/8..5/8 mm/cell interval. Nominal acceptance alone does not imply interval acceptance, and nominal failure need not persist. Full outputs/exit codes are checked; physical calibration uncertainty remains unmeasured. Three new controls include portable caller/fixture preservation, damaged saved evidence and an actually compiled always-pass mutant. Initial mutant harness failed compilation under -Werror; corrected harness is validated before publication. [Protocol/results/limits](../experiments/dimensional-inspection/CALIBRATION.md), [run review](reviews/2026-12-22-midday.md). Core C++, prior 459-case protocol/results and SVG unchanged; no new dependencies or upstream material.
+
+Read full Express 7625/no comments and 7607/four comments, original creation dates verified within one month. Existing reports/replies already supply cache reproduction/fix direction and tracing/next-stack explanations; no distinct independently verified addition prepared. PR 67 freshly open/unmerged/no discussion. New 0; midday 0/2; today 0/5 so far, five remaining. No posting attempt/new 403 claim/useful distinct unsent draft, quota filler or contribution-fork modification.
+
+Keep morning LMS fix, Gymflex/maintenance and other showcase tracks, six delivered showcases/nine planning plus separate fork, 23 December consolidated review and 26 December single delivery. No new repo/task/schedule or LinkedIn publication.

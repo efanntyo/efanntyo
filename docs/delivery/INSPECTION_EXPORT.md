@@ -41,3 +41,8 @@ python3 -m unittest discover -s scripts -p test_export_inspection_candidate.py -
 Seven methods cover pinned/dirty/untracked/later-commit isolation; existing file/directory/symlink preservation; incomplete source/bad refs/generated collisions/tracked symlinks; missing/nonregular LICENSE; manifest/hash/doc-target/symlink corruption rejected before any code runs; cleanup of owned partial output without touching caller files; and real portable CLI verification/refused reuse.
 
 The candidate's 22 methods remain separate from these seven exporter methods. Existing Gymflex/LMS/maintenance work and previously delivered repositories remain in their own tracks. Next: final delivery-source export and actual publication once on the existing 26 December track.
+
+
+## 22 December expanded candidate rehearsal
+
+The separate [pitch study](../../experiments/dimensional-inspection/CALIBRATION.md) adds four candidate files. An isolated local synthetic Git snapshot of the expanded candidate exported **22 files** and passed **25 methods** plus the existing complete demo/evaluation/visual commands. This is build/export evidence, not a standalone publication. The exporter regression now checks the exact 18/22-file and 22/25-method layouts according to whether the selected immutable snapshot includes the calibration study; old pinned rehearsal commands above remain valid. The final delivery still needs a fresh public source/license pin and its own successful CI/remote acceptance.

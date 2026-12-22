@@ -61,6 +61,11 @@ The script compiles the actual C++ source, regenerates and checks all 459 proces
 
 Each blue cell is one foreground sample, not an artist's outline. All 224 foreground/background cell positions in each of the six panels are retained on a shared cell scale. Selected input hashes and actual arguments bind the raster to the verified trace; labels show measured X/Y, supplied nominal dimensions, inclusive tolerance and real exit code. The four rectangular examples share the same measurement but have different acceptance parameters. The hole and diamond produce exit 2 and **no dimensions**, so no bounding-box measurement is invented for rejected input. Color is accompanied by text and exit labels.
 
-Four new methods verify every cell's position/value/color, case IDs and visible outcomes; complete portable checking/caller preservation; corrupt SVG or summary rejection without replacement or success stdout; and selected hash/exit/argument/measurement mismatch rejection. The lab now contains **22 methods**. The saved midday summary, original C++ runtime and original three-case demo remain unchanged. SVG geometry/text are deterministic; exact font rasterization can vary between viewers. No browser, plotting/image package, GPU or new runtime dependency is required.
+Four new methods verify every cell's position/value/color, case IDs and visible outcomes; complete portable checking/caller preservation; corrupt SVG or summary rejection without replacement or success stdout; and selected hash/exit/argument/measurement mismatch rejection. At that visual increment the lab contained **22 methods**; the later calibration study brings it to 25. The saved midday summary, original C++ runtime and original three-case demo remain unchanged. SVG geometry/text are deterministic; exact font rasterization can vary between viewers. No browser, plotting/image package, GPU or new runtime dependency is required.
 
 This is a visual explanation of the existing finite acceptance protocol, not new performance or accuracy evidence. The same-author/synthetic/axis-aligned limitations above still apply. Source, SVG and harness are original MIT-licensed portfolio work; no upstream image/data/model copied.
+
+
+## Separate calibration sensitivity study
+
+[Four scenarios and 12 checked CLI cases](CALIBRATION.md) explore a synthetic pitch interval with exact ideal-model bounds. This does not alter the 459-case geometry protocol, saved result or visual. Physical camera uncertainty remains unmeasured.

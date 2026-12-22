@@ -141,8 +141,9 @@ class InspectionExportTests(unittest.TestCase):
             self.assertEqual(run.returncode, 0, run.stderr)
             report = json.loads(run.stdout)
             self.assertTrue(report['verified']); self.assertFalse(report['delivered_repository'])
-            self.assertEqual(report['exported_files'], 18)
-            self.assertIn('Ran 22 tests', run.stderr)
+            has_calibration = 'calibration.py' in snapshot(ROOT)[0]
+            self.assertEqual(report['exported_files'], 22 if has_calibration else 18)
+            self.assertIn('Ran 25 tests' if has_calibration else 'Ran 22 tests', run.stderr)
             original = (out/'EXPORT_MANIFEST.json').read_bytes()
             again = subprocess.run(cmd, cwd=tmp, text=True, capture_output=True, timeout=30)
             self.assertNotEqual(again.returncode, 0); self.assertEqual(again.stdout, '')

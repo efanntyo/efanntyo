@@ -1,0 +1,192 @@
+{
+  "synthetic": true,
+  "pitch_interval": [
+    "3/8",
+    "5/8"
+  ],
+  "nominal_pitch": "1/2",
+  "cli_cases": 12,
+  "cases": [
+    {
+      "case": "robust_pass",
+      "expected_x": "2",
+      "expected_y": "3/2",
+      "tolerance": "1/2",
+      "accepted_pitch_interval": [
+        "3/8",
+        "5/8"
+      ],
+      "ideal_interval_classification": "all_pass",
+      "samples": [
+        {
+          "pitch": "3/8",
+          "exit": 0,
+          "report": {
+            "x_pixels": 4,
+            "y_pixels": 3,
+            "x_mm": 1.5,
+            "y_mm": 1.125,
+            "within_tolerance": true
+          }
+        },
+        {
+          "pitch": "1/2",
+          "exit": 0,
+          "report": {
+            "x_pixels": 4,
+            "y_pixels": 3,
+            "x_mm": 2,
+            "y_mm": 1.5,
+            "within_tolerance": true
+          }
+        },
+        {
+          "pitch": "5/8",
+          "exit": 0,
+          "report": {
+            "x_pixels": 4,
+            "y_pixels": 3,
+            "x_mm": 2.5,
+            "y_mm": 1.875,
+            "within_tolerance": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "nominal_pass_sensitive",
+      "expected_x": "2",
+      "expected_y": "3/2",
+      "tolerance": "1/4",
+      "accepted_pitch_interval": [
+        "7/16",
+        "9/16"
+      ],
+      "ideal_interval_classification": "sensitive",
+      "samples": [
+        {
+          "pitch": "3/8",
+          "exit": 1,
+          "report": {
+            "x_pixels": 4,
+            "y_pixels": 3,
+            "x_mm": 1.5,
+            "y_mm": 1.125,
+            "within_tolerance": false
+          }
+        },
+        {
+          "pitch": "1/2",
+          "exit": 0,
+          "report": {
+            "x_pixels": 4,
+            "y_pixels": 3,
+            "x_mm": 2,
+            "y_mm": 1.5,
+            "within_tolerance": true
+          }
+        },
+        {
+          "pitch": "5/8",
+          "exit": 1,
+          "report": {
+            "x_pixels": 4,
+            "y_pixels": 3,
+            "x_mm": 2.5,
+            "y_mm": 1.875,
+            "within_tolerance": false
+          }
+        }
+      ]
+    },
+    {
+      "case": "nominal_fail_sensitive",
+      "expected_x": "5/2",
+      "expected_y": "15/8",
+      "tolerance": "0",
+      "accepted_pitch_interval": [
+        "5/8",
+        "5/8"
+      ],
+      "ideal_interval_classification": "sensitive",
+      "samples": [
+        {
+          "pitch": "3/8",
+          "exit": 1,
+          "report": {
+            "x_pixels": 4,
+            "y_pixels": 3,
+            "x_mm": 1.5,
+            "y_mm": 1.125,
+            "within_tolerance": false
+          }
+        },
+        {
+          "pitch": "1/2",
+          "exit": 1,
+          "report": {
+            "x_pixels": 4,
+            "y_pixels": 3,
+            "x_mm": 2,
+            "y_mm": 1.5,
+            "within_tolerance": false
+          }
+        },
+        {
+          "pitch": "5/8",
+          "exit": 0,
+          "report": {
+            "x_pixels": 4,
+            "y_pixels": 3,
+            "x_mm": 2.5,
+            "y_mm": 1.875,
+            "within_tolerance": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "robust_fail",
+      "expected_x": "3",
+      "expected_y": "3/2",
+      "tolerance": "1/8",
+      "accepted_pitch_interval": null,
+      "ideal_interval_classification": "all_fail",
+      "samples": [
+        {
+          "pitch": "3/8",
+          "exit": 1,
+          "report": {
+            "x_pixels": 4,
+            "y_pixels": 3,
+            "x_mm": 1.5,
+            "y_mm": 1.125,
+            "within_tolerance": false
+          }
+        },
+        {
+          "pitch": "1/2",
+          "exit": 1,
+          "report": {
+            "x_pixels": 4,
+            "y_pixels": 3,
+            "x_mm": 2,
+            "y_mm": 1.5,
+            "within_tolerance": false
+          }
+        },
+        {
+          "pitch": "5/8",
+          "exit": 1,
+          "report": {
+            "x_pixels": 4,
+            "y_pixels": 3,
+            "x_mm": 2.5,
+            "y_mm": 1.875,
+            "within_tolerance": false
+          }
+        }
+      ]
+    }
+  ]
+}
