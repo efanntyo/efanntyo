@@ -37,7 +37,7 @@ Gymflex's [UTF-8 body controls](https://github.com/efanntyo/gymflex-server-/blob
 
 Open each project for its clone/setup instructions, a self-checking walkthrough and an engineering contribution map.
 
-Maintenance's [finite-statistics walkthrough](experiments/maintenance/STATISTICS_BOUNDARY.md) now checks 18 rejected cases, finite arithmetic controls and the full historical 90-scenario report. Run `python3 experiments/maintenance/demo_statistics.py`; corrupted evidence or regressed helper behavior fails without success output.
+Maintenance's [finite-statistics walkthrough](experiments/maintenance/STATISTICS_BOUNDARY.md) now checks 18 rejected cases, finite arithmetic controls and the full historical 90-scenario report. Run `python3 experiments/maintenance/demo_statistics.py`; corrupted evidence or regressed helper behavior fails without success output. The [generator input boundary](experiments/maintenance/INPUT_VALIDATION.md#23-december--workload-generator-boundary) also rejects invalid horizons/counts before generating workloads, while preserving historical results.
 
 The maintenance lab also includes a [270-scenario workload evaluation](experiments/maintenance/SENSITIVITY.md) with a chart and a one-command verification walkthrough: `python3 experiments/maintenance/demo_sensitivity.py`.
 

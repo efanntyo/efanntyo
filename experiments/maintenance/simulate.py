@@ -7,6 +7,10 @@ import random
 from statistics import mean
 
 def events(seed=42, horizon=480, count=40):
+    if not finite_number(horizon) or horizon <= 0:
+        raise ValueError('finite positive generation horizon required')
+    if type(count) is not int or count < 0:
+        raise ValueError('plain nonnegative integer job count required')
     rng = random.Random(seed)
     return sorted((rng.uniform(0, horizon), rng.uniform(10, 40)) for _ in range(count))
 

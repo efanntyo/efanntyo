@@ -46,3 +46,8 @@ The [threshold sensitivity evaluation](THRESHOLDS.md) reuses the aging scheduler
 The threshold figure selects two-technician rows only after regenerating and verifying the complete threshold/aging-baseline evidence. It shows signed differences from 60 minutes, an explicit zero, pointwise intervals and different panel scales. Deterministic SVG checks and real-process corruption controls protect reproducibility without changing scheduling or measurement.
 
 The [optional estimate input](ESTIMATES.md) ranks by supplied estimates (including aged ties) but advances real simulated repair work by actual durations. The original no-estimate path retains its trace fields/reasons and historical outputs; the new mode adds estimated_duration and shortest_estimated evidence. Independent dispatch/physical controls and perfect-estimate projections validate the boundary. No prediction model is fitted.
+
+
+## Generator input validation — 23 December
+
+The generator now checks finite positive plain numeric horizon and nonnegative plain integer job count before creating its local RNG. Empty generation still validates horizon; invalid counts do not silently create empty/one-job datasets. [Reproduction and focused tests](INPUT_VALIDATION.md#23-december--workload-generator-boundary). RNG/distributions/order and default CLI behavior remain unchanged; no new operational or calibration claim.

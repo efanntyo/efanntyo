@@ -654,3 +654,14 @@ Verified efanntyo/admin/push, current profile/LMS heads and matching successful 
 Read full recent jsonschema 1619/one reply and inspected cited pinned keyword source. Reporter already supplies resolver-scope reproduction/diagnosis; contributor supplies partial patch/tests with remaining unevaluated search gap. No distinct independently executed new case or useful addition prepared; no duplicate diagnosis/patch. PR 67 open/unmerged/no comments. New 0; evening 0/1; final day 0/5, shortfall 5. No posting attempt/new 403 claim/useful distinct unsent draft or quota filler; existing recipient boundaries retained.
 
 Keep midday inspection work, all maintenance tracks, six delivered showcases/nine planning plus contribution fork, 23 December consolidated review and 26 December single target. No new repo/task/schedule, contribution-fork edit or LinkedIn publication.
+
+
+## 23 December morning — public audit and generator validation
+
+Verified efanntyo/admin/push and fresh profile head before work. [Audit](reviews/2026-12-23-audit.json) covers 16 public repos via fresh shallow clones, source/planning boundaries, descriptions/topics/setup-status text, local README targets/notices, bounded tracked-file/credential patterns and exact-head push CI. Six runnable/nine planning plus separate fork retained; all six baseline workflows pass. No narrow path/pattern issue observed; no full secret/history/binary/external-link guarantee. Private contents excluded; consolidated review owns metrics/traffic, no overlapping-window arithmetic.
+
+Reproduced invalid generator horizons/counts accepted silently or producing incidental type/overflow errors; two rejection methods fail on baseline with 20 failures/seven errors while fixed positive sequence passes. events() now validates finite positive plain numeric horizon and nonnegative plain integer count before RNG construction, including when count 0. Three methods bring maintenance to 110. [Contract/reproduction](../experiments/maintenance/INPUT_VALIDATION.md#23-december--workload-generator-boundary), [review](reviews/2026-12-23-morning.md). Original scheduler/RNG/distributions/default CLI/seed handling retained; synthetic original MIT code only.
+
+Read full recent Undici 6409/no replies and 6406/no replies. Reports already supply complete compressed/uncompressed/timing and HTTP/1-versus-2 controls/diagnoses; no distinct independently verified additional case prepared. PR 67 freshly open/unmerged/no discussion. New 0; morning 0/2; day 0/5 so far, five remaining. No posting attempt/new 403 claim/useful distinct unsent draft, duplicate diagnosis or quota filler; recipient restrictions retained.
+
+Preserve yesterday's LMS/inspection changes and all maintenance tracks, six showcases, today's separate consolidated review and 26 December target. No duplicate repo/task/schedule, fork edit or LinkedIn publication.
