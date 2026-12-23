@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="660" viewBox="0 0 900 660">
+<title>Synthetic pitch sensitivity: ideal intervals and twelve checked CLI outcomes</title>
+<desc>Each row uses the same pitch axis. Blue intervals are ideal-model acceptance, circles are sampled actual CLI pass or fail. No physical calibration uncertainty estimate.</desc>
+<rect width="900" height="660" fill="white"/>
+<g font-family="sans-serif" fill="#17202a">
+<text x="30" y="30" font-size="20">Synthetic pitch sensitivity — verified C++ outcomes</text>
+<text x="30" y="53" font-size="13">Blue: ideal-model acceptable pitch. Green/red: sampled CLI pass/fail. Dashed: nominal pitch.</text>
+<text x="30" y="75" font-size="13">Shared supplied pitch: 3/8–5/8 mm/cell; chosen synthetic ±25%, not measured uncertainty.</text>
+<text x="30" y="110" font-size="15">robust_pass | ideal: all_pass</text>
+<text x="30" y="129" font-size="12">Expected X/Y: 2/3/2 mm; tolerance: 1/2 mm</text>
+<line x1="140" y1="159" x2="740" y2="159" stroke="#707b7c"/>
+<line x1="440" y1="135" x2="440" y2="178" stroke="#707b7c" stroke-dasharray="4 3"/>
+<line data-ideal="robust_pass" x1="140" y1="143" x2="740" y2="143" stroke="#2471a3" stroke-width="8" stroke-linecap="round"/>
+<circle data-case="robust_pass" data-pitch="3/8" data-exit="0" cx="140" cy="159" r="6" fill="#1e8449"/>
+<text x="140" y="194" text-anchor="middle" font-size="12">3/8: PASS</text>
+<circle data-case="robust_pass" data-pitch="1/2" data-exit="0" cx="440" cy="159" r="6" fill="#1e8449"/>
+<text x="440" y="194" text-anchor="middle" font-size="12">1/2: PASS</text>
+<circle data-case="robust_pass" data-pitch="5/8" data-exit="0" cx="740" cy="159" r="6" fill="#1e8449"/>
+<text x="740" y="194" text-anchor="middle" font-size="12">5/8: PASS</text>
+<text x="30" y="235" font-size="15">nominal_pass_sensitive | ideal: sensitive</text>
+<text x="30" y="254" font-size="12">Expected X/Y: 2/3/2 mm; tolerance: 1/4 mm</text>
+<line x1="140" y1="284" x2="740" y2="284" stroke="#707b7c"/>
+<line x1="440" y1="260" x2="440" y2="303" stroke="#707b7c" stroke-dasharray="4 3"/>
+<line data-ideal="nominal_pass_sensitive" x1="290" y1="268" x2="590" y2="268" stroke="#2471a3" stroke-width="8" stroke-linecap="round"/>
+<circle data-case="nominal_pass_sensitive" data-pitch="3/8" data-exit="1" cx="140" cy="284" r="6" fill="#b03a2e"/>
+<text x="140" y="319" text-anchor="middle" font-size="12">3/8: FAIL</text>
+<circle data-case="nominal_pass_sensitive" data-pitch="1/2" data-exit="0" cx="440" cy="284" r="6" fill="#1e8449"/>
+<text x="440" y="319" text-anchor="middle" font-size="12">1/2: PASS</text>
+<circle data-case="nominal_pass_sensitive" data-pitch="5/8" data-exit="1" cx="740" cy="284" r="6" fill="#b03a2e"/>
+<text x="740" y="319" text-anchor="middle" font-size="12">5/8: FAIL</text>
+<text x="30" y="360" font-size="15">nominal_fail_sensitive | ideal: sensitive</text>
+<text x="30" y="379" font-size="12">Expected X/Y: 5/2/15/8 mm; tolerance: 0 mm</text>
+<line x1="140" y1="409" x2="740" y2="409" stroke="#707b7c"/>
+<line x1="440" y1="385" x2="440" y2="428" stroke="#707b7c" stroke-dasharray="4 3"/>
+<line data-ideal="nominal_fail_sensitive" x1="740" y1="393" x2="740" y2="393" stroke="#2471a3" stroke-width="8" stroke-linecap="round"/>
+<circle data-case="nominal_fail_sensitive" data-pitch="3/8" data-exit="1" cx="140" cy="409" r="6" fill="#b03a2e"/>
+<text x="140" y="444" text-anchor="middle" font-size="12">3/8: FAIL</text>
+<circle data-case="nominal_fail_sensitive" data-pitch="1/2" data-exit="1" cx="440" cy="409" r="6" fill="#b03a2e"/>
+<text x="440" y="444" text-anchor="middle" font-size="12">1/2: FAIL</text>
+<circle data-case="nominal_fail_sensitive" data-pitch="5/8" data-exit="0" cx="740" cy="409" r="6" fill="#1e8449"/>
+<text x="740" y="444" text-anchor="middle" font-size="12">5/8: PASS</text>
+<text x="30" y="485" font-size="15">robust_fail | ideal: all_fail</text>
+<text x="30" y="504" font-size="12">Expected X/Y: 3/3/2 mm; tolerance: 1/8 mm</text>
+<line x1="140" y1="534" x2="740" y2="534" stroke="#707b7c"/>
+<line x1="440" y1="510" x2="440" y2="553" stroke="#707b7c" stroke-dasharray="4 3"/>
+<text x="765" y="523" font-size="12">No common pitch</text>
+<circle data-case="robust_fail" data-pitch="3/8" data-exit="1" cx="140" cy="534" r="6" fill="#b03a2e"/>
+<text x="140" y="569" text-anchor="middle" font-size="12">3/8: FAIL</text>
+<circle data-case="robust_fail" data-pitch="1/2" data-exit="1" cx="440" cy="534" r="6" fill="#b03a2e"/>
+<text x="440" y="569" text-anchor="middle" font-size="12">1/2: FAIL</text>
+<circle data-case="robust_fail" data-pitch="5/8" data-exit="1" cx="740" cy="534" r="6" fill="#b03a2e"/>
+<text x="740" y="569" text-anchor="middle" font-size="12">5/8: FAIL</text>
+<text x="30" y="625" font-size="12">Intervals use exact rational linear geometry; only the three shown pitches per row are executed.</text>
+<text x="30" y="645" font-size="12">No exhaustive floating-point, camera, perspective, subpixel or factory-accuracy claim.</text>
+</g></svg>

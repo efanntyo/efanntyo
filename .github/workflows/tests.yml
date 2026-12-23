@@ -156,6 +156,8 @@ jobs:
         run: python experiments/dimensional-inspection/evaluate.py --check
       - name: Verify synthetic pitch sensitivity against actual CLI
         run: python experiments/dimensional-inspection/calibration.py --check
+      - name: Verify regenerated calibration interval chart
+        run: python experiments/dimensional-inspection/render_calibration.py --check
       - name: Verify exact inspection rasters and observed CLI outcomes
         run: python experiments/dimensional-inspection/render_demo.py --check
 

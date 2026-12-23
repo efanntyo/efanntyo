@@ -665,3 +665,12 @@ Reproduced invalid generator horizons/counts accepted silently or producing inci
 Read full recent Undici 6409/no replies and 6406/no replies. Reports already supply complete compressed/uncompressed/timing and HTTP/1-versus-2 controls/diagnoses; no distinct independently verified additional case prepared. PR 67 freshly open/unmerged/no discussion. New 0; morning 0/2; day 0/5 so far, five remaining. No posting attempt/new 403 claim/useful distinct unsent draft, duplicate diagnosis or quota filler; recipient restrictions retained.
 
 Preserve yesterday's LMS/inspection changes and all maintenance tracks, six showcases, today's separate consolidated review and 26 December target. No duplicate repo/task/schedule, fork edit or LinkedIn publication.
+
+
+## Consolidated review — 23 December 2026
+
+[Verified comparison/decision](reviews/2026-12-23-portfolio-review.md), [head/CI](reviews/2026-12-23-head-ci.json), [public metrics](reviews/2026-12-23-portfolio-evidence.json) and [primary sources](reviews/2026-12-23-primary-sources.json) retain six showcases/nine planning plus contribution fork. Gymflex 54/nine, LMS 37/five and maintenance 110 reflect actual daily repairs/demo evidence; no baseline failing CI observed. Morning generator fix and 11 unchanged reports preserved. Followers 0/following 1/public repos 16 and all stars/forks 0 unchanged from 20 December; traffic unavailable (unauthenticated 401/unsupported connector), adoption unavailable, no window arithmetic/growth promise.
+
+Implemented real-evidence pitch visualization for the existing 26 December candidate: all 12 CLI cases/full typed JSON checked before four SVG panels. Ideal interval bars and actual sampled outcomes remain distinct; no physical calibration/exhaustive-float claim. Three added controls cover exact geometry/outcomes, portable tampered JSON/SVG refusal/caller preservation and copied always-pass runtime ; 28 candidate methods. Expanded local export 25 files/28 methods and prior full commands verified; exporter regression retains old pins. New workflow step checks the complete saved chart. Core C++/study JSON/459-case result/previous SVG/notices unchanged.
+
+Fresh official OpenCV/Qdrant/oasdiff release/PR evidence and owner CV retain candidate fit/differentiation; no verified Trending or historical-star trend claim. Final source/license pin, standalone publication/own CI and fresh remote acceptance remain pending. Existing daily/weekly tracks and 26 December review/delivery retained. No community post/quota entry, new repo/task/schedule or LinkedIn publication.

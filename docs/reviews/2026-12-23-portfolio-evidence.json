@@ -1,0 +1,146 @@
+{
+  "checked_at_wib": "2026-12-23T09:11:22.349048+07:00",
+  "account": {
+    "login": "efanntyo",
+    "id": 85188226,
+    "followers": 0,
+    "following": 1,
+    "public_repos": 16
+  },
+  "public_repositories": [
+    {
+      "full_name": "efanntyo/api-contract-change-lab",
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-19T03:13:24Z"
+    },
+    {
+      "full_name": "efanntyo/efanntyo",
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-23T01:06:16Z"
+    },
+    {
+      "full_name": "efanntyo/gymfelx-Mobile-",
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-11-29T16:23:25Z"
+    },
+    {
+      "full_name": "efanntyo/gymflex-admin-panel-",
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-11-29T16:23:48Z"
+    },
+    {
+      "full_name": "efanntyo/gymflex-localadminpanel-",
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-11-29T16:24:11Z"
+    },
+    {
+      "full_name": "efanntyo/gymflex-server-",
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-21T12:04:40Z"
+    },
+    {
+      "full_name": "efanntyo/Laundry-flutter-",
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-11-29T18:09:27Z"
+    },
+    {
+      "full_name": "efanntyo/LMS-laravel-",
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-22T12:04:55Z"
+    },
+    {
+      "full_name": "efanntyo/PHP-PDF-processing-",
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-11-29T18:09:33Z"
+    },
+    {
+      "full_name": "efanntyo/python-data-quality-lab",
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-06T12:06:48Z"
+    },
+    {
+      "full_name": "efanntyo/rank_bm25",
+      "fork": true,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-11-29T18:27:28Z"
+    },
+    {
+      "full_name": "efanntyo/Videbuck-mobile-",
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-11-29T18:09:06Z"
+    },
+    {
+      "full_name": "efanntyo/videbuck-web-",
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-11-29T18:09:22Z"
+    },
+    {
+      "full_name": "efanntyo/videbucks-admin-",
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-11-29T18:09:12Z"
+    },
+    {
+      "full_name": "efanntyo/videbucks-server-",
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-11-29T18:09:17Z"
+    },
+    {
+      "full_name": "efanntyo/webhook-failure-lab",
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-12T01:10:33Z"
+    }
+  ],
+  "traffic": {
+    "views": {
+      "available": false,
+      "error": "HTTPError: HTTP Error 401: Unauthorized",
+      "note": "Unauthenticated public request; not proof of authenticated Insights permissions. Connector rejects traffic endpoint as unsupported."
+    },
+    "clones": {
+      "available": false,
+      "error": "HTTPError: HTTP Error 401: Unauthorized",
+      "note": "Unauthenticated public request; not proof of authenticated Insights permissions. Connector rejects traffic endpoint as unsupported."
+    }
+  },
+  "sources": [
+    "https://api.github.com/users/efanntyo",
+    "https://api.github.com/users/efanntyo/repos?per_page=100&type=owner"
+  ],
+  "externally_merged_authored_pr_search": {
+    "query": "author:efanntyo is:pr is:merged -user:efanntyo",
+    "total_count": 0,
+    "incomplete_results": false,
+    "urls": []
+  }
+}

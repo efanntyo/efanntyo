@@ -1,0 +1,42 @@
+{
+  "checked_date_wib": "2026-12-23",
+  "interpretation": "Current official releases and recent engineering participation; not verified Trending, star growth, demand or our benchmark results.",
+  "sources": [
+    {
+      "source": "OpenCV 5.1.0",
+      "url": "https://github.com/opencv/opencv/releases/tag/5.1.0",
+      "title": "OpenCV 5.1.0",
+      "published_at": "2026-11-06T09:58:19Z",
+      "created_at": "2026-11-05T13:13:04Z",
+      "state": null,
+      "merged": null
+    },
+    {
+      "source": "OpenCV PR31804",
+      "url": "https://github.com/opencv/opencv/pull/31804",
+      "title": "dnn: validate Correlation layer shape, dtype and geometry bounds",
+      "published_at": null,
+      "created_at": "2026-12-20T00:08:27Z",
+      "state": "open",
+      "merged": false
+    },
+    {
+      "source": "Qdrant 1.20.4",
+      "url": "https://github.com/qdrant/qdrant/releases/tag/v1.20.4",
+      "title": "v1.20.4",
+      "published_at": "2026-12-15T13:04:42Z",
+      "created_at": "2026-12-15T11:23:12Z",
+      "state": null,
+      "merged": null
+    },
+    {
+      "source": "oasdiff 1.46.0",
+      "url": "https://github.com/oasdiff/oasdiff/releases/tag/v1.46.0",
+      "title": "v1.46.0",
+      "published_at": "2026-12-16T22:28:37Z",
+      "created_at": "2026-12-16T22:15:36Z",
+      "state": null,
+      "merged": null
+    }
+  ]
+}

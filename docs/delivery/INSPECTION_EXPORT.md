@@ -46,3 +46,8 @@ The candidate's 22 methods remain separate from these seven exporter methods. Ex
 ## 22 December expanded candidate rehearsal
 
 The separate [pitch study](../../experiments/dimensional-inspection/CALIBRATION.md) adds four candidate files. An isolated local synthetic Git snapshot of the expanded candidate exported **22 files** and passed **25 methods** plus the existing complete demo/evaluation/visual commands. This is build/export evidence, not a standalone publication. The exporter regression now checks the exact 18/22-file and 22/25-method layouts according to whether the selected immutable snapshot includes the calibration study; old pinned rehearsal commands above remain valid. The final delivery still needs a fresh public source/license pin and its own successful CI/remote acceptance.
+
+
+## 23 December chart package
+
+The [verified pitch chart](../../experiments/dimensional-inspection/CALIBRATION.md#verified-interval-visualization--23-december) adds three candidate files. An isolated local synthetic Git snapshot exported 25 files and passed 28 candidate methods plus the original complete command checks. Export tests retain exact historical 18/22-file, 22/25-method layouts and recognize the chart package 25/28. This is a rehearsal, not a published standalone matrix; final immutable source/license pin and actual own CI/remote acceptance remain required.

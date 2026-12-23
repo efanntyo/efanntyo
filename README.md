@@ -102,3 +102,5 @@ My [Freelancer profile](https://www.freelancer.com/u/efanntyo) shows a 4.9/5 rat
 The [pinned contract-lab exporter](docs/delivery/CONTRACT_EXPORT.md) preserves reproducible historical source extraction. Standalone publication and its own matrix are now verified in the delivery review.
 
 LMS now [rejects invalid UTF-8 query bytes before retrieval](https://github.com/efanntyo/LMS-laravel-/blob/main/docs/HTTP_SERVICE.md#22-december--strict-query-utf-8-decoding), while preserving valid encoded Unicode and prior evaluation outputs. Run `python demo_query_encoding.py` in LMS for the [portable real-service walkthrough](https://github.com/efanntyo/LMS-laravel-/blob/main/docs/QUERY_ENCODING_DEMO.md), including complete output and verified child cleanup.
+
+The existing 26 December [dimensional-inspection candidate](experiments/dimensional-inspection/README.md) now includes a [verified pitch-interval chart](experiments/dimensional-inspection/CALIBRATION.md#verified-interval-visualization--23-december). It distinguishes ideal-model bounds from 12 actual CLI outcomes and remains incubation, separate from the six delivered labs above.

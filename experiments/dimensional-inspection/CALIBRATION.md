@@ -29,6 +29,21 @@ The nominal result alone misses both kinds of sensitivity: a nominal pass can fa
 
 ## Controls and limits
 
-Three regression methods check the complete generated report/labels, real portable `--check` with retained caller/fixture bytes and damaged saved evidence, and an actually compiled always-pass C++ mutant rejected by the oracle. False evidence exits nonzero with no success stdout; a timeout is not accepted as success. The candidate suite now contains **25 methods**.
+Three regression methods check the complete generated report/labels, real portable `--check` with retained caller/fixture bytes and damaged saved evidence, and an actually compiled always-pass C++ mutant rejected by the oracle. False evidence exits nonzero with no success stdout; a timeout is not accepted as success. At the pitch-study increment the candidate suite contained **25 methods**.
 
 Original synthetic fixtures and code under the profile MIT license; no upstream implementation, external data or client material. Physical calibration, real images, lens/perspective errors, subpixel edges and independent factory evaluation remain pending. Standalone publication/own CI for the existing 26 December target remain separate gates.
+
+
+## Verified interval visualization — 23 December
+
+![Ideal pitch intervals and twelve checked actual CLI pass/fail outcomes](calibration.svg)
+
+```sh
+python3 experiments/dimensional-inspection/render_calibration.py --check
+# Emit regenerated SVG to stdout:
+python3 experiments/dimensional-inspection/render_calibration.py
+```
+
+The renderer compiles/executes all 12 study cases, checks the complete typed saved JSON via exact serialization, then draws four panels on the same 3/8..5/8 pitch axis. Blue intervals are the exact ideal-model acceptable set clipped to the chosen domain; a single acceptable pitch is drawn as a point-width line. A null set is labeled explicitly. Circles/labels show actual sampled pass/fail decisions, and a dashed guide marks nominal pitch. Thus interval reasoning and sampled evidence remain visibly distinct. Ideal intervals do not establish exhaustive floating-point behavior or physical uncertainty.
+
+Three additional controls check every point's case/pitch/exit/color/coordinates and ideal interval endpoints; portable real checking/caller preservation plus damaged or type-coerced JSON/SVG refusal without replacement or success stdout; and a copied always-pass C++ runtime rejected before any chart-success output. Candidate total: 28 methods. XML geometry/text are deterministic; font rasterization may differ between viewers. The original C++ runtime, raster, JSON study, 459-case protocol and prior SVG remain unchanged.
