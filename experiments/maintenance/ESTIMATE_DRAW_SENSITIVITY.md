@@ -44,3 +44,25 @@ These intervals cross zero. That does **not** demonstrate equivalence, sufficien
 Four methods independently reconstruct workload-level contrast/bootstrap arithmetic, check exact nested source preservation and detached report configuration, reject changed/missing/duplicate workload/prefix/configuration/summary records, refuse invalid draw-count settings before scheduling, and run the real portable CLI with retained caller files and corrupted current/historical evidence. Failures print no success stdout and do not replace evidence. The first small-case count assertion was corrected from 36 to 21 after counting its 3-workload/one-amplitude sources; this did not change analysis or saved results.
 
 Source scheduler/generator/bootstrap/RNG namespace and all historical reports/charts remain unchanged. New code/report/tests use original synthetic data and the profile MIT license. No new dependencies, upstream code, confidential company data or historical client-delivery claim. This is a finite draw-count sensitivity increment; operational validation, independent error calibration and justified inner/hierarchical uncertainty remain pending.
+
+
+## Verified interval figure — 23 December
+
+![All paired draw-count contrasts across three capacities and three wait metrics](estimate_draw_sensitivity.svg)
+
+Use the existing optional plotting environment (the simulation/evaluator itself remains standard-library only):
+
+```sh
+python3 -m pip install -r experiments/maintenance/requirements-plot.txt
+python3 experiments/maintenance/plot_estimate_draw_sensitivity.py --check
+# Regenerate the SVG; optional PNG is only a local preview:
+python3 experiments/maintenance/plot_estimate_draw_sensitivity.py --preview /tmp/draw-sensitivity.png
+```
+
+The plotter reruns all 6,570 scheduled scenarios via the actual evaluator, verifies the complete typed compact report and historical five-draw source, then draws all 12 paired count contrasts for all three metrics: 36 points/intervals across nine panels. No summary or unplotted workload row is trusted alone. Panels use different x scales; every panel includes a zero reference. Labels identify count 10/20 minus 5 and amplitude 25/50%; numeric labels are point estimates, not bounds.
+
+Reported all-zero panels use a symmetric ±0.05-minute display axis with an explicit all-zero label, avoiding misleading tiny auto-scaled axes. No reported value is altered. Circles/squares distinguish amplitudes and blue/orange distinguish draw counts. Whiskers remain pointwise 95% bootstrap across 30 workload means; no pooling, equivalence, convergence, individual-job or operational forecast claim. The rows are correlated and not simultaneous bands.
+
+`--check` compares regenerated SVG bytes and writes nothing. Without it, the fixed SVG is regenerated only after evidence validation; `--preview` optionally writes a PNG. Matplotlib 3.10.8 is the existing optional pin, not a new dependency. Three regression methods verify selected data against the full actual report, exact known contrast/interval and cohort coverage; real portable checking/caller preservation plus SVG interpretation labels; and changed unplotted workload evidence, historical source or SVG rejected without replacement/success stdout. Maintenance runtime, RNG/bootstrap, all JSON reports, historical figures and inference protocol remain unchanged.
+
+For three technicians at ±50%, the already-recorded 20-minus-5 mean-wait contrast is +0.0601 minutes with pointwise interval [0.0205,0.1033], while long-job mean wait is −0.1265 with [-0.2262,−0.0356]; maximum wait is −0.1556 with [-0.8576,0.4921]. The figure exposes these mixed finite-count changes; correlated multiple comparisons and conditional synthetic noise prevent a universal accuracy/staffing conclusion.

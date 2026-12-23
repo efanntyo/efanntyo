@@ -92,6 +92,7 @@ jobs:
       - run: python experiments/maintenance/plot_thresholds.py --check
       - run: python experiments/maintenance/plot_estimate_errors.py --check
       - run: python experiments/maintenance/plot_estimate_severity_contrast.py --check
+      - run: python experiments/maintenance/plot_estimate_draw_sensitivity.py --check
 
   webhook-export:
     runs-on: ubuntu-latest
