@@ -1,5 +1,24 @@
 # Replicated estimate-error severity study
 
+## Explicit error-stream selection — 24 December 2026
+
+The estimator API and real CLI now accept an optional nonnegative integer stream selector:
+
+```sh
+# Historical protocol and complete saved report remain unchanged:
+python3 experiments/maintenance/estimate_replications.py
+# A separately named error draw set, keeping the same 30 workloads:
+python3 experiments/maintenance/estimate_replications.py --noise-stream 0
+python3 experiments/maintenance/estimate_replications.py --noise-stream 1
+python3 -m unittest discover -s experiments/maintenance -p test_noise_stream.py -v
+```
+
+Python callers use `run_experiment(..., noise_stream=0)` or `estimates_for(..., noise_stream=0)`. Both arguments are keyword-only. Omitted/`None` preserves the exact original RNG strings, configuration keys, scenarios and serialized default report. Explicit **0 is a new stream**, not an alias for omission. Its key is `maintenance-estimate-severity-v1:{seed}:{replicate}:stream:{noise_stream}`. The report adds `configuration.noise_stream` and records that complete protocol. A selected stream is deterministic; amplitudes and capacities still share sign draws within each workload/replicate. Workload generation, arrivals, actual repairs, perfect controls, bootstrap seed and workload-level averaging remain unchanged.
+
+This enables future checks with fresh named error draws rather than repeatedly extending only the historical prefix. Different names are separately seeded pseudorandom streams, **not proof of statistical independence**. This increment does not select adequate draw counts, estimate Monte Carlo error, provide hierarchical intervals, expand the 30-workload cohort or establish convergence. Do not pool stream reports as independent workload samples. Keep paired workload/control identity visible in any later cross-stream analysis. The existing nested sensitivity checker rejects mismatched source configurations instead of mixing namespaces.
+
+Boolean/negative/non-integer selectors fail before workload generation in the Python API. Invalid CLI values exit 2 with no JSON; no output file is opened. The CLI's full report goes to stdout and runs from another cwd. Four added methods cover exact RNG keys and severity pairing, unchanged workload/control/repair records and inference counts, early invalid-input rejection, and actual portable CLI/full-report equality plus caller-file retention. The default five-draw report and every earlier saved result/figure are retained. These are original synthetic portfolio controls, with no dependency/upstream code or client-history change.
+
 Python 3.11+, standard library only, from the profile root:
 
 ```sh

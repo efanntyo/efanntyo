@@ -1,4 +1,5 @@
 """Paired severity sweep with workload-level, not replicate-level, inference."""
+import argparse
 import json
 import random
 from statistics import mean
@@ -9,16 +10,26 @@ from policy_comparison import digest
 from simulate import events
 
 
-def estimates_for(jobs, seed, replicate, amplitude):
+def validate_noise_stream(noise_stream):
+    if noise_stream is not None and (type(noise_stream) is not int or noise_stream < 0):
+        raise ValueError('noise_stream must be None or a nonnegative plain integer')
+
+
+def estimates_for(jobs, seed, replicate, amplitude, *, noise_stream=None):
+    validate_noise_stream(noise_stream)
     if (type(seed) is not int or type(replicate) is not int or replicate < 0
             or type(amplitude) not in (int, float) or not 0 <= amplitude < 1):
         raise ValueError('integer seed/nonnegative replicate and finite amplitude in [0,1) required')
-    rng = random.Random(f'maintenance-estimate-severity-v1:{seed}:{replicate}')
+    key = f'maintenance-estimate-severity-v1:{seed}:{replicate}'
+    if noise_stream is not None:
+        key += f':stream:{noise_stream}'
+    rng = random.Random(key)
     return [duration * (1 + amplitude * rng.choice((-1, 1))) for _, duration in jobs]
 
 
 def run_experiment(seeds=range(30), technicians=(1, 2, 3), replicates=5,
-                   amplitudes=(0.25, 0.5), resamples=2000):
+                   amplitudes=(0.25, 0.5), resamples=2000, *, noise_stream=None):
+    validate_noise_stream(noise_stream)
     seeds, technicians, amplitudes = list(seeds), list(technicians), list(amplitudes)
     if (len(seeds)<2 or any(type(s) is not int for s in seeds) or len(set(seeds))!=len(seeds)
             or not technicians or any(type(n) is not int or n<1 for n in technicians)
@@ -46,7 +57,7 @@ def run_experiment(seeds=range(30), technicians=(1, 2, 3), replicates=5,
             controls[n]=scenario([d for _,d in jobs],n,0,None);scenarios.append(controls[n])
         for amplitude in amplitudes:
             for replicate in range(replicates):
-                estimates=estimates_for(jobs,seed,replicate,amplitude)
+                estimates=estimates_for(jobs,seed,replicate,amplitude,noise_stream=noise_stream)
                 for n in technicians:scenarios.append(scenario(estimates,n,amplitude,replicate))
         averaged=[]
         for amplitude in amplitudes:
@@ -65,13 +76,31 @@ def run_experiment(seeds=range(30), technicians=(1, 2, 3), replicates=5,
                            if s['amplitude']==amplitude and s['technicians']==n) for r in runs]
             summary.append({'amplitude':amplitude,'technicians':n,'workload_count':len(seeds),
                             'metrics':{m:bootstrap_mean([s['metrics'][m] for s in selected],resamples) for m in METRICS}})
-    return {'schema_version':1,'synthetic':True,'configuration':{
+    report = {'schema_version':1,'synthetic':True,'configuration':{
         'seeds':seeds,'technicians':technicians,'amplitudes':amplitudes,'error_replicates':replicates,
         'jobs_per_seed':40,'horizon_minutes':480,'threshold_minutes':60,
         'bootstrap_resamples':resamples,'bootstrap_seed':20261130,
         'rng_protocol':'Random string maintenance-estimate-severity-v1:seed:replicate; shared signs across amplitudes/capacities',
         'comparison':'replicate-mean paired change versus perfect per workload, then pointwise percentile bootstrap across workload seeds; finite error average, not nested bootstrap or individual bounds'},
         'summary':summary,'runs':runs}
+    if noise_stream is not None:
+        report['configuration']['noise_stream'] = noise_stream
+        report['configuration']['rng_protocol'] = (
+            'Random string maintenance-estimate-severity-v1:seed:replicate:stream:noise_stream; '
+            'shared signs across amplitudes/capacities')
+    return report
 
 
-if __name__=='__main__':print(json.dumps(run_experiment(),indent=2,allow_nan=False))
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--noise-stream', type=int, default=None,
+                        help='nonnegative error-stream selector; omitted preserves legacy draws')
+    args = parser.parse_args()
+    try:
+        report = run_experiment(noise_stream=args.noise_stream)
+    except ValueError as error:
+        parser.error(str(error))
+    print(json.dumps(report,indent=2,allow_nan=False))
+
+
+if __name__=='__main__':main()
