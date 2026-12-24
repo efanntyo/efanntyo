@@ -1,0 +1,69 @@
+{
+  "checked_date_wib": "2026-12-24",
+  "upstream_commit": "b4bb79874b7f76de92a4df1e61b480da5aa087ab",
+  "node": "24.24.0",
+  "undici": "8.14.1",
+  "upstream_unmodified": {
+    "exit_code": 1,
+    "stdout": {
+      "node": "v24.24.0",
+      "undici": "8.14.1",
+      "rows": [
+        {
+          "status": 200,
+          "length": null,
+          "revision": "initial",
+          "body": "asd",
+          "hits": 1
+        },
+        {
+          "status": 200,
+          "length": null,
+          "revision": "initial",
+          "body": "asd",
+          "hits": 2
+        },
+        {
+          "status": 200,
+          "length": "3",
+          "revision": "fresh",
+          "body": "asd",
+          "hits": 2
+        }
+      ]
+    },
+    "failure": "Expected cached Content-Length to remain absent; actual fresh value 3"
+  },
+  "temporary_local_filter": {
+    "exit_code": 0,
+    "stdout": {
+      "node": "v24.24.0",
+      "undici": "8.14.1",
+      "rows": [
+        {
+          "status": 200,
+          "length": null,
+          "revision": "initial",
+          "body": "asd",
+          "hits": 1
+        },
+        {
+          "status": 200,
+          "length": null,
+          "revision": "initial",
+          "body": "asd",
+          "hits": 2
+        },
+        {
+          "status": 200,
+          "length": null,
+          "revision": "fresh",
+          "body": "asd",
+          "hits": 2
+        }
+      ]
+    },
+    "source_restored": true
+  },
+  "scope": "Original synthetic loopback control. Not an upstream full-suite run or execution/acceptance of PR6453."
+}

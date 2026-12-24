@@ -468,6 +468,20 @@
       "evidence": "Unmodified v6.x9be89b8070bb8ea787016f866dbaf767406bfae1/6.29.2 on Node24.24.0/Linux; four cases, three repetitions each, full event assertions. Original harness/saved results in docs/community/reproductions/undici-6375-error-paths.*.",
       "delivery": "Integration returned403, then verified efanntyo browser published once. UI permalink/body/author and connector readback verified. AI-assistance disclosure included; no proposed-fix/full-suite/merge claim.",
       "verified": true
+    },
+    {
+      "date_wib": "2026-12-24",
+      "time_wib": "08:07:53",
+      "repository": "nodejs/undici",
+      "thread": "Issue #6452 / existing fix PR #6453",
+      "url": "https://github.com/nodejs/undici/issues/6452#issuecomment-8015551252",
+      "thread_created_at": "2026-12-23T20:40:49Z",
+      "checked_at_wib": "2026-12-24T08:08:05+07:00",
+      "priority_signal": "New same-day cache/header correctness issue with linked fix PR6453 created2026-12-23T20:41:04Z; backend/HTTP testing fit. Engineering activity, not verified Trending/star growth.",
+      "contribution": "Added independently executed absent-to-present Content-Length control with a standards-conforming304 length and observed cache-stream finish gates, complementing existing replacement test.",
+      "evidence": "Node24.24.0/Undici8.14.1 at b4bb79874b7f76de92a4df1e61b480da5aa087ab; actual portable synthetic SWR control fails on unmodified source and passes with temporary length-only local filter. Bodies/revision/origin-count controls retained; source restored. Full script/output/guide in docs/community/reproductions/2026-12-24-undici-6452.*. Actual PR branch/full upstream suite not executed.",
+      "delivery": "Integration403; verified efanntyo browser submitted once. Persisted UI permalink/body/author and connector readback/time verified. Existing PR6453/full two-file diff/all no comments read before posting. No competing PR, promotional link or duplicate issue/PR comment.",
+      "verified": true
     }
   ],
   "pull_requests": [
@@ -2406,6 +2420,38 @@
         "No quota filler or duplicate diagnosis"
       ],
       "outcome": "New 0; evening 0/1; final journal day 0/5, shortfall5. PR67 freshly open/unmerged/no issue/review comments. No posting attempt/new403 claim/useful distinct unsent draft, contribution-fork modification or LinkedIn publication; prior-day comments excluded."
+    },
+    {
+      "date_wib": "2026-12-24",
+      "checked_at_wib": "2026-12-24T08:08:05+07:00",
+      "session": "morning",
+      "new_verified_comments": 1,
+      "morning_target": 2,
+      "daily_verified_comments": 1,
+      "daily_target": 5,
+      "candidates": [
+        {
+          "repository": "nodejs/undici",
+          "number": 6452,
+          "url": "https://github.com/nodejs/undici/issues/6452",
+          "thread_created_at": "2026-12-23T20:40:49Z",
+          "signal": "New report and linked same-day fix PR6453; relevant backend/header-boundary activity, not verified Trending/star growth.",
+          "decision": "Full issue/zero comments and linked PR description/zero comments/two-file diff read. Executed distinct valid-origin absent-header control and temporary local filter. One verified comment8015551252."
+        },
+        {
+          "repository": "python-jsonschema/jsonschema",
+          "number": 1619,
+          "url": "https://github.com/python-jsonschema/jsonschema/issues/1619",
+          "thread_created_at": "2026-12-20T15:09:16Z",
+          "signal": "Recent Python resolver-scope correctness report and concrete contributor branch. Engineering activity, not verified trend.",
+          "decision": "Full report/all one correct-repository comment read. Existing partial fix and remaining gap already documented; no independently validated new case/competing patch or duplicate reply."
+        }
+      ],
+      "restrictions_honored": [
+        "CPython/pytest/pluggy/Pallets/SciPy/Fastify/Pydantic recipient boundaries retained",
+        "No competing PR or quota filler"
+      ],
+      "outcome": "New1; morning1/2, shortfall1; day1/5 so far, four remaining. PR67 freshly open/unmerged/no discussion. Integration403 resolved using existing verified browser; no login/permission change. No new task/repo/schedule, fork edit or LinkedIn publication."
     }
   ]
 }
