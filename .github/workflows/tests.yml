@@ -35,6 +35,10 @@ jobs:
         run: |
           python experiments/maintenance/demo_estimate_replications.py > /tmp/maintenance-error-replicates.json
           diff -u experiments/maintenance/estimate_replication_demo.json /tmp/maintenance-error-replicates.json
+      - name: Verify real CLI noise-stream walkthrough
+        run: |
+          python experiments/maintenance/demo_noise_stream.py > /tmp/maintenance-noise-stream.json
+          diff -u experiments/maintenance/noise_stream_demo_results.json /tmp/maintenance-noise-stream.json
       - name: Verify nested noise-draw sensitivity and historical five-draw evidence
         run: python experiments/maintenance/estimate_draw_sensitivity.py --check
       - name: Reproduce multi-seed results

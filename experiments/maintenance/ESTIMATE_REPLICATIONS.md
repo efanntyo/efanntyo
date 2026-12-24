@@ -2,6 +2,18 @@
 
 ## Explicit error-stream selection — 24 December 2026
 
+### One-command real-CLI walkthrough
+
+```sh
+python3 experiments/maintenance/demo_noise_stream.py
+```
+
+Python 3.11+, standard library only; no installation, manual server, plotting package or fixed working directory is required. The command runs the actual replication CLI in three owned subprocesses: historical omission, stream 0 and stream 1. Each report contains 990 scenarios. It verifies the entire historical stdout against saved evidence, selected metadata, all 30 paired workload hashes/perfect controls/actual-repair totals, distinct default error-draw sets, and CLI rejection of `-1`/`true` with no JSON. Every full report is hashed, including unplotted records, and the complete compact result must match the [saved output](noise_stream_demo_results.json) before any success is printed.
+
+Expected output has `checks_passed: true`, three report hashes, `total_scheduled_scenarios: 2970`, and `workload_inference_units_per_report: 30`. **The same 30 workloads are reused; this is not 90 independent workloads.** Hash comparison checks same-author reproducibility, not authenticated historical execution, statistical independence or adequate draw counts. No new uncertainty estimate is calculated. Each child is bounded to 60 seconds, output is captured before verification, and the script opens no report output file. Caller files are left intact. To retain stdout, choose a new output path yourself; ordinary shell redirection has its usual overwrite behavior.
+
+Three regression methods check complete portable output/caller retention, changed or Boolean-coerced saved evidence refusing success without replacement, and actual copied runtime mutants that ignore a selector or corrupt a late stream-1 trace record. Run `python3 -m unittest discover -s experiments/maintenance -p test_demo_noise_stream.py -v`. The existing CI job also compares the real command's complete stdout to the saved output. Original estimator, RNG, source reports and earlier figures are unchanged by this walkthrough.
+
 The estimator API and real CLI now accept an optional nonnegative integer stream selector:
 
 ```sh

@@ -1,0 +1,31 @@
+{
+  "checks_passed": true,
+  "synthetic": true,
+  "reports": [
+    {
+      "stream": "legacy",
+      "scenario_count": 990,
+      "full_report_sha256": "79513f2c9c83ec0ca07985be2e04e2e57102f62828553dd0cd18b5d0fbf449b3"
+    },
+    {
+      "stream": 0,
+      "scenario_count": 990,
+      "full_report_sha256": "0ce5f552a953e584e5d5291b9f0cec3f3d841a1c6218a08581542c43ac4b7059"
+    },
+    {
+      "stream": 1,
+      "scenario_count": 990,
+      "full_report_sha256": "36a01fa64d05817f26a6c363234ea8a4b7c5b9c273ca8f38a8b7073f983a4a9f"
+    }
+  ],
+  "total_scheduled_scenarios": 2970,
+  "workload_inference_units_per_report": 30,
+  "historical_complete_stdout_preserved": true,
+  "shared_workloads_perfect_controls_actual_repairs_preserved": true,
+  "distinct_default_error_draw_sets": true,
+  "invalid_cli_selectors_rejected": [
+    "-1",
+    "true"
+  ],
+  "limit": "Same 30 workloads reused, not 90 independent workloads; distinct pseudorandom namespaces do not prove independence, convergence or draw adequacy."
+}

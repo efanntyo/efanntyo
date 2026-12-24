@@ -108,3 +108,5 @@ The existing 26 December [dimensional-inspection candidate](experiments/dimensio
 Gymflex now [checks its managed schema-1 layout before reopening](https://github.com/efanntyo/gymflex-server-/blob/main/docs/DATABASE_SETUP.md#24-december--managed-schema-1-compatibility). Compatible files reopen without DDL, reseeding or a version write; incompatible layouts are rejected with byte/lock-preservation controls. This is a conservative setup boundary, not an upgrade migration or row-integrity guarantee.
 
 Maintenance now supports [explicitly named error streams](experiments/maintenance/ESTIMATE_REPLICATIONS.md#explicit-error-stream-selection--24-december-2026) for later fresh-draw checks. `--noise-stream 0` selects a new recorded namespace; omission preserves the historical report. Stream names do not establish independence or adequate draw counts.
+
+Try `python3 experiments/maintenance/demo_noise_stream.py` for the [self-checking legacy/0/1 stream walkthrough](experiments/maintenance/ESTIMATE_REPLICATIONS.md#one-command-real-cli-walkthrough): actual CLI children, complete report hashes and retained historical controls, with 30 workload inference units per report.
