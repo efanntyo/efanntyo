@@ -1,5 +1,23 @@
 # Finite named-stream/count sensitivity
 
+## Verified interval figure — 25 December evening
+
+![Verified named-stream/count contrasts and conditional workload intervals](stream_count_study.svg)
+
+```sh
+# Existing optional plotting environment; the statistical CLI stays stdlib-only:
+python3 -m pip install -r experiments/maintenance/requirements-plot.txt
+python3 experiments/maintenance/plot_stream_count_study.py --check
+```
+
+The command regenerates all 3,240 study scenarios and the complete historical 990-scenario source, compares full typed report digests, and checks saved SVG bytes. Unplotted workload differences and historical trace-hash rows are verified too. `--check` writes no file and cannot be combined with `--preview`. For an intentional chart refresh use the command without `--check`; an optional `--preview /path/to/preview.png` supports local visual inspection and writes that chosen preview path. It regenerates the SVG only after report verification.
+
+Three panels show all **15 means/pointwise intervals**: four named streams and the mean of those streams for each wait metric. Blue circles are individual stream results; the orange diamond and shaded row are the four-stream average taken within each workload before bootstrapping. All intervals resample 30 workloads, conditional on the chosen stream settings. The zero reference, minutes and differing panel scales are explicit. Points and intervals are separate artists, without assuming the point must lie inside the bootstrap interval. The descriptive min/max ranges below are **not plotted as whiskers**.
+
+The figure does not turn the four namespaces into 120 independent observations or establish independence, equivalence, convergence, draw adequacy or operational calibration. It adds inspectability to the existing finite sensitivity study, not a new numerical result. Original report values/RNG/source cases remain unchanged. The PNG layout preview was visually inspected; the reproducible delivered artifact is SVG with fixed fonts/hash salt/date-free metadata using the existing Matplotlib 3.10.8 pin.
+
+Three added methods cover every selected row/interval, actual portable complete SVG verification and caller preservation, and corrupted unplotted report/history/SVG refusal without rewriting or false success. The existing plotting CI job reruns the tests and full check. This is same-author reproducibility, not authenticated execution evidence.
+
 Implemented 25 December 2026. This extends the existing [nested-count study](ESTIMATE_DRAW_SENSITIVITY.md) with the [explicit stream selector](ESTIMATE_REPLICATIONS.md#explicit-error-stream-selection--24-december-2026), without changing either runtime or historical evidence.
 
 ```sh

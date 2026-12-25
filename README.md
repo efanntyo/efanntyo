@@ -114,3 +114,5 @@ Try `python3 experiments/maintenance/demo_noise_stream.py` for the [self-checkin
 LMS now [validates corpus records before indexing](https://github.com/efanntyo/LMS-laravel-/blob/main/docs/CORPUS_VALIDATION.md), rejecting blank/non-string IDs and malformed required fields before citation failures. Valid rankings, detached evidence and development evaluation results remain unchanged.
 
 The maintenance lab now includes a [finite stream/count study](experiments/maintenance/STREAM_COUNT_STUDY.md): 5 versus 20 draws on four named streams, with paired workload-level summaries and descriptive stream ranges. Run `python3 experiments/maintenance/stream_count_study.py --check`. The 3,240 scheduled cases reuse 30 workloads and do not establish adequate draw counts.
+
+The [verified stream/count figure](experiments/maintenance/STREAM_COUNT_STUDY.md#verified-interval-figure--25-december-evening) now shows each stream and the within-workload selected-stream average separately, with pointwise intervals and explicit scale/inference limits.
