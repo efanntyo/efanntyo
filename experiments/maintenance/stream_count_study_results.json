@@ -1,0 +1,1565 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "configuration": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "technicians": [
+      2
+    ],
+    "amplitudes": [
+      0.5
+    ],
+    "jobs_per_seed": 40,
+    "horizon_minutes": 480,
+    "threshold_minutes": 60,
+    "bootstrap_resamples": 2000,
+    "bootstrap_seed": 20261130,
+    "rng_protocol": "Random string maintenance-estimate-severity-v1:seed:replicate:stream:noise_stream; shared signs across amplitudes/capacities",
+    "comparison": "higher minus lower draw-count mean within stream/workload; average selected streams within workload; pointwise bootstrap across workloads only",
+    "replicate_counts": [
+      5,
+      20
+    ],
+    "baseline_replicates": 5,
+    "streams": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "total_scheduled_scenarios": 3240,
+  "distinct_scheduled_configurations": 2430,
+  "workload_inference_units": 30,
+  "source_evidence": [
+    {
+      "stream": 0,
+      "analysis_sha256": "c3d5827c57e49e4f7fa60465fd5671f74bb30f90ea95069ddafb03d446f77d54",
+      "experiments": [
+        {
+          "replicates": 5,
+          "scenario_count": 180,
+          "source_sha256": "701ea18b4682a4da046c24a8bd2225a97c7298dcf16dbc61c22a644d280079da"
+        },
+        {
+          "replicates": 20,
+          "scenario_count": 630,
+          "source_sha256": "4941a53ac3afcc4d59348de7b1d6c5cf71cfad34a341552343cb87e883f8eff3"
+        }
+      ]
+    },
+    {
+      "stream": 1,
+      "analysis_sha256": "55f7b540d18ce017daf6f6d7d904fb8a10ea43387b26afe125311595bc12c75f",
+      "experiments": [
+        {
+          "replicates": 5,
+          "scenario_count": 180,
+          "source_sha256": "64c1540382b9a84e37cde84fe5d4c44e1c0787f4ff6e83abe81b032f617204cf"
+        },
+        {
+          "replicates": 20,
+          "scenario_count": 630,
+          "source_sha256": "60abd970a7ac611fe9aa5f1a30e32e33de2106fc5136a1a489bb3188fd8c3caa"
+        }
+      ]
+    },
+    {
+      "stream": 2,
+      "analysis_sha256": "cfb812d00cf23724a3aa41137e7e5a31ee5fd07a981d74dfb20e838ad27d954f",
+      "experiments": [
+        {
+          "replicates": 5,
+          "scenario_count": 180,
+          "source_sha256": "c32f77cd1999796385e7ddaa6cc2b2db8f6a12974afb82f47559fea6d3049836"
+        },
+        {
+          "replicates": 20,
+          "scenario_count": 630,
+          "source_sha256": "5b6d08b174ececb83f7b690bd91ab128d693b8073e9f3c31eb51cfef233e4c0c"
+        }
+      ]
+    },
+    {
+      "stream": 3,
+      "analysis_sha256": "ed4ecb2539beff18f4f1d0963f003c8744728f913514495893cccd05691cff0c",
+      "experiments": [
+        {
+          "replicates": 5,
+          "scenario_count": 180,
+          "source_sha256": "47e02e2313158e08e627be121de55e3f3369fd398b25bba22eeaf03f95a9f624"
+        },
+        {
+          "replicates": 20,
+          "scenario_count": 630,
+          "source_sha256": "9622a3928a35ca3906b86f4646ec92478f88c1e55c28bdf3d3662cdbb937bcd7"
+        }
+      ]
+    }
+  ],
+  "per_stream": [
+    {
+      "stream": 0,
+      "paired_count_contrast": {
+        "baseline_replicates": 5,
+        "comparison_replicates": 20,
+        "amplitude": 0.5,
+        "technicians": 2,
+        "workload_count": 30,
+        "metrics": {
+          "mean_wait_minutes_all_arrivals": {
+            "mean": 0.1046,
+            "bootstrap_percentile_95": [
+              -0.0496,
+              0.2603
+            ]
+          },
+          "max_wait_minutes": {
+            "mean": 0.0385,
+            "bootstrap_percentile_95": [
+              -0.5199,
+              0.6043
+            ]
+          },
+          "long_job_mean_wait_minutes": {
+            "mean": -0.2892,
+            "bootstrap_percentile_95": [
+              -0.7048,
+              0.0889
+            ]
+          }
+        }
+      }
+    },
+    {
+      "stream": 1,
+      "paired_count_contrast": {
+        "baseline_replicates": 5,
+        "comparison_replicates": 20,
+        "amplitude": 0.5,
+        "technicians": 2,
+        "workload_count": 30,
+        "metrics": {
+          "mean_wait_minutes_all_arrivals": {
+            "mean": 0.0557,
+            "bootstrap_percentile_95": [
+              -0.0477,
+              0.1639
+            ]
+          },
+          "max_wait_minutes": {
+            "mean": -0.1554,
+            "bootstrap_percentile_95": [
+              -0.912,
+              0.5505
+            ]
+          },
+          "long_job_mean_wait_minutes": {
+            "mean": 0.0838,
+            "bootstrap_percentile_95": [
+              -0.2057,
+              0.3834
+            ]
+          }
+        }
+      }
+    },
+    {
+      "stream": 2,
+      "paired_count_contrast": {
+        "baseline_replicates": 5,
+        "comparison_replicates": 20,
+        "amplitude": 0.5,
+        "technicians": 2,
+        "workload_count": 30,
+        "metrics": {
+          "mean_wait_minutes_all_arrivals": {
+            "mean": -0.0425,
+            "bootstrap_percentile_95": [
+              -0.1547,
+              0.0814
+            ]
+          },
+          "max_wait_minutes": {
+            "mean": -0.4075,
+            "bootstrap_percentile_95": [
+              -1.0122,
+              0.2685
+            ]
+          },
+          "long_job_mean_wait_minutes": {
+            "mean": -0.0407,
+            "bootstrap_percentile_95": [
+              -0.3762,
+              0.276
+            ]
+          }
+        }
+      }
+    },
+    {
+      "stream": 3,
+      "paired_count_contrast": {
+        "baseline_replicates": 5,
+        "comparison_replicates": 20,
+        "amplitude": 0.5,
+        "technicians": 2,
+        "workload_count": 30,
+        "metrics": {
+          "mean_wait_minutes_all_arrivals": {
+            "mean": 0.0183,
+            "bootstrap_percentile_95": [
+              -0.1274,
+              0.1665
+            ]
+          },
+          "max_wait_minutes": {
+            "mean": 0.1709,
+            "bootstrap_percentile_95": [
+              -0.4542,
+              0.8132
+            ]
+          },
+          "long_job_mean_wait_minutes": {
+            "mean": -0.0488,
+            "bootstrap_percentile_95": [
+              -0.3436,
+              0.2434
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "selected_stream_mean_count_change": {
+    "mean_wait_minutes_all_arrivals": {
+      "mean": 0.034,
+      "bootstrap_percentile_95": [
+        -0.0128,
+        0.0826
+      ]
+    },
+    "max_wait_minutes": {
+      "mean": -0.0884,
+      "bootstrap_percentile_95": [
+        -0.4044,
+        0.1877
+      ]
+    },
+    "long_job_mean_wait_minutes": {
+      "mean": -0.0737,
+      "bootstrap_percentile_95": [
+        -0.209,
+        0.0621
+      ]
+    }
+  },
+  "descriptive_range_of_stream_means": {
+    "mean_wait_minutes_all_arrivals": [
+      -0.0425,
+      0.1046
+    ],
+    "max_wait_minutes": [
+      -0.4075,
+      0.1709
+    ],
+    "long_job_mean_wait_minutes": [
+      -0.2892,
+      0.0838
+    ]
+  },
+  "workloads": [
+    {
+      "seed": 0,
+      "stream_count_changes": [
+        {
+          "stream": 0,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.4859999999999993,
+            "max_wait_minutes": 1.209770000000003,
+            "long_job_mean_wait_minutes": 0.02808000000000055
+          }
+        },
+        {
+          "stream": 1,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.44950000000000023,
+            "max_wait_minutes": 0.377715000000002,
+            "long_job_mean_wait_minutes": -0.2571349999999981
+          }
+        },
+        {
+          "stream": 2,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.525500000000001,
+            "max_wait_minutes": 1.1108249999999997,
+            "long_job_mean_wait_minutes": -0.6042950000000005
+          }
+        },
+        {
+          "stream": 3,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.2684999999999993,
+            "max_wait_minutes": 1.3659450000000004,
+            "long_job_mean_wait_minutes": 0.5056100000000012
+          }
+        }
+      ],
+      "mean_across_selected_streams": {
+        "mean_wait_minutes_all_arrivals": -0.20762499999999984,
+        "max_wait_minutes": 1.0160637500000012,
+        "long_job_mean_wait_minutes": -0.0819349999999992
+      }
+    },
+    {
+      "seed": 1,
+      "stream_count_changes": [
+        {
+          "stream": 0,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.15649999999999986,
+            "max_wait_minutes": 1.0422150000000001,
+            "long_job_mean_wait_minutes": -0.23268
+          }
+        },
+        {
+          "stream": 1,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.0794999999999999,
+            "max_wait_minutes": -1.2384499999999994,
+            "long_job_mean_wait_minutes": -0.27961999999999976
+          }
+        },
+        {
+          "stream": 2,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.08450000000000002,
+            "max_wait_minutes": 0.030654999999999433,
+            "long_job_mean_wait_minutes": -0.152555
+          }
+        },
+        {
+          "stream": 3,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.07200000000000017,
+            "max_wait_minutes": 0.7304300000000008,
+            "long_job_mean_wait_minutes": -0.7736049999999998
+          }
+        }
+      ],
+      "mean_across_selected_streams": {
+        "mean_wait_minutes_all_arrivals": -0.0621249999999999,
+        "max_wait_minutes": 0.14121250000000024,
+        "long_job_mean_wait_minutes": -0.3596149999999999
+      }
+    },
+    {
+      "seed": 2,
+      "stream_count_changes": [
+        {
+          "stream": 0,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.054000000000002046,
+            "max_wait_minutes": -0.8444050000000032,
+            "long_job_mean_wait_minutes": 0.13214499999999996
+          }
+        },
+        {
+          "stream": 1,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.6065000000000014,
+            "max_wait_minutes": 0.10339000000000054,
+            "long_job_mean_wait_minutes": -0.36048000000000113
+          }
+        },
+        {
+          "stream": 2,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.07599999999999918,
+            "max_wait_minutes": 0.0781500000000026,
+            "long_job_mean_wait_minutes": -0.152469999999999
+          }
+        },
+        {
+          "stream": 3,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.6704999999999997,
+            "max_wait_minutes": -0.22660499999999661,
+            "long_job_mean_wait_minutes": -1.2315900000000035
+          }
+        }
+      ],
+      "mean_across_selected_streams": {
+        "mean_wait_minutes_all_arrivals": 0.313750000000001,
+        "max_wait_minutes": -0.22236749999999916,
+        "long_job_mean_wait_minutes": -0.40309875000000095
+      }
+    },
+    {
+      "seed": 3,
+      "stream_count_changes": [
+        {
+          "stream": 0,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.25049999999999917,
+            "max_wait_minutes": 0.8529300000000033,
+            "long_job_mean_wait_minutes": -0.45967000000000047
+          }
+        },
+        {
+          "stream": 1,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.3474999999999998,
+            "max_wait_minutes": -3.0922000000000054,
+            "long_job_mean_wait_minutes": -0.06759000000000182
+          }
+        },
+        {
+          "stream": 2,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.33849999999999947,
+            "max_wait_minutes": -1.6991899999999989,
+            "long_job_mean_wait_minutes": -0.5280149999999999
+          }
+        },
+        {
+          "stream": 3,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.2509999999999991,
+            "max_wait_minutes": -2.5621599999999995,
+            "long_job_mean_wait_minutes": 0.32090999999999925
+          }
+        }
+      ],
+      "mean_across_selected_streams": {
+        "mean_wait_minutes_all_arrivals": -0.0023750000000000715,
+        "max_wait_minutes": -1.6251550000000001,
+        "long_job_mean_wait_minutes": -0.18359125000000073
+      }
+    },
+    {
+      "seed": 4,
+      "stream_count_changes": [
+        {
+          "stream": 0,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.16199999999999992,
+            "max_wait_minutes": 3.2024599999999985,
+            "long_job_mean_wait_minutes": 0.02065999999999968
+          }
+        },
+        {
+          "stream": 1,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.026000000000000023,
+            "max_wait_minutes": 4.041095000000001,
+            "long_job_mean_wait_minutes": 0.52308
+          }
+        },
+        {
+          "stream": 2,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.16549999999999998,
+            "max_wait_minutes": -2.4677699999999967,
+            "long_job_mean_wait_minutes": 0.28021000000000007
+          }
+        },
+        {
+          "stream": 3,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.123,
+            "max_wait_minutes": -1.9456999999999967,
+            "long_job_mean_wait_minutes": -0.06653499999999979
+          }
+        }
+      ],
+      "mean_across_selected_streams": {
+        "mean_wait_minutes_all_arrivals": -0.03812500000000002,
+        "max_wait_minutes": 0.7075212500000017,
+        "long_job_mean_wait_minutes": 0.18935375
+      }
+    },
+    {
+      "seed": 5,
+      "stream_count_changes": [
+        {
+          "stream": 0,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.7014999999999996,
+            "max_wait_minutes": -2.4129000000000014,
+            "long_job_mean_wait_minutes": -1.9096600000000001
+          }
+        },
+        {
+          "stream": 1,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.6969999999999996,
+            "max_wait_minutes": 0.2997000000000001,
+            "long_job_mean_wait_minutes": -0.3258699999999992
+          }
+        },
+        {
+          "stream": 2,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.3939999999999997,
+            "max_wait_minutes": -0.37313499999999866,
+            "long_job_mean_wait_minutes": 0.7523300000000006
+          }
+        },
+        {
+          "stream": 3,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -1.0030000000000006,
+            "max_wait_minutes": 2.9330250000000007,
+            "long_job_mean_wait_minutes": 0.5578899999999996
+          }
+        }
+      ],
+      "mean_across_selected_streams": {
+        "mean_wait_minutes_all_arrivals": 0.00037499999999973666,
+        "max_wait_minutes": 0.11167250000000017,
+        "long_job_mean_wait_minutes": -0.2313274999999998
+      }
+    },
+    {
+      "seed": 6,
+      "stream_count_changes": [
+        {
+          "stream": 0,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.1955,
+            "max_wait_minutes": -1.5387750000000011,
+            "long_job_mean_wait_minutes": -0.3336800000000003
+          }
+        },
+        {
+          "stream": 1,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.24899999999999978,
+            "max_wait_minutes": -0.3501550000000013,
+            "long_job_mean_wait_minutes": -0.10428499999999996
+          }
+        },
+        {
+          "stream": 2,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.05400000000000038,
+            "max_wait_minutes": -1.0504049999999996,
+            "long_job_mean_wait_minutes": -0.06356000000000017
+          }
+        },
+        {
+          "stream": 3,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.34099999999999975,
+            "max_wait_minutes": -0.06531999999999982,
+            "long_job_mean_wait_minutes": 0.016424999999999912
+          }
+        }
+      ],
+      "mean_across_selected_streams": {
+        "mean_wait_minutes_all_arrivals": 0.11212499999999997,
+        "max_wait_minutes": -0.7511637500000005,
+        "long_job_mean_wait_minutes": -0.12127500000000013
+      }
+    },
+    {
+      "seed": 7,
+      "stream_count_changes": [
+        {
+          "stream": 0,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.17149999999999976,
+            "max_wait_minutes": 0.274690000000001,
+            "long_job_mean_wait_minutes": -0.3392300000000006
+          }
+        },
+        {
+          "stream": 1,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.11599999999999988,
+            "max_wait_minutes": -2.100445,
+            "long_job_mean_wait_minutes": -0.543825
+          }
+        },
+        {
+          "stream": 2,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.2350000000000001,
+            "max_wait_minutes": -0.8600499999999975,
+            "long_job_mean_wait_minutes": 0.22994500000000073
+          }
+        },
+        {
+          "stream": 3,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.256,
+            "max_wait_minutes": -2.5360300000000016,
+            "long_job_mean_wait_minutes": 0.06029000000000018
+          }
+        }
+      ],
+      "mean_across_selected_streams": {
+        "mean_wait_minutes_all_arrivals": -0.050875000000000115,
+        "max_wait_minutes": -1.3054587499999997,
+        "long_job_mean_wait_minutes": -0.14820499999999992
+      }
+    },
+    {
+      "seed": 8,
+      "stream_count_changes": [
+        {
+          "stream": 0,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -1.0080000000000013,
+            "max_wait_minutes": 0.3444599999999993,
+            "long_job_mean_wait_minutes": 1.0160350000000005
+          }
+        },
+        {
+          "stream": 1,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.5364999999999989,
+            "max_wait_minutes": -0.5576500000000011,
+            "long_job_mean_wait_minutes": -0.25922999999999874
+          }
+        },
+        {
+          "stream": 2,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.5064999999999997,
+            "max_wait_minutes": -0.1255550000000012,
+            "long_job_mean_wait_minutes": 1.0643200000000013
+          }
+        },
+        {
+          "stream": 3,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.11799999999999855,
+            "max_wait_minutes": -0.4883250000000018,
+            "long_job_mean_wait_minutes": 0.42501999999999907
+          }
+        }
+      ],
+      "mean_across_selected_streams": {
+        "mean_wait_minutes_all_arrivals": -0.2150000000000009,
+        "max_wait_minutes": -0.2067675000000012,
+        "long_job_mean_wait_minutes": 0.5615362500000005
+      }
+    },
+    {
+      "seed": 9,
+      "stream_count_changes": [
+        {
+          "stream": 0,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 1.324,
+            "max_wait_minutes": 0.4676399999999987,
+            "long_job_mean_wait_minutes": -3.7502150000000003
+          }
+        },
+        {
+          "stream": 1,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.2634999999999992,
+            "max_wait_minutes": 0.5196850000000013,
+            "long_job_mean_wait_minutes": 0.26339000000000024
+          }
+        },
+        {
+          "stream": 2,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.5745,
+            "max_wait_minutes": 0.6306549999999994,
+            "long_job_mean_wait_minutes": 1.5962500000000004
+          }
+        },
+        {
+          "stream": 3,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.34199999999999897,
+            "max_wait_minutes": 1.9064699999999983,
+            "long_job_mean_wait_minutes": 0.300945
+          }
+        }
+      ],
+      "mean_across_selected_streams": {
+        "mean_wait_minutes_all_arrivals": 0.33874999999999955,
+        "max_wait_minutes": 0.8811124999999994,
+        "long_job_mean_wait_minutes": -0.3974074999999999
+      }
+    },
+    {
+      "seed": 10,
+      "stream_count_changes": [
+        {
+          "stream": 0,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.047499999999999876,
+            "max_wait_minutes": 1.3825700000000003,
+            "long_job_mean_wait_minutes": 0.6673900000000001
+          }
+        },
+        {
+          "stream": 1,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.1595000000000001,
+            "max_wait_minutes": -1.8432099999999991,
+            "long_job_mean_wait_minutes": -0.3650949999999997
+          }
+        },
+        {
+          "stream": 2,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.10900000000000021,
+            "max_wait_minutes": 0.3841499999999982,
+            "long_job_mean_wait_minutes": 0.09559000000000006
+          }
+        },
+        {
+          "stream": 3,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.24549999999999994,
+            "max_wait_minutes": -1.0619249999999978,
+            "long_job_mean_wait_minutes": 0.11058000000000034
+          }
+        }
+      ],
+      "mean_across_selected_streams": {
+        "mean_wait_minutes_all_arrivals": -0.0061249999999998805,
+        "max_wait_minutes": -0.2846037499999996,
+        "long_job_mean_wait_minutes": 0.1271162500000002
+      }
+    },
+    {
+      "seed": 11,
+      "stream_count_changes": [
+        {
+          "stream": 0,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.8624999999999992,
+            "max_wait_minutes": 1.184004999999999,
+            "long_job_mean_wait_minutes": -2.32183
+          }
+        },
+        {
+          "stream": 1,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.028499999999999748,
+            "max_wait_minutes": -1.2999849999999986,
+            "long_job_mean_wait_minutes": 0.47654500000000066
+          }
+        },
+        {
+          "stream": 2,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.1960000000000004,
+            "max_wait_minutes": -0.918515000000002,
+            "long_job_mean_wait_minutes": -0.10282999999999998
+          }
+        },
+        {
+          "stream": 3,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.13949999999999907,
+            "max_wait_minutes": 0.9587400000000006,
+            "long_job_mean_wait_minutes": -1.0448600000000008
+          }
+        }
+      ],
+      "mean_across_selected_streams": {
+        "mean_wait_minutes_all_arrivals": 0.2923749999999997,
+        "max_wait_minutes": -0.018938750000000226,
+        "long_job_mean_wait_minutes": -0.74824375
+      }
+    },
+    {
+      "seed": 12,
+      "stream_count_changes": [
+        {
+          "stream": 0,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.23199999999999998,
+            "max_wait_minutes": 0.32363500000000023,
+            "long_job_mean_wait_minutes": 0.40024500000000085
+          }
+        },
+        {
+          "stream": 1,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.10700000000000154,
+            "max_wait_minutes": -0.07547499999999518,
+            "long_job_mean_wait_minutes": -0.030705000000003313
+          }
+        },
+        {
+          "stream": 2,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.2585000000000022,
+            "max_wait_minutes": -0.16024499999999908,
+            "long_job_mean_wait_minutes": 1.606155000000002
+          }
+        },
+        {
+          "stream": 3,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.2364999999999966,
+            "max_wait_minutes": 0.35285999999999906,
+            "long_job_mean_wait_minutes": -0.03881499999999738
+          }
+        }
+      ],
+      "mean_across_selected_streams": {
+        "mean_wait_minutes_all_arrivals": -0.036750000000001004,
+        "max_wait_minutes": 0.11019375000000126,
+        "long_job_mean_wait_minutes": 0.48422000000000054
+      }
+    },
+    {
+      "seed": 13,
+      "stream_count_changes": [
+        {
+          "stream": 0,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.01949999999999985,
+            "max_wait_minutes": -0.4114249999999977,
+            "long_job_mean_wait_minutes": 0.7529099999999995
+          }
+        },
+        {
+          "stream": 1,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.2609999999999999,
+            "max_wait_minutes": 1.7256899999999957,
+            "long_job_mean_wait_minutes": 0.41393000000000013
+          }
+        },
+        {
+          "stream": 2,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.35949999999999926,
+            "max_wait_minutes": 3.1823799999999984,
+            "long_job_mean_wait_minutes": -0.5274049999999999
+          }
+        },
+        {
+          "stream": 3,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.9840000000000007,
+            "max_wait_minutes": -1.077700000000001,
+            "long_job_mean_wait_minutes": -1.4753700000000014
+          }
+        }
+      ],
+      "mean_across_selected_streams": {
+        "mean_wait_minutes_all_arrivals": 0.09575000000000033,
+        "max_wait_minutes": 0.8547362499999989,
+        "long_job_mean_wait_minutes": -0.2089837500000004
+      }
+    },
+    {
+      "seed": 14,
+      "stream_count_changes": [
+        {
+          "stream": 0,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.1409999999999998,
+            "max_wait_minutes": -4.581069999999999,
+            "long_job_mean_wait_minutes": -0.7871200000000002
+          }
+        },
+        {
+          "stream": 1,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.10649999999999982,
+            "max_wait_minutes": 3.1073750000000007,
+            "long_job_mean_wait_minutes": -0.230545
+          }
+        },
+        {
+          "stream": 2,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.4305000000000001,
+            "max_wait_minutes": 1.149684999999998,
+            "long_job_mean_wait_minutes": -0.32409
+          }
+        },
+        {
+          "stream": 3,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.04849999999999999,
+            "max_wait_minutes": 1.6174099999999996,
+            "long_job_mean_wait_minutes": 0.3732000000000004
+          }
+        }
+      ],
+      "mean_across_selected_streams": {
+        "mean_wait_minutes_all_arrivals": 0.15737499999999993,
+        "max_wait_minutes": 0.3233499999999999,
+        "long_job_mean_wait_minutes": -0.24213874999999993
+      }
+    },
+    {
+      "seed": 15,
+      "stream_count_changes": [
+        {
+          "stream": 0,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.3385000000000007,
+            "max_wait_minutes": -0.9447050000000005,
+            "long_job_mean_wait_minutes": 2.31998
+          }
+        },
+        {
+          "stream": 1,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.045500000000000096,
+            "max_wait_minutes": 1.57042,
+            "long_job_mean_wait_minutes": 0.7703050000000013
+          }
+        },
+        {
+          "stream": 2,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.23099999999999943,
+            "max_wait_minutes": 0.5718300000000014,
+            "long_job_mean_wait_minutes": -0.2630599999999994
+          }
+        },
+        {
+          "stream": 3,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.5014999999999996,
+            "max_wait_minutes": 0.9118000000000024,
+            "long_job_mean_wait_minutes": -0.5102450000000003
+          }
+        }
+      ],
+      "mean_across_selected_streams": {
+        "mean_wait_minutes_all_arrivals": 0.10987499999999961,
+        "max_wait_minutes": 0.5273362500000008,
+        "long_job_mean_wait_minutes": 0.5792450000000005
+      }
+    },
+    {
+      "seed": 16,
+      "stream_count_changes": [
+        {
+          "stream": 0,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.5819999999999994,
+            "max_wait_minutes": 0.07913000000000081,
+            "long_job_mean_wait_minutes": -1.217835
+          }
+        },
+        {
+          "stream": 1,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.14900000000000047,
+            "max_wait_minutes": 2.981655000000002,
+            "long_job_mean_wait_minutes": 2.939635000000001
+          }
+        },
+        {
+          "stream": 2,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.3545000000000007,
+            "max_wait_minutes": -1.1616299999999973,
+            "long_job_mean_wait_minutes": -3.3537349999999995
+          }
+        },
+        {
+          "stream": 3,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.49699999999999944,
+            "max_wait_minutes": 0.8819300000000034,
+            "long_job_mean_wait_minutes": 1.5397900000000009
+          }
+        }
+      ],
+      "mean_across_selected_streams": {
+        "mean_wait_minutes_all_arrivals": -0.03012500000000007,
+        "max_wait_minutes": 0.6952712500000022,
+        "long_job_mean_wait_minutes": -0.023036249999999425
+      }
+    },
+    {
+      "seed": 17,
+      "stream_count_changes": [
+        {
+          "stream": 0,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.1200000000000001,
+            "max_wait_minutes": -0.2581699999999998,
+            "long_job_mean_wait_minutes": 0.8874999999999993
+          }
+        },
+        {
+          "stream": 1,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.3404999999999996,
+            "max_wait_minutes": -0.749279999999998,
+            "long_job_mean_wait_minutes": 0.824055
+          }
+        },
+        {
+          "stream": 2,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.1210000000000011,
+            "max_wait_minutes": -1.3382049999999985,
+            "long_job_mean_wait_minutes": 0.15340500000000046
+          }
+        },
+        {
+          "stream": 3,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.1365000000000003,
+            "max_wait_minutes": 3.8692550000000026,
+            "long_job_mean_wait_minutes": -0.8886099999999995
+          }
+        }
+      ],
+      "mean_across_selected_streams": {
+        "mean_wait_minutes_all_arrivals": -0.05074999999999957,
+        "max_wait_minutes": 0.38090000000000157,
+        "long_job_mean_wait_minutes": 0.24408750000000007
+      }
+    },
+    {
+      "seed": 18,
+      "stream_count_changes": [
+        {
+          "stream": 0,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.03699999999999992,
+            "max_wait_minutes": 1.2384899999999988,
+            "long_job_mean_wait_minutes": 0.038964999999999694
+          }
+        },
+        {
+          "stream": 1,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.41350000000000064,
+            "max_wait_minutes": 1.1851199999999995,
+            "long_job_mean_wait_minutes": 1.138349999999999
+          }
+        },
+        {
+          "stream": 2,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.1574999999999993,
+            "max_wait_minutes": 1.4436799999999996,
+            "long_job_mean_wait_minutes": -1.905315000000001
+          }
+        },
+        {
+          "stream": 3,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.3135000000000008,
+            "max_wait_minutes": -0.28633499999999934,
+            "long_job_mean_wait_minutes": 1.8181900000000004
+          }
+        }
+      ],
+      "mean_across_selected_streams": {
+        "mean_wait_minutes_all_arrivals": -0.13312500000000055,
+        "max_wait_minutes": 0.8952387499999996,
+        "long_job_mean_wait_minutes": 0.27254749999999955
+      }
+    },
+    {
+      "seed": 19,
+      "stream_count_changes": [
+        {
+          "stream": 0,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.19949999999999957,
+            "max_wait_minutes": 2.186444999999998,
+            "long_job_mean_wait_minutes": -1.4317199999999999
+          }
+        },
+        {
+          "stream": 1,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.1234999999999995,
+            "max_wait_minutes": -6.290419999999998,
+            "long_job_mean_wait_minutes": -1.1033549999999996
+          }
+        },
+        {
+          "stream": 2,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.03449999999999953,
+            "max_wait_minutes": -2.8035749999999986,
+            "long_job_mean_wait_minutes": -0.39884499999999967
+          }
+        },
+        {
+          "stream": 3,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.18749999999999956,
+            "max_wait_minutes": 0.3007749999999987,
+            "long_job_mean_wait_minutes": -0.26281
+          }
+        }
+      ],
+      "mean_across_selected_streams": {
+        "mean_wait_minutes_all_arrivals": 0.05725000000000002,
+        "max_wait_minutes": -1.65169375,
+        "long_job_mean_wait_minutes": -0.7991824999999998
+      }
+    },
+    {
+      "seed": 20,
+      "stream_count_changes": [
+        {
+          "stream": 0,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.19650000000000034,
+            "max_wait_minutes": 2.753659999999999,
+            "long_job_mean_wait_minutes": -0.3339650000000005
+          }
+        },
+        {
+          "stream": 1,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.17500000000000004,
+            "max_wait_minutes": -0.5597500000000006,
+            "long_job_mean_wait_minutes": -0.3338299999999994
+          }
+        },
+        {
+          "stream": 2,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.6575000000000009,
+            "max_wait_minutes": -2.873529999999999,
+            "long_job_mean_wait_minutes": -0.5144400000000009
+          }
+        },
+        {
+          "stream": 3,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.09649999999999981,
+            "max_wait_minutes": 2.856029999999998,
+            "long_job_mean_wait_minutes": 0.0575549999999998
+          }
+        }
+      ],
+      "mean_across_selected_streams": {
+        "mean_wait_minutes_all_arrivals": 0.09562500000000007,
+        "max_wait_minutes": 0.5441024999999994,
+        "long_job_mean_wait_minutes": -0.28117000000000025
+      }
+    },
+    {
+      "seed": 21,
+      "stream_count_changes": [
+        {
+          "stream": 0,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.049000000000000155,
+            "max_wait_minutes": -0.35342999999999947,
+            "long_job_mean_wait_minutes": -0.031940000000000704
+          }
+        },
+        {
+          "stream": 1,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.17200000000000015,
+            "max_wait_minutes": -0.11288999999999749,
+            "long_job_mean_wait_minutes": 0.13013500000000044
+          }
+        },
+        {
+          "stream": 2,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.09599999999999986,
+            "max_wait_minutes": 4.884415000000004,
+            "long_job_mean_wait_minutes": -1.10925
+          }
+        },
+        {
+          "stream": 3,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.20350000000000001,
+            "max_wait_minutes": -2.5019300000000015,
+            "long_job_mean_wait_minutes": -1.4088500000000002
+          }
+        }
+      ],
+      "mean_across_selected_streams": {
+        "mean_wait_minutes_all_arrivals": 0.04412499999999997,
+        "max_wait_minutes": 0.4790412500000014,
+        "long_job_mean_wait_minutes": -0.6049762500000001
+      }
+    },
+    {
+      "seed": 22,
+      "stream_count_changes": [
+        {
+          "stream": 0,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.04800000000000004,
+            "max_wait_minutes": -0.6179199999999969,
+            "long_job_mean_wait_minutes": 0.397875
+          }
+        },
+        {
+          "stream": 1,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.3365000000000009,
+            "max_wait_minutes": -3.4198050000000015,
+            "long_job_mean_wait_minutes": -0.25878999999999985
+          }
+        },
+        {
+          "stream": 2,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.6945000000000001,
+            "max_wait_minutes": -2.307315,
+            "long_job_mean_wait_minutes": -0.0881100000000008
+          }
+        },
+        {
+          "stream": 3,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.11550000000000038,
+            "max_wait_minutes": -2.968214999999997,
+            "long_job_mean_wait_minutes": -0.26511000000000084
+          }
+        }
+      ],
+      "mean_across_selected_streams": {
+        "mean_wait_minutes_all_arrivals": 0.10637499999999989,
+        "max_wait_minutes": -2.328313749999999,
+        "long_job_mean_wait_minutes": -0.05353375000000038
+      }
+    },
+    {
+      "seed": 23,
+      "stream_count_changes": [
+        {
+          "stream": 0,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.07250000000000056,
+            "max_wait_minutes": -0.2436599999999984,
+            "long_job_mean_wait_minutes": -0.6961800000000011
+          }
+        },
+        {
+          "stream": 1,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.05900000000000061,
+            "max_wait_minutes": -0.42251999999999873,
+            "long_job_mean_wait_minutes": -0.11169000000000029
+          }
+        },
+        {
+          "stream": 2,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.16149999999999975,
+            "max_wait_minutes": -0.35878999999999484,
+            "long_job_mean_wait_minutes": 0.8156149999999993
+          }
+        },
+        {
+          "stream": 3,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.26349999999999985,
+            "max_wait_minutes": -0.7636250000000004,
+            "long_job_mean_wait_minutes": -0.8004449999999985
+          }
+        }
+      ],
+      "mean_across_selected_streams": {
+        "mean_wait_minutes_all_arrivals": -0.07337499999999961,
+        "max_wait_minutes": -0.4471487499999981,
+        "long_job_mean_wait_minutes": -0.19817500000000016
+      }
+    },
+    {
+      "seed": 24,
+      "stream_count_changes": [
+        {
+          "stream": 0,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.42500000000000027,
+            "max_wait_minutes": -0.06766499999999807,
+            "long_job_mean_wait_minutes": -0.12096000000000018
+          }
+        },
+        {
+          "stream": 1,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.0040000000000000036,
+            "max_wait_minutes": 1.003614999999999,
+            "long_job_mean_wait_minutes": 1.4413400000000003
+          }
+        },
+        {
+          "stream": 2,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.5989999999999995,
+            "max_wait_minutes": -0.18177500000000252,
+            "long_job_mean_wait_minutes": 0.15759000000000123
+          }
+        },
+        {
+          "stream": 3,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.03999999999999826,
+            "max_wait_minutes": 0.5434549999999987,
+            "long_job_mean_wait_minutes": 0.2178150000000012
+          }
+        }
+      ],
+      "mean_across_selected_streams": {
+        "mean_wait_minutes_all_arrivals": -0.05449999999999938,
+        "max_wait_minutes": 0.3244074999999993,
+        "long_job_mean_wait_minutes": 0.42394625000000064
+      }
+    },
+    {
+      "seed": 25,
+      "stream_count_changes": [
+        {
+          "stream": 0,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.5300000000000007,
+            "max_wait_minutes": 1.801169999999999,
+            "long_job_mean_wait_minutes": -0.6587099999999997
+          }
+        },
+        {
+          "stream": 1,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.05949999999999944,
+            "max_wait_minutes": -0.7642650000000017,
+            "long_job_mean_wait_minutes": -2.1819350000000006
+          }
+        },
+        {
+          "stream": 2,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.0974999999999997,
+            "max_wait_minutes": 0.46499999999999986,
+            "long_job_mean_wait_minutes": 0.559134999999999
+          }
+        },
+        {
+          "stream": 3,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.6129999999999987,
+            "max_wait_minutes": -2.125720000000002,
+            "long_job_mean_wait_minutes": 0.26556500000000005
+          }
+        }
+      ],
+      "mean_across_selected_streams": {
+        "mean_wait_minutes_all_arrivals": 0.018500000000000294,
+        "max_wait_minutes": -0.15595375000000122,
+        "long_job_mean_wait_minutes": -0.5039862500000003
+      }
+    },
+    {
+      "seed": 26,
+      "stream_count_changes": [
+        {
+          "stream": 0,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.3324999999999998,
+            "max_wait_minutes": -1.249094999999999,
+            "long_job_mean_wait_minutes": 0.2563749999999997
+          }
+        },
+        {
+          "stream": 1,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.4509999999999996,
+            "max_wait_minutes": -1.350579999999999,
+            "long_job_mean_wait_minutes": 0.2010500000000004
+          }
+        },
+        {
+          "stream": 2,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.11699999999999955,
+            "max_wait_minutes": -2.8680099999999995,
+            "long_job_mean_wait_minutes": 0.18210999999999966
+          }
+        },
+        {
+          "stream": 3,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.44249999999999967,
+            "max_wait_minutes": -0.23634499999999936,
+            "long_job_mean_wait_minutes": 0.043774999999999675
+          }
+        }
+      ],
+      "mean_across_selected_streams": {
+        "mean_wait_minutes_all_arrivals": 0.11099999999999999,
+        "max_wait_minutes": -1.4260074999999992,
+        "long_job_mean_wait_minutes": 0.17082749999999985
+      }
+    },
+    {
+      "seed": 27,
+      "stream_count_changes": [
+        {
+          "stream": 0,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.1559999999999998,
+            "max_wait_minutes": -1.9385249999999976,
+            "long_job_mean_wait_minutes": -0.4902500000000001
+          }
+        },
+        {
+          "stream": 1,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.16449999999999965,
+            "max_wait_minutes": 0.5142450000000007,
+            "long_job_mean_wait_minutes": -0.3772599999999997
+          }
+        },
+        {
+          "stream": 2,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.36149999999999993,
+            "max_wait_minutes": -4.12246,
+            "long_job_mean_wait_minutes": 0.6588850000000002
+          }
+        },
+        {
+          "stream": 3,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.36449999999999994,
+            "max_wait_minutes": 2.9893850000000013,
+            "long_job_mean_wait_minutes": -0.8278949999999998
+          }
+        }
+      ],
+      "mean_across_selected_streams": {
+        "mean_wait_minutes_all_arrivals": 0.08087499999999986,
+        "max_wait_minutes": -0.639338749999999,
+        "long_job_mean_wait_minutes": -0.25912999999999986
+      }
+    },
+    {
+      "seed": 28,
+      "stream_count_changes": [
+        {
+          "stream": 0,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.42100000000000076,
+            "max_wait_minutes": -0.0064400000000034655,
+            "long_job_mean_wait_minutes": -0.4578400000000016
+          }
+        },
+        {
+          "stream": 1,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.21300000000000086,
+            "max_wait_minutes": -0.27488999999999636,
+            "long_job_mean_wait_minutes": -0.48579499999999953
+          }
+        },
+        {
+          "stream": 2,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.1645000000000003,
+            "max_wait_minutes": -0.1815750000000051,
+            "long_job_mean_wait_minutes": 0.010884999999998257
+          }
+        },
+        {
+          "stream": 3,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.048500000000000654,
+            "max_wait_minutes": 0.07504499999999864,
+            "long_job_mean_wait_minutes": 0.18848499999999868
+          }
+        }
+      ],
+      "mean_across_selected_streams": {
+        "mean_wait_minutes_all_arrivals": 0.21175000000000066,
+        "max_wait_minutes": -0.09696500000000156,
+        "long_job_mean_wait_minutes": -0.18606625000000104
+      }
+    },
+    {
+      "seed": 29,
+      "stream_count_changes": [
+        {
+          "stream": 0,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.14000000000000012,
+            "max_wait_minutes": -1.7199599999999986,
+            "long_job_mean_wait_minutes": -0.0219750000000003
+          }
+        },
+        {
+          "stream": 1,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.45250000000000234,
+            "max_wait_minutes": 2.409699999999999,
+            "long_job_mean_wait_minutes": 1.0683750000000014
+          }
+        },
+        {
+          "stream": 2,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": 0.18349999999999955,
+            "max_wait_minutes": -0.30479500000000037,
+            "long_job_mean_wait_minutes": 0.7050650000000003
+          }
+        },
+        {
+          "stream": 3,
+          "metrics": {
+            "mean_wait_minutes_all_arrivals": -0.5269999999999997,
+            "max_wait_minutes": 1.679870000000001,
+            "long_job_mean_wait_minutes": 1.329889999999998
+          }
+        }
+      ],
+      "mean_across_selected_streams": {
+        "mean_wait_minutes_all_arrivals": -0.1640000000000006,
+        "max_wait_minutes": 0.5162037500000003,
+        "long_job_mean_wait_minutes": 0.7703387499999999
+      }
+    }
+  ],
+  "limit": "Finite selected pseudorandom streams; range is not an interval. No independence, convergence, equivalence, draw-adequacy or hierarchical-uncertainty guarantee."
+}

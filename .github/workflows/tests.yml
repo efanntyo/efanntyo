@@ -39,6 +39,8 @@ jobs:
         run: |
           python experiments/maintenance/demo_noise_stream.py > /tmp/maintenance-noise-stream.json
           diff -u experiments/maintenance/noise_stream_demo_results.json /tmp/maintenance-noise-stream.json
+      - name: Verify paired named-stream/count study and historical control
+        run: python experiments/maintenance/stream_count_study.py --check
       - name: Verify nested noise-draw sensitivity and historical five-draw evidence
         run: python experiments/maintenance/estimate_draw_sensitivity.py --check
       - name: Reproduce multi-seed results
