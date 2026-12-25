@@ -1,0 +1,423 @@
+{
+  "date_wib": "2026-12-25",
+  "checked_at_wib": "2026-12-25T08:04:55+07:00",
+  "scope": "All owner public repositories; fresh shallow default-branch clones and exact-head push runs. Private contents excluded.",
+  "limits": "No fresh unchanged-repo install/tests. Local README targets only, not external URLs/fragments. Narrow tracked paths and <=1MB text credential patterns; not a full content/history/binary security audit. Absent CI is not failed CI. Consolidated review owns metrics/traffic; no overlapping 14-day arithmetic.",
+  "repositories": [
+    {
+      "repository": "efanntyo/api-contract-change-lab",
+      "head": "3c1c31bdc6c67b71aae8de1380807200dbc7c6d4",
+      "tracked_files": 29,
+      "root_readme": true,
+      "readme_has_setup_or_status": true,
+      "broken_readme_local_targets": [],
+      "license_notice_paths": [
+        "LICENSE"
+      ],
+      "suspicious_tracked_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "agent_files": [],
+      "description": "Python lab for directional API required-field changes, concrete witnesses and finite-domain evaluation. Synthetic data; explicit normalized format.",
+      "topics": [],
+      "license": "MIT",
+      "fork": false,
+      "status": "runnable",
+      "head_push_runs": [
+        {
+          "id": 50436287672,
+          "name": "Tests",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "3c1c31bdc6c67b71aae8de1380807200dbc7c6d4",
+          "html_url": "https://github.com/efanntyo/api-contract-change-lab/actions/runs/50436287672"
+        }
+      ],
+      "matching_successful_head_ci": true
+    },
+    {
+      "repository": "efanntyo/efanntyo",
+      "head": "7fdb9e00042b8d761778f677ce338b8a62abc880",
+      "tracked_files": 400,
+      "root_readme": true,
+      "readme_has_setup_or_status": true,
+      "broken_readme_local_targets": [],
+      "license_notice_paths": [
+        "LICENSE"
+      ],
+      "suspicious_tracked_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "agent_files": [],
+      "description": "Software development and applied AI portfolio with selected client engagements, technical background and professional links.",
+      "topics": [
+        "applied-ai",
+        "automation",
+        "portfolio",
+        "python",
+        "software-development"
+      ],
+      "license": "MIT",
+      "fork": false,
+      "status": "runnable",
+      "head_push_runs": [
+        {
+          "id": 51582793642,
+          "name": "Tests",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "7fdb9e00042b8d761778f677ce338b8a62abc880",
+          "html_url": "https://github.com/efanntyo/efanntyo/actions/runs/51582793642"
+        }
+      ],
+      "matching_successful_head_ci": true
+    },
+    {
+      "repository": "efanntyo/gymfelx-Mobile-",
+      "head": "32451c03b96343e880824178ca44dd954f074fe3",
+      "tracked_files": 5,
+      "root_readme": true,
+      "readme_has_setup_or_status": true,
+      "broken_readme_local_targets": [],
+      "license_notice_paths": [],
+      "suspicious_tracked_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "agent_files": [],
+      "description": "Gymflex Mobile: planned class discovery and booking interface. Planning documentation only; application source is not yet published.",
+      "topics": [
+        "project-planning"
+      ],
+      "license": null,
+      "fork": false,
+      "status": "planning",
+      "head_push_runs": [],
+      "matching_successful_head_ci": false
+    },
+    {
+      "repository": "efanntyo/gymflex-admin-panel-",
+      "head": "a1e9db5a6812f9ad0e680ed2ce31acce7505f4da",
+      "tracked_files": 5,
+      "root_readme": true,
+      "readme_has_setup_or_status": true,
+      "broken_readme_local_targets": [],
+      "license_notice_paths": [],
+      "suspicious_tracked_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "agent_files": [],
+      "description": "Gymflex Admin Panel: planned class, capacity and booking administration. Planning documentation only; application source is not yet published.",
+      "topics": [
+        "project-planning"
+      ],
+      "license": null,
+      "fork": false,
+      "status": "planning",
+      "head_push_runs": [],
+      "matching_successful_head_ci": false
+    },
+    {
+      "repository": "efanntyo/gymflex-localadminpanel-",
+      "head": "b4f6e6a777584546b270c18ba3f9665037b67d0b",
+      "tracked_files": 5,
+      "root_readme": true,
+      "readme_has_setup_or_status": true,
+      "broken_readme_local_targets": [],
+      "license_notice_paths": [],
+      "suspicious_tracked_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "agent_files": [],
+      "description": "Gymflex Local Admin Panel: planned branch attendance and capacity workflows. Planning documentation only; application source is not yet published.",
+      "topics": [
+        "project-planning"
+      ],
+      "license": null,
+      "fork": false,
+      "status": "planning",
+      "head_push_runs": [],
+      "matching_successful_head_ci": false
+    },
+    {
+      "repository": "efanntyo/gymflex-server-",
+      "head": "fa2a0c2e2fdcbe597609a5cf18ff44afd045fd90",
+      "tracked_files": 62,
+      "root_readme": true,
+      "readme_has_setup_or_status": true,
+      "broken_readme_local_targets": [],
+      "license_notice_paths": [
+        "LICENSE",
+        "THIRD_PARTY_NOTICES.md",
+        "licenses/express-MIT.txt"
+      ],
+      "suspicious_tracked_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "agent_files": [],
+      "description": "Gymflex API Lab: runnable Node.js booking API with request validation, capacity limits and concurrent regression tests. Synthetic portfolio demo.",
+      "topics": [
+        "nodejs",
+        "rest-api",
+        "software-testing"
+      ],
+      "license": "MIT",
+      "fork": false,
+      "status": "runnable",
+      "head_push_runs": [
+        {
+          "id": 51478971169,
+          "name": "Tests",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "fa2a0c2e2fdcbe597609a5cf18ff44afd045fd90",
+          "html_url": "https://github.com/efanntyo/gymflex-server-/actions/runs/51478971169"
+        }
+      ],
+      "matching_successful_head_ci": true
+    },
+    {
+      "repository": "efanntyo/Laundry-flutter-",
+      "head": "6f13398648dcf0f87adc49f251071d575c081b79",
+      "tracked_files": 5,
+      "root_readme": true,
+      "readme_has_setup_or_status": true,
+      "broken_readme_local_targets": [],
+      "license_notice_paths": [],
+      "suspicious_tracked_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "agent_files": [],
+      "description": "Laundry Flutter: planned order intake and laundry-status mobile workflow. Planning documentation only; application source is not yet published.",
+      "topics": [
+        "project-planning"
+      ],
+      "license": null,
+      "fork": false,
+      "status": "planning",
+      "head_push_runs": [],
+      "matching_successful_head_ci": false
+    },
+    {
+      "repository": "efanntyo/LMS-laravel-",
+      "head": "881dd44a8a372350b9ef4d624a06876e409e0ae1",
+      "tracked_files": 44,
+      "root_readme": true,
+      "readme_has_setup_or_status": true,
+      "broken_readme_local_targets": [],
+      "license_notice_paths": [
+        "LICENSE",
+        "THIRD_PARTY_NOTICES.md",
+        "vendor/LICENSE.rank_bm25"
+      ],
+      "suspicious_tracked_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "agent_files": [],
+      "description": "LMS Retrieval Lab: offline Python BM25 lesson search with source citations, input validation and regression tests. Laravel application source remains unpublished.",
+      "topics": [
+        "bm25",
+        "information-retrieval",
+        "python"
+      ],
+      "license": "MIT",
+      "fork": false,
+      "status": "runnable",
+      "head_push_runs": [
+        {
+          "id": 51052874518,
+          "name": "Tests",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "881dd44a8a372350b9ef4d624a06876e409e0ae1",
+          "html_url": "https://github.com/efanntyo/LMS-laravel-/actions/runs/51052874518"
+        }
+      ],
+      "matching_successful_head_ci": true
+    },
+    {
+      "repository": "efanntyo/PHP-PDF-processing-",
+      "head": "0f802ecf408648c51a03169ec169037ddf517e05",
+      "tracked_files": 5,
+      "root_readme": true,
+      "readme_has_setup_or_status": true,
+      "broken_readme_local_targets": [],
+      "license_notice_paths": [],
+      "suspicious_tracked_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "agent_files": [],
+      "description": "PHP PDF Processing: planned input-validation and document-generation tools. Planning documentation only; application source is not yet published.",
+      "topics": [
+        "project-planning"
+      ],
+      "license": null,
+      "fork": false,
+      "status": "planning",
+      "head_push_runs": [],
+      "matching_successful_head_ci": false
+    },
+    {
+      "repository": "efanntyo/python-data-quality-lab",
+      "head": "dff0dcaadbe88662ae9d419b18d48bab60412a1f",
+      "tracked_files": 27,
+      "root_readme": true,
+      "readme_has_setup_or_status": true,
+      "broken_readme_local_targets": [],
+      "license_notice_paths": [
+        "LICENSE"
+      ],
+      "suspicious_tracked_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "agent_files": [],
+      "description": "Deterministic CSV validation and normalization for synthetic inventory and maintenance exports. Python CLI, clean/reject reports, tests and reproducible demos.",
+      "topics": [
+        "csv-validation",
+        "data-quality",
+        "python",
+        "software-testing"
+      ],
+      "license": "MIT",
+      "fork": false,
+      "status": "runnable",
+      "head_push_runs": [
+        {
+          "id": 47647424351,
+          "name": "Tests",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "dff0dcaadbe88662ae9d419b18d48bab60412a1f",
+          "html_url": "https://github.com/efanntyo/python-data-quality-lab/actions/runs/47647424351"
+        }
+      ],
+      "matching_successful_head_ci": true
+    },
+    {
+      "repository": "efanntyo/rank_bm25",
+      "head": "47aa3ddf8dc1ebeb7ef4e65f2b4536af44594099",
+      "tracked_files": 11,
+      "root_readme": true,
+      "readme_has_setup_or_status": true,
+      "broken_readme_local_targets": [],
+      "license_notice_paths": [
+        "LICENSE"
+      ],
+      "suspicious_tracked_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "agent_files": [],
+      "description": "Contribution fork of dorianbrown/rank_bm25 for documentation examples and regression verification.",
+      "topics": [],
+      "license": "Apache-2.0",
+      "fork": true,
+      "status": "contribution-fork",
+      "head_push_runs": [],
+      "matching_successful_head_ci": false
+    },
+    {
+      "repository": "efanntyo/Videbuck-mobile-",
+      "head": "ebc44697fb8410df8cffc35f0320088576da167f",
+      "tracked_files": 5,
+      "root_readme": true,
+      "readme_has_setup_or_status": true,
+      "broken_readme_local_targets": [],
+      "license_notice_paths": [],
+      "suspicious_tracked_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "agent_files": [],
+      "description": "Videbuck Mobile: planned video-content mobile client. Planning documentation only; application source is not yet published.",
+      "topics": [
+        "project-planning"
+      ],
+      "license": null,
+      "fork": false,
+      "status": "planning",
+      "head_push_runs": [],
+      "matching_successful_head_ci": false
+    },
+    {
+      "repository": "efanntyo/videbuck-web-",
+      "head": "1897cc82206407123687cc81dc5658326c26eb80",
+      "tracked_files": 5,
+      "root_readme": true,
+      "readme_has_setup_or_status": true,
+      "broken_readme_local_targets": [],
+      "license_notice_paths": [],
+      "suspicious_tracked_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "agent_files": [],
+      "description": "Videbuck Web: planned browser interface for video-content discovery. Planning documentation only; application source is not yet published.",
+      "topics": [
+        "project-planning"
+      ],
+      "license": null,
+      "fork": false,
+      "status": "planning",
+      "head_push_runs": [],
+      "matching_successful_head_ci": false
+    },
+    {
+      "repository": "efanntyo/videbucks-admin-",
+      "head": "a32decf2bfd38dc2bf632054730608b2c9a1da62",
+      "tracked_files": 5,
+      "root_readme": true,
+      "readme_has_setup_or_status": true,
+      "broken_readme_local_targets": [],
+      "license_notice_paths": [],
+      "suspicious_tracked_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "agent_files": [],
+      "description": "Videbucks Administration: planned content and account management interface. Planning documentation only; application source is not yet published.",
+      "topics": [
+        "project-planning"
+      ],
+      "license": null,
+      "fork": false,
+      "status": "planning",
+      "head_push_runs": [],
+      "matching_successful_head_ci": false
+    },
+    {
+      "repository": "efanntyo/videbucks-server-",
+      "head": "a5afb70cd9e782cf04678eb1734df7a121dea172",
+      "tracked_files": 5,
+      "root_readme": true,
+      "readme_has_setup_or_status": true,
+      "broken_readme_local_targets": [],
+      "license_notice_paths": [],
+      "suspicious_tracked_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "agent_files": [],
+      "description": "Videbucks Backend: planned content metadata and account API. Planning documentation only; application source is not yet published.",
+      "topics": [
+        "project-planning"
+      ],
+      "license": null,
+      "fork": false,
+      "status": "planning",
+      "head_push_runs": [],
+      "matching_successful_head_ci": false
+    },
+    {
+      "repository": "efanntyo/webhook-failure-lab",
+      "head": "baa920eeaf8a6a4dc2db5305c7e21aa6fbfc57ed",
+      "tracked_files": 55,
+      "root_readme": true,
+      "readme_has_setup_or_status": true,
+      "broken_readme_local_targets": [],
+      "license_notice_paths": [
+        "LICENSE"
+      ],
+      "suspicious_tracked_paths": [],
+      "narrow_credential_pattern_paths": [],
+      "agent_files": [],
+      "description": "Synthetic TypeScript webhook lab: partial failures, SQLite replay receipts, bounded retries and read-only reconciliation plans. Runnable demos and tests; no production recovery claim.",
+      "topics": [
+        "typescript"
+      ],
+      "license": "MIT",
+      "fork": false,
+      "status": "runnable",
+      "head_push_runs": [
+        {
+          "id": 48911026996,
+          "name": "Tests",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "baa920eeaf8a6a4dc2db5305c7e21aa6fbfc57ed",
+          "html_url": "https://github.com/efanntyo/webhook-failure-lab/actions/runs/48911026996"
+        }
+      ],
+      "matching_successful_head_ci": true
+    }
+  ]
+}

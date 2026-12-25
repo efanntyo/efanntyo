@@ -110,3 +110,5 @@ Gymflex now [checks its managed schema-1 layout before reopening](https://github
 Maintenance now supports [explicitly named error streams](experiments/maintenance/ESTIMATE_REPLICATIONS.md#explicit-error-stream-selection--24-december-2026) for later fresh-draw checks. `--noise-stream 0` selects a new recorded namespace; omission preserves the historical report. Stream names do not establish independence or adequate draw counts.
 
 Try `python3 experiments/maintenance/demo_noise_stream.py` for the [self-checking legacy/0/1 stream walkthrough](experiments/maintenance/ESTIMATE_REPLICATIONS.md#one-command-real-cli-walkthrough): actual CLI children, complete report hashes and retained historical controls, with 30 workload inference units per report.
+
+LMS now [validates corpus records before indexing](https://github.com/efanntyo/LMS-laravel-/blob/main/docs/CORPUS_VALIDATION.md), rejecting blank/non-string IDs and malformed required fields before citation failures. Valid rankings, detached evidence and development evaluation results remain unchanged.
