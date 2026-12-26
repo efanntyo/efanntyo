@@ -20,7 +20,7 @@ Based in Tangerang, Indonesia (UTC+7). Open to scoped remote freelance collabora
 
 | Project | Demonstration | Run locally |
 | --- | --- | --- |
-| [Gymflex API Lab](https://github.com/efanntyo/gymflex-server-) | Strict TypeScript booking API, SQLite, member-token ownership/expiry, instance-local revocation and runnable demos | `npm run demo` |
+| [Gymflex API Lab](https://github.com/efanntyo/gymflex-server-) | Strict TypeScript booking API, SQLite, member-token ownership/expiry, instance-local revocation/rotation and runnable demos | `npm run demo` |
 | [LMS Retrieval Lab](https://github.com/efanntyo/LMS-laravel-) | BM25 evidence/citations with detached corpus snapshots, local HTTP adapter and labeled evaluation | `python demo.py` |
 | [Python Data Quality Lab](https://github.com/efanntyo/python-data-quality-lab) | Schema-driven CSV checks, complete duplicate rejection, deterministic quality reports | `python3 demo.py` |
 | [Webhook Failure Lab](https://github.com/efanntyo/webhook-failure-lab) | TypeScript partial-failure/replay lab, local SQLite receipts, bounded retries and read-only plans | `node demo-http.mjs` |
@@ -116,3 +116,6 @@ LMS now [validates corpus records before indexing](https://github.com/efanntyo/L
 The maintenance lab now includes a [finite stream/count study](experiments/maintenance/STREAM_COUNT_STUDY.md): 5 versus 20 draws on four named streams, with paired workload-level summaries and descriptive stream ranges. Run `python3 experiments/maintenance/stream_count_study.py --check`. The 3,240 scheduled cases reuse 30 workloads and do not establish adequate draw counts.
 
 The [verified stream/count figure](experiments/maintenance/STREAM_COUNT_STUDY.md#verified-interval-figure--25-december-evening) now shows each stream and the within-workload selected-stream average separately, with pointwise intervals and explicit scale/inference limits.
+
+
+Gymflex now supports [trusted instance-local token replacement](https://github.com/efanntyo/gymflex-server-/blob/main/docs/ROTATION.md), preserving member ownership/expiry and denying historical token reuse within the instance. The runnable embedding example and both-store tests include an admitted partial POST. Restart/shared-instance durability remains outside this increment.
