@@ -1,0 +1,424 @@
+{
+  "date_wib": "2026-12-26",
+  "implementation_sha": "34f07b1ae2fda74bde0377aa762ca18f5c967363",
+  "repository": "https://github.com/efanntyo/synthetic-dimensional-inspection",
+  "ci": {
+    "id": 51893457307,
+    "status": "completed",
+    "conclusion": "success",
+    "head_sha": "34f07b1ae2fda74bde0377aa762ca18f5c967363",
+    "url": "https://github.com/efanntyo/synthetic-dimensional-inspection/actions/runs/51893457307",
+    "jobs": [
+      {
+        "name": "verify (3.13)",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1,
+            "started_at": "2026-12-26T03:57:10Z",
+            "completed_at": "2026-12-26T03:57:11Z"
+          },
+          {
+            "name": "Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2,
+            "started_at": "2026-12-26T03:57:11Z",
+            "completed_at": "2026-12-26T03:57:11Z"
+          },
+          {
+            "name": "Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3,
+            "started_at": "2026-12-26T03:57:11Z",
+            "completed_at": "2026-12-26T03:57:12Z"
+          },
+          {
+            "name": "Run g++ --version",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4,
+            "started_at": "2026-12-26T03:57:12Z",
+            "completed_at": "2026-12-26T03:57:12Z"
+          },
+          {
+            "name": "Run python -m unittest discover -s . -v",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5,
+            "started_at": "2026-12-26T03:57:12Z",
+            "completed_at": "2026-12-26T03:57:37Z"
+          },
+          {
+            "name": "Run python demo.py > /tmp/inspection-demo.json && diff -u demo-output.json /tmp/inspection-demo.json",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6,
+            "started_at": "2026-12-26T03:57:37Z",
+            "completed_at": "2026-12-26T03:57:38Z"
+          },
+          {
+            "name": "Run python evaluate.py --check",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 7,
+            "started_at": "2026-12-26T03:57:38Z",
+            "completed_at": "2026-12-26T03:57:39Z"
+          },
+          {
+            "name": "Run python render_demo.py --check",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 8,
+            "started_at": "2026-12-26T03:57:39Z",
+            "completed_at": "2026-12-26T03:57:41Z"
+          },
+          {
+            "name": "Run python calibration.py --check",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 9,
+            "started_at": "2026-12-26T03:57:41Z",
+            "completed_at": "2026-12-26T03:57:41Z"
+          },
+          {
+            "name": "Run python render_calibration.py --check",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 10,
+            "started_at": "2026-12-26T03:57:41Z",
+            "completed_at": "2026-12-26T03:57:42Z"
+          },
+          {
+            "name": "Post Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 19,
+            "started_at": "2026-12-26T03:57:42Z",
+            "completed_at": "2026-12-26T03:57:42Z"
+          },
+          {
+            "name": "Post Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 20,
+            "started_at": "2026-12-26T03:57:42Z",
+            "completed_at": "2026-12-26T03:57:42Z"
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 21,
+            "started_at": "2026-12-26T03:57:42Z",
+            "completed_at": "2026-12-26T03:57:42Z"
+          }
+        ]
+      },
+      {
+        "name": "verify (3.12)",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1,
+            "started_at": "2026-12-26T03:57:19Z",
+            "completed_at": "2026-12-26T03:57:21Z"
+          },
+          {
+            "name": "Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2,
+            "started_at": "2026-12-26T03:57:21Z",
+            "completed_at": "2026-12-26T03:57:22Z"
+          },
+          {
+            "name": "Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3,
+            "started_at": "2026-12-26T03:57:22Z",
+            "completed_at": "2026-12-26T03:57:22Z"
+          },
+          {
+            "name": "Run g++ --version",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4,
+            "started_at": "2026-12-26T03:57:22Z",
+            "completed_at": "2026-12-26T03:57:22Z"
+          },
+          {
+            "name": "Run python -m unittest discover -s . -v",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5,
+            "started_at": "2026-12-26T03:57:22Z",
+            "completed_at": "2026-12-26T03:57:40Z"
+          },
+          {
+            "name": "Run python demo.py > /tmp/inspection-demo.json && diff -u demo-output.json /tmp/inspection-demo.json",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6,
+            "started_at": "2026-12-26T03:57:40Z",
+            "completed_at": "2026-12-26T03:57:41Z"
+          },
+          {
+            "name": "Run python evaluate.py --check",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 7,
+            "started_at": "2026-12-26T03:57:41Z",
+            "completed_at": "2026-12-26T03:57:42Z"
+          },
+          {
+            "name": "Run python render_demo.py --check",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 8,
+            "started_at": "2026-12-26T03:57:42Z",
+            "completed_at": "2026-12-26T03:57:43Z"
+          },
+          {
+            "name": "Run python calibration.py --check",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 9,
+            "started_at": "2026-12-26T03:57:43Z",
+            "completed_at": "2026-12-26T03:57:43Z"
+          },
+          {
+            "name": "Run python render_calibration.py --check",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 10,
+            "started_at": "2026-12-26T03:57:43Z",
+            "completed_at": "2026-12-26T03:57:44Z"
+          },
+          {
+            "name": "Post Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 19,
+            "started_at": "2026-12-26T03:57:44Z",
+            "completed_at": "2026-12-26T03:57:44Z"
+          },
+          {
+            "name": "Post Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 20,
+            "started_at": "2026-12-26T03:57:44Z",
+            "completed_at": "2026-12-26T03:57:44Z"
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 21,
+            "started_at": "2026-12-26T03:57:44Z",
+            "completed_at": "2026-12-26T03:57:44Z"
+          }
+        ]
+      },
+      {
+        "name": "verify (3.11)",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1,
+            "started_at": "2026-12-26T03:57:10Z",
+            "completed_at": "2026-12-26T03:57:11Z"
+          },
+          {
+            "name": "Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2,
+            "started_at": "2026-12-26T03:57:11Z",
+            "completed_at": "2026-12-26T03:57:11Z"
+          },
+          {
+            "name": "Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3,
+            "started_at": "2026-12-26T03:57:11Z",
+            "completed_at": "2026-12-26T03:57:11Z"
+          },
+          {
+            "name": "Run g++ --version",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4,
+            "started_at": "2026-12-26T03:57:11Z",
+            "completed_at": "2026-12-26T03:57:12Z"
+          },
+          {
+            "name": "Run python -m unittest discover -s . -v",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5,
+            "started_at": "2026-12-26T03:57:12Z",
+            "completed_at": "2026-12-26T03:57:35Z"
+          },
+          {
+            "name": "Run python demo.py > /tmp/inspection-demo.json && diff -u demo-output.json /tmp/inspection-demo.json",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6,
+            "started_at": "2026-12-26T03:57:35Z",
+            "completed_at": "2026-12-26T03:57:36Z"
+          },
+          {
+            "name": "Run python evaluate.py --check",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 7,
+            "started_at": "2026-12-26T03:57:36Z",
+            "completed_at": "2026-12-26T03:57:38Z"
+          },
+          {
+            "name": "Run python render_demo.py --check",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 8,
+            "started_at": "2026-12-26T03:57:38Z",
+            "completed_at": "2026-12-26T03:57:39Z"
+          },
+          {
+            "name": "Run python calibration.py --check",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 9,
+            "started_at": "2026-12-26T03:57:39Z",
+            "completed_at": "2026-12-26T03:57:40Z"
+          },
+          {
+            "name": "Run python render_calibration.py --check",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 10,
+            "started_at": "2026-12-26T03:57:40Z",
+            "completed_at": "2026-12-26T03:57:41Z"
+          },
+          {
+            "name": "Post Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 19,
+            "started_at": "2026-12-26T03:57:41Z",
+            "completed_at": "2026-12-26T03:57:41Z"
+          },
+          {
+            "name": "Post Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 20,
+            "started_at": "2026-12-26T03:57:41Z",
+            "completed_at": "2026-12-26T03:57:41Z"
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 21,
+            "started_at": "2026-12-26T03:57:41Z",
+            "completed_at": "2026-12-26T03:57:41Z"
+          }
+        ]
+      }
+    ]
+  },
+  "existing_showcases": [
+    {
+      "repo": "efanntyo",
+      "sha": "f8d549fcab80d48de4d8a079229009ae217324fb",
+      "runs": [
+        {
+          "id": 51882635204,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/efanntyo/efanntyo/actions/runs/51882635204",
+          "head_sha": "f8d549fcab80d48de4d8a079229009ae217324fb"
+        }
+      ]
+    },
+    {
+      "repo": "gymflex-server-",
+      "sha": "1ade6a425e5eb00a7862a97d1265f5bb194d3ec9",
+      "runs": [
+        {
+          "id": 51875267873,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/efanntyo/gymflex-server-/actions/runs/51875267873",
+          "head_sha": "1ade6a425e5eb00a7862a97d1265f5bb194d3ec9"
+        }
+      ]
+    },
+    {
+      "repo": "LMS-laravel-",
+      "sha": "9f00f55e3487b498bb7c76f9e676d12e6d52d65d",
+      "runs": [
+        {
+          "id": 51699130300,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/efanntyo/LMS-laravel-/actions/runs/51699130300",
+          "head_sha": "9f00f55e3487b498bb7c76f9e676d12e6d52d65d"
+        }
+      ]
+    },
+    {
+      "repo": "python-data-quality-lab",
+      "sha": "dff0dcaadbe88662ae9d419b18d48bab60412a1f",
+      "runs": [
+        {
+          "id": 47647424351,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/efanntyo/python-data-quality-lab/actions/runs/47647424351",
+          "head_sha": "dff0dcaadbe88662ae9d419b18d48bab60412a1f"
+        }
+      ]
+    },
+    {
+      "repo": "webhook-failure-lab",
+      "sha": "baa920eeaf8a6a4dc2db5305c7e21aa6fbfc57ed",
+      "runs": [
+        {
+          "id": 48911026996,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/efanntyo/webhook-failure-lab/actions/runs/48911026996",
+          "head_sha": "baa920eeaf8a6a4dc2db5305c7e21aa6fbfc57ed"
+        }
+      ]
+    },
+    {
+      "repo": "api-contract-change-lab",
+      "sha": "3c1c31bdc6c67b71aae8de1380807200dbc7c6d4",
+      "runs": [
+        {
+          "id": 50436287672,
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://github.com/efanntyo/api-contract-change-lab/actions/runs/50436287672",
+          "head_sha": "3c1c31bdc6c67b71aae8de1380807200dbc7c6d4"
+        }
+      ]
+    }
+  ]
+}

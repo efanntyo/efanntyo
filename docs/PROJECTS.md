@@ -9,6 +9,7 @@ Inventory updated: 26 December 2026; see the dated review for commit-specific ch
 | [python-data-quality-lab](https://github.com/efanntyo/python-data-quality-lab) | Runnable Python CSV validation CLI; inventory/maintenance schemas, clean/reject reports, 52 tests, explicit numeric/date cross-field rules, nine isolated scaling measurements with a saved-evidence verifier, three reproducible demos and passing Python 3.11–3.13 CI |
 | [webhook-failure-lab](https://github.com/efanntyo/webhook-failure-lab) | Delivered 12 December: strict TypeScript, memory/SQLite replay receipts, loopback HTTP, bounded opt-in retries, read-only planning/export, 85 runtime tests and nine walkthroughs; interrupted recovery remains pending |
 | [api-contract-change-lab](https://github.com/efanntyo/api-contract-change-lab) | Delivered 19 December: Python normalized required-field comparison, presence witnesses, 23 tests/four commands, 4,225-pair finite-domain evaluation and passing Python 3.11–3.13 CI; no full OpenAPI/runtime compatibility guarantee |
+| [synthetic-dimensional-inspection](https://github.com/efanntyo/synthetic-dimensional-inspection) | Delivered 26 December: C++17 rectangle/tolerance CLI; 28 tests, 459-case evaluation, 12-case ideal pitch study, two verified visuals and passing Python 3.11–3.13 CI; synthetic rasters only |
 | [gymfelx-Mobile-](https://github.com/efanntyo/gymfelx-Mobile-) | Planning; no application source |
 | [gymflex-admin-panel-](https://github.com/efanntyo/gymflex-admin-panel-) | Planning; no application source |
 | [gymflex-localadminpanel-](https://github.com/efanntyo/gymflex-localadminpanel-) | Planning; no application source |
@@ -20,7 +21,7 @@ Inventory updated: 26 December 2026; see the dated review for commit-specific ch
 | [PHP-PDF-processing-](https://github.com/efanntyo/PHP-PDF-processing-) | Planning; no application source |
 | [efanntyo](https://github.com/efanntyo/efanntyo) | Profile, case studies + 30-seed simulation, job-count/repair-duration/arrival-pattern sensitivity, bootstrap intervals, finite-input/overflow guards, paired FCFS/shortest-available policy evaluation, inspectable paired job/technician traces, a verified policy timeline, a 270-scenario aging-policy evaluation plus paired 30/60/120-minute threshold sensitivity with a verified interval chart plus optional supplied-duration estimates plus a 270-scenario paired error study with a verified interval chart and a separate 990-scenario replicated error-severity study with direct paired severity intervals, a verified three-capacity interval chart and 134 tests with optional plotting dependencies and descriptive leave-one-workload influence and generator horizon/count guards, finite-statistics/overflow controls, a portable 18-rejection/90-scenario statistics walkthrough and nested 5/10/20-draw sensitivity using 30 workload inference units with a verified nine-panel interval figure |
 
-The 15 portfolio repositories above are indexed by their published contents; shared documentation conventions do not establish application readiness. Keep the working labs as the primary entry points. Planning repositories should be promoted only when a runnable implementation and evidence have been published.
+The 16 portfolio repositories above are indexed by their published contents; shared documentation conventions do not establish application readiness. Keep the working labs as the primary entry points. Planning repositories should be promoted only when a runnable implementation and evidence have been published.
 
 ## Open-source contribution forks
 
@@ -47,3 +48,10 @@ Next target: 26 December. The [20 December review](reviews/2026-12-20-portfolio-
 The inspection candidate also includes a [separate synthetic pitch-sensitivity study](../experiments/dimensional-inspection/CALIBRATION.md): 12 actual CLI cases with exact ideal-model interval labels, not measured physical calibration uncertainty.
 
 [23 December consolidated review](reviews/2026-12-23-portfolio-review.md) retains six delivered showcases and the existing 26 December target. The candidate now includes a [verified interval visualization](../experiments/dimensional-inspection/CALIBRATION.md#verified-interval-visualization--23-december) of its 12 sampled pitch outcomes and ideal-model bounds; it remains incubation.
+
+
+## Weekly delivery — 26 December 2026
+
+[Synthetic Dimensional Inspection](https://github.com/efanntyo/synthetic-dimensional-inspection) is the **seventh runnable showcase**, published at `34f07b1ae2fda74bde0377aa762ca18f5c967363` with [successful own matrix](https://github.com/efanntyo/synthetic-dimensional-inspection/actions/runs/51893457307). All 26 published files match the tested package; final manifest hashes match. Fresh-clone demo and both visual regeneration checks passed. [Delivery/provenance/limits](reviews/2026-12-26-inspection-delivery.md). Earlier six-showcase/incubation counts are dated history. Current inventory:16 public portfolio repos (seven runnable/nine planning) plus a separate contribution fork; private contents excluded.
+
+Next target:2 January 2027. [Machine Event Timeline candidate brief](delivery/MACHINE_EVENT_TIMELINE.md) prepares a distinct event-to-interval Python workflow; specification only, no eighth delivery or second repo this period. Reassess at the existing29 December review. Preserve existing showcase maintenance.

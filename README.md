@@ -25,6 +25,7 @@ Based in Tangerang, Indonesia (UTC+7). Open to scoped remote freelance collabora
 | [Python Data Quality Lab](https://github.com/efanntyo/python-data-quality-lab) | Schema-driven CSV checks, complete duplicate rejection, deterministic quality reports | `python3 demo.py` |
 | [Webhook Failure Lab](https://github.com/efanntyo/webhook-failure-lab) | TypeScript partial-failure/replay lab, local SQLite receipts, bounded retries and read-only plans | `node demo-http.mjs` |
 | [API Contract Change Lab](https://github.com/efanntyo/api-contract-change-lab) | Python directional field-presence checks, concrete witnesses and finite-domain evaluation | `python demo.py` |
+| [Synthetic Dimensional Inspection](https://github.com/efanntyo/synthetic-dimensional-inspection) | C++17 raster/tolerance CLI, 459-case evaluation and 12-case pitch-sensitivity visuals | `python3 demo.py` |
 | [Maintenance Queue Simulation](https://github.com/efanntyo/efanntyo/tree/main/experiments/maintenance) | 30-seed queue, workload/repair/arrival-pattern sensitivity and bootstrap intervals | `python3 experiments/maintenance/demo.py` |
 
 ![Synthetic multi-seed maintenance queue comparison](experiments/maintenance/batch_comparison.svg)
@@ -103,7 +104,7 @@ The [pinned contract-lab exporter](docs/delivery/CONTRACT_EXPORT.md) preserves r
 
 LMS now [rejects invalid UTF-8 query bytes before retrieval](https://github.com/efanntyo/LMS-laravel-/blob/main/docs/HTTP_SERVICE.md#22-december--strict-query-utf-8-decoding), while preserving valid encoded Unicode and prior evaluation outputs. Run `python demo_query_encoding.py` in LMS for the [portable real-service walkthrough](https://github.com/efanntyo/LMS-laravel-/blob/main/docs/QUERY_ENCODING_DEMO.md), including complete output and verified child cleanup.
 
-The existing 26 December [dimensional-inspection candidate](experiments/dimensional-inspection/README.md) now includes a [verified pitch-interval chart](experiments/dimensional-inspection/CALIBRATION.md#verified-interval-visualization--23-december). It distinguishes ideal-model bounds from 12 actual CLI outcomes and remains incubation, separate from the six delivered labs above.
+[Synthetic Dimensional Inspection](https://github.com/efanntyo/synthetic-dimensional-inspection) was delivered on 26 December with verified standalone CI and a fresh remote clone. Its 459-case finite evaluation and 12-case pitch chart demonstrate synthetic acceptance boundaries, not factory accuracy. The profile incubator is historical; future inspection work belongs in the standalone repository. [Delivery evidence](docs/reviews/2026-12-26-inspection-delivery.md).
 
 Gymflex now [checks its managed schema-1 layout before reopening](https://github.com/efanntyo/gymflex-server-/blob/main/docs/DATABASE_SETUP.md#24-december--managed-schema-1-compatibility). Compatible files reopen without DDL, reseeding or a version write; incompatible layouts are rejected with byte/lock-preservation controls. This is a conservative setup boundary, not an upgrade migration or row-integrity guarantee.
 
