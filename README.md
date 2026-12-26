@@ -119,3 +119,6 @@ The [verified stream/count figure](experiments/maintenance/STREAM_COUNT_STUDY.md
 
 
 Gymflex now supports [trusted instance-local token replacement](https://github.com/efanntyo/gymflex-server-/blob/main/docs/ROTATION.md), preserving member ownership/expiry and denying historical token reuse within the instance. The runnable embedding example and both-store tests include an admitted partial POST. Restart/shared-instance durability remains outside this increment.
+
+
+Maintenance now includes a [leave-one-workload influence diagnostic](experiments/maintenance/WORKLOAD_INFLUENCE.md): all 30 omissions per metric expose the finite-cohort sensitivity of the existing stream/count means. Run `python3 experiments/maintenance/workload_influence.py --check`. These descriptive ranges are separate from bootstrap uncertainty and do not establish draw adequacy.

@@ -1,0 +1,38 @@
+{
+  "checked_date_wib": "2026-12-26",
+  "interpretation": "Primary current engineering activity, not verified Trending, star growth or demand.",
+  "sources": [
+    {
+      "url": "https://api.github.com/repos/opencv/opencv/releases/latest",
+      "title": "OpenCV 5.1.0",
+      "html_url": "https://github.com/opencv/opencv/releases/tag/5.1.0",
+      "tag": "5.1.0",
+      "published_at": "2026-11-06T09:58:19Z",
+      "created_at": "2026-11-05T13:13:04Z"
+    },
+    {
+      "url": "https://api.github.com/repos/opencv/opencv/pulls/31804",
+      "title": "dnn: validate Correlation layer shape, dtype and geometry bounds",
+      "html_url": "https://github.com/opencv/opencv/pull/31804",
+      "created_at": "2026-12-20T00:08:27Z",
+      "state": "open",
+      "merged": false
+    },
+    {
+      "url": "https://api.github.com/repos/qdrant/qdrant/releases/latest",
+      "title": "v1.21.0",
+      "html_url": "https://github.com/qdrant/qdrant/releases/tag/v1.21.0",
+      "tag": "v1.21.0",
+      "published_at": "2026-12-21T17:30:50Z",
+      "created_at": "2026-12-21T15:09:19Z"
+    },
+    {
+      "url": "https://api.github.com/repos/oasdiff/oasdiff/releases/latest",
+      "title": "v1.46.0",
+      "html_url": "https://github.com/oasdiff/oasdiff/releases/tag/v1.46.0",
+      "tag": "v1.46.0",
+      "published_at": "2026-12-16T22:28:37Z",
+      "created_at": "2026-12-16T22:15:36Z"
+    }
+  ]
+}

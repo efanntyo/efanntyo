@@ -1,0 +1,138 @@
+{
+  "checked_at_wib": "2026-12-26T09:11:14.629053+07:00",
+  "account": {
+    "login": "efanntyo",
+    "id": 85188226,
+    "followers": 0,
+    "following": 1,
+    "public_repos": 16
+  },
+  "public_repositories": [
+    {
+      "full_name": "efanntyo/api-contract-change-lab",
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-19T03:13:24Z"
+    },
+    {
+      "full_name": "efanntyo/efanntyo",
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-26T01:10:43Z"
+    },
+    {
+      "full_name": "efanntyo/gymfelx-Mobile-",
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-11-29T16:23:25Z"
+    },
+    {
+      "full_name": "efanntyo/gymflex-admin-panel-",
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-11-29T16:23:48Z"
+    },
+    {
+      "full_name": "efanntyo/gymflex-localadminpanel-",
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-11-29T16:24:11Z"
+    },
+    {
+      "full_name": "efanntyo/gymflex-server-",
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-26T01:07:29Z"
+    },
+    {
+      "full_name": "efanntyo/Laundry-flutter-",
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-11-29T18:09:27Z"
+    },
+    {
+      "full_name": "efanntyo/LMS-laravel-",
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-25T01:07:15Z"
+    },
+    {
+      "full_name": "efanntyo/PHP-PDF-processing-",
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-11-29T18:09:33Z"
+    },
+    {
+      "full_name": "efanntyo/python-data-quality-lab",
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-06T12:06:48Z"
+    },
+    {
+      "full_name": "efanntyo/rank_bm25",
+      "fork": true,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-11-29T18:27:28Z"
+    },
+    {
+      "full_name": "efanntyo/Videbuck-mobile-",
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-11-29T18:09:06Z"
+    },
+    {
+      "full_name": "efanntyo/videbuck-web-",
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-11-29T18:09:22Z"
+    },
+    {
+      "full_name": "efanntyo/videbucks-admin-",
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-11-29T18:09:12Z"
+    },
+    {
+      "full_name": "efanntyo/videbucks-server-",
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-11-29T18:09:17Z"
+    },
+    {
+      "full_name": "efanntyo/webhook-failure-lab",
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-12T01:10:33Z"
+    }
+  ],
+  "merged_external_prs": {
+    "total_count": 0,
+    "incomplete_results": false,
+    "items": [],
+    "search_type": "lexical"
+  },
+  "traffic": {
+    "views": {
+      "unavailable": "HTTP Error 401: Unauthorized"
+    },
+    "clones": {
+      "unavailable": "HTTP Error 401: Unauthorized"
+    }
+  }
+}

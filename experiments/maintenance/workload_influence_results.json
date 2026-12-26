@@ -1,0 +1,588 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "source_report_sha256": "582e17d775473ca96ef0e773fbf6ce58c2cd6f08ac17014a74db333a0b8bc5d9",
+  "workload_units": 30,
+  "selected_streams": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "metrics": {
+    "mean_wait_minutes_all_arrivals": {
+      "full_workload_mean": 0.034033333333333304,
+      "leave_one_out_mean_range": [
+        0.0235258620689655,
+        0.04262068965517241
+      ],
+      "largest_absolute_mean_change": 0.010507471264367803,
+      "most_influential_seed": 9,
+      "omissions": [
+        {
+          "omitted_seed": 0,
+          "remaining_workloads": 29,
+          "mean": 0.04236637931034479,
+          "change_from_full_mean": 0.008333045977011483
+        },
+        {
+          "omitted_seed": 1,
+          "remaining_workloads": 29,
+          "mean": 0.03734913793103445,
+          "change_from_full_mean": 0.003315804597701144
+        },
+        {
+          "omitted_seed": 2,
+          "remaining_workloads": 29,
+          "mean": 0.024387931034482693,
+          "change_from_full_mean": -0.009645402298850612
+        },
+        {
+          "omitted_seed": 3,
+          "remaining_workloads": 29,
+          "mean": 0.03528879310344825,
+          "change_from_full_mean": 0.0012554597701149445
+        },
+        {
+          "omitted_seed": 4,
+          "remaining_workloads": 29,
+          "mean": 0.0365215517241379,
+          "change_from_full_mean": 0.0024882183908045974
+        },
+        {
+          "omitted_seed": 5,
+          "remaining_workloads": 29,
+          "mean": 0.035193965517241355,
+          "change_from_full_mean": 0.0011606321839080502
+        },
+        {
+          "omitted_seed": 6,
+          "remaining_workloads": 29,
+          "mean": 0.031340517241379276,
+          "change_from_full_mean": -0.0026928160919540284
+        },
+        {
+          "omitted_seed": 7,
+          "remaining_workloads": 29,
+          "mean": 0.0369612068965517,
+          "change_from_full_mean": 0.002927873563218393
+        },
+        {
+          "omitted_seed": 8,
+          "remaining_workloads": 29,
+          "mean": 0.04262068965517241,
+          "change_from_full_mean": 0.008587356321839108
+        },
+        {
+          "omitted_seed": 9,
+          "remaining_workloads": 29,
+          "mean": 0.0235258620689655,
+          "change_from_full_mean": -0.010507471264367803
+        },
+        {
+          "omitted_seed": 10,
+          "remaining_workloads": 29,
+          "mean": 0.035418103448275826,
+          "change_from_full_mean": 0.0013847701149425212
+        },
+        {
+          "omitted_seed": 11,
+          "remaining_workloads": 29,
+          "mean": 0.025124999999999977,
+          "change_from_full_mean": -0.008908333333333327
+        },
+        {
+          "omitted_seed": 12,
+          "remaining_workloads": 29,
+          "mean": 0.03647413793103448,
+          "change_from_full_mean": 0.002440804597701178
+        },
+        {
+          "omitted_seed": 13,
+          "remaining_workloads": 29,
+          "mean": 0.03190517241379306,
+          "change_from_full_mean": -0.0021281609195402465
+        },
+        {
+          "omitted_seed": 14,
+          "remaining_workloads": 29,
+          "mean": 0.029780172413793073,
+          "change_from_full_mean": -0.004253160919540231
+        },
+        {
+          "omitted_seed": 15,
+          "remaining_workloads": 29,
+          "mean": 0.03141810344827584,
+          "change_from_full_mean": -0.0026152298850574615
+        },
+        {
+          "omitted_seed": 16,
+          "remaining_workloads": 29,
+          "mean": 0.036245689655172386,
+          "change_from_full_mean": 0.002212356321839082
+        },
+        {
+          "omitted_seed": 17,
+          "remaining_workloads": 29,
+          "mean": 0.03695689655172409,
+          "change_from_full_mean": 0.0029235632183907886
+        },
+        {
+          "omitted_seed": 18,
+          "remaining_workloads": 29,
+          "mean": 0.039797413793103434,
+          "change_from_full_mean": 0.0057640804597701295
+        },
+        {
+          "omitted_seed": 19,
+          "remaining_workloads": 29,
+          "mean": 0.033232758620689626,
+          "change_from_full_mean": -0.0008005747126436785
+        },
+        {
+          "omitted_seed": 20,
+          "remaining_workloads": 29,
+          "mean": 0.031909482758620655,
+          "change_from_full_mean": -0.002123850574712649
+        },
+        {
+          "omitted_seed": 21,
+          "remaining_workloads": 29,
+          "mean": 0.03368534482758618,
+          "change_from_full_mean": -0.0003479885057471252
+        },
+        {
+          "omitted_seed": 22,
+          "remaining_workloads": 29,
+          "mean": 0.031538793103448245,
+          "change_from_full_mean": -0.002494540229885059
+        },
+        {
+          "omitted_seed": 23,
+          "remaining_workloads": 29,
+          "mean": 0.03773706896551719,
+          "change_from_full_mean": 0.0037037356321838882
+        },
+        {
+          "omitted_seed": 24,
+          "remaining_workloads": 29,
+          "mean": 0.03708620689655167,
+          "change_from_full_mean": 0.0030528735632183654
+        },
+        {
+          "omitted_seed": 25,
+          "remaining_workloads": 29,
+          "mean": 0.03456896551724134,
+          "change_from_full_mean": 0.0005356321839080358
+        },
+        {
+          "omitted_seed": 26,
+          "remaining_workloads": 29,
+          "mean": 0.031379310344827556,
+          "change_from_full_mean": -0.0026540229885057484
+        },
+        {
+          "omitted_seed": 27,
+          "remaining_workloads": 29,
+          "mean": 0.03241810344827584,
+          "change_from_full_mean": -0.0016152298850574676
+        },
+        {
+          "omitted_seed": 28,
+          "remaining_workloads": 29,
+          "mean": 0.027905172413793047,
+          "change_from_full_mean": -0.006128160919540257
+        },
+        {
+          "omitted_seed": 29,
+          "remaining_workloads": 29,
+          "mean": 0.04086206896551723,
+          "change_from_full_mean": 0.006828735632183926
+        }
+      ]
+    },
+    "max_wait_minutes": {
+      "full_workload_mean": -0.0883837499999997,
+      "leave_one_out_mean_range": [
+        -0.12646814655172386,
+        -0.011144784482758349
+      ],
+      "largest_absolute_mean_change": 0.07723896551724135,
+      "most_influential_seed": 22,
+      "omissions": [
+        {
+          "omitted_seed": 0,
+          "remaining_workloads": 29,
+          "mean": -0.12646814655172386,
+          "change_from_full_mean": -0.03808439655172416
+        },
+        {
+          "omitted_seed": 1,
+          "remaining_workloads": 29,
+          "mean": -0.09630086206896522,
+          "change_from_full_mean": -0.007917112068965518
+        },
+        {
+          "omitted_seed": 2,
+          "remaining_workloads": 29,
+          "mean": -0.0837636206896549,
+          "change_from_full_mean": 0.004620129310344806
+        },
+        {
+          "omitted_seed": 3,
+          "remaining_workloads": 29,
+          "mean": -0.03539163793103418,
+          "change_from_full_mean": 0.05299211206896553
+        },
+        {
+          "omitted_seed": 4,
+          "remaining_workloads": 29,
+          "mean": -0.11582874999999976,
+          "change_from_full_mean": -0.027445000000000053
+        },
+        {
+          "omitted_seed": 5,
+          "remaining_workloads": 29,
+          "mean": -0.09528224137931005,
+          "change_from_full_mean": -0.00689849137931034
+        },
+        {
+          "omitted_seed": 6,
+          "remaining_workloads": 29,
+          "mean": -0.06552926724137899,
+          "change_from_full_mean": 0.022854482758620717
+        },
+        {
+          "omitted_seed": 7,
+          "remaining_workloads": 29,
+          "mean": -0.046415646551723845,
+          "change_from_full_mean": 0.04196810344827586
+        },
+        {
+          "omitted_seed": 8,
+          "remaining_workloads": 29,
+          "mean": -0.08430155172413759,
+          "change_from_full_mean": 0.00408219827586212
+        },
+        {
+          "omitted_seed": 9,
+          "remaining_workloads": 29,
+          "mean": -0.12181465517241347,
+          "change_from_full_mean": -0.03343090517241376
+        },
+        {
+          "omitted_seed": 10,
+          "remaining_workloads": 29,
+          "mean": -0.08161754310344799,
+          "change_from_full_mean": 0.006766206896551719
+        },
+        {
+          "omitted_seed": 11,
+          "remaining_workloads": 29,
+          "mean": -0.09077840517241348,
+          "change_from_full_mean": -0.0023946551724137732
+        },
+        {
+          "omitted_seed": 12,
+          "remaining_workloads": 29,
+          "mean": -0.09523124999999974,
+          "change_from_full_mean": -0.006847500000000034
+        },
+        {
+          "omitted_seed": 13,
+          "remaining_workloads": 29,
+          "mean": -0.12090512931034449,
+          "change_from_full_mean": -0.03252137931034478
+        },
+        {
+          "omitted_seed": 14,
+          "remaining_workloads": 29,
+          "mean": -0.10258146551724107,
+          "change_from_full_mean": -0.01419771551724136
+        },
+        {
+          "omitted_seed": 15,
+          "remaining_workloads": 29,
+          "mean": -0.10961547413793075,
+          "change_from_full_mean": -0.02123172413793105
+        },
+        {
+          "omitted_seed": 16,
+          "remaining_workloads": 29,
+          "mean": -0.11540633620689632,
+          "change_from_full_mean": -0.027022586206896612
+        },
+        {
+          "omitted_seed": 17,
+          "remaining_workloads": 29,
+          "mean": -0.10456594827586183,
+          "change_from_full_mean": -0.01618219827586212
+        },
+        {
+          "omitted_seed": 18,
+          "remaining_workloads": 29,
+          "mean": -0.12230176724137899,
+          "change_from_full_mean": -0.033918017241379286
+        },
+        {
+          "omitted_seed": 19,
+          "remaining_workloads": 29,
+          "mean": -0.03447650862068935,
+          "change_from_full_mean": 0.053907241379310356
+        },
+        {
+          "omitted_seed": 20,
+          "remaining_workloads": 29,
+          "mean": -0.11019362068965485,
+          "change_from_full_mean": -0.021809870689655148
+        },
+        {
+          "omitted_seed": 21,
+          "remaining_workloads": 29,
+          "mean": -0.10795012931034458,
+          "change_from_full_mean": -0.01956637931034487
+        },
+        {
+          "omitted_seed": 22,
+          "remaining_workloads": 29,
+          "mean": -0.011144784482758349,
+          "change_from_full_mean": 0.07723896551724135
+        },
+        {
+          "omitted_seed": 23,
+          "remaining_workloads": 29,
+          "mean": -0.07601254310344804,
+          "change_from_full_mean": 0.012371206896551662
+        },
+        {
+          "omitted_seed": 24,
+          "remaining_workloads": 29,
+          "mean": -0.10261793103448243,
+          "change_from_full_mean": -0.01423418103448272
+        },
+        {
+          "omitted_seed": 25,
+          "remaining_workloads": 29,
+          "mean": -0.08605374999999965,
+          "change_from_full_mean": 0.0023300000000000542
+        },
+        {
+          "omitted_seed": 26,
+          "remaining_workloads": 29,
+          "mean": -0.042258793103447996,
+          "change_from_full_mean": 0.04612495689655171
+        },
+        {
+          "omitted_seed": 27,
+          "remaining_workloads": 29,
+          "mean": -0.06938530172413766,
+          "change_from_full_mean": 0.018998448275862043
+        },
+        {
+          "omitted_seed": 28,
+          "remaining_workloads": 29,
+          "mean": -0.08808784482758585,
+          "change_from_full_mean": 0.00029590517241386005
+        },
+        {
+          "omitted_seed": 29,
+          "remaining_workloads": 29,
+          "mean": -0.10923159482758592,
+          "change_from_full_mean": -0.020847844827586212
+        }
+      ]
+    },
+    "long_job_mean_wait_minutes": {
+      "full_workload_mean": -0.07372862500000002,
+      "leave_one_out_mean_range": [
+        -0.10283439655172415,
+        -0.04871297413793106
+      ],
+      "largest_absolute_mean_change": 0.029105771551724127,
+      "most_influential_seed": 29,
+      "omissions": [
+        {
+          "omitted_seed": 0,
+          "remaining_workloads": 29,
+          "mean": -0.07344564655172418,
+          "change_from_full_mean": 0.0002829784482758363
+        },
+        {
+          "omitted_seed": 1,
+          "remaining_workloads": 29,
+          "mean": -0.06387047413793105,
+          "change_from_full_mean": 0.009858150862068968
+        },
+        {
+          "omitted_seed": 2,
+          "remaining_workloads": 29,
+          "mean": -0.06237103448275861,
+          "change_from_full_mean": 0.01135759051724141
+        },
+        {
+          "omitted_seed": 3,
+          "remaining_workloads": 29,
+          "mean": -0.06994025862068964,
+          "change_from_full_mean": 0.003788366379310376
+        },
+        {
+          "omitted_seed": 4,
+          "remaining_workloads": 29,
+          "mean": -0.08280043103448277,
+          "change_from_full_mean": -0.009071806034482752
+        },
+        {
+          "omitted_seed": 5,
+          "remaining_workloads": 29,
+          "mean": -0.06829418103448279,
+          "change_from_full_mean": 0.005434443965517233
+        },
+        {
+          "omitted_seed": 6,
+          "remaining_workloads": 29,
+          "mean": -0.07208909482758621,
+          "change_from_full_mean": 0.0016395301724138056
+        },
+        {
+          "omitted_seed": 7,
+          "remaining_workloads": 29,
+          "mean": -0.07116047413793106,
+          "change_from_full_mean": 0.002568150862068963
+        },
+        {
+          "omitted_seed": 8,
+          "remaining_workloads": 29,
+          "mean": -0.09563431034482762,
+          "change_from_full_mean": -0.021905685344827605
+        },
+        {
+          "omitted_seed": 9,
+          "remaining_workloads": 29,
+          "mean": -0.06256728448275864,
+          "change_from_full_mean": 0.01116134051724138
+        },
+        {
+          "omitted_seed": 10,
+          "remaining_workloads": 29,
+          "mean": -0.08065431034482762,
+          "change_from_full_mean": -0.006925685344827598
+        },
+        {
+          "omitted_seed": 11,
+          "remaining_workloads": 29,
+          "mean": -0.05046948275862071,
+          "change_from_full_mean": 0.02325914224137931
+        },
+        {
+          "omitted_seed": 12,
+          "remaining_workloads": 29,
+          "mean": -0.09296823275862073,
+          "change_from_full_mean": -0.019239607758620714
+        },
+        {
+          "omitted_seed": 13,
+          "remaining_workloads": 29,
+          "mean": -0.0690646551724138,
+          "change_from_full_mean": 0.004663969827586226
+        },
+        {
+          "omitted_seed": 14,
+          "remaining_workloads": 29,
+          "mean": -0.06792137931034485,
+          "change_from_full_mean": 0.005807245689655169
+        },
+        {
+          "omitted_seed": 15,
+          "remaining_workloads": 29,
+          "mean": -0.09624495689655176,
+          "change_from_full_mean": -0.022516331896551736
+        },
+        {
+          "omitted_seed": 16,
+          "remaining_workloads": 29,
+          "mean": -0.07547663793103453,
+          "change_from_full_mean": -0.0017480129310345066
+        },
+        {
+          "omitted_seed": 17,
+          "remaining_workloads": 29,
+          "mean": -0.08468780172413795,
+          "change_from_full_mean": -0.010959176724137931
+        },
+        {
+          "omitted_seed": 18,
+          "remaining_workloads": 29,
+          "mean": -0.08566918103448276,
+          "change_from_full_mean": -0.011940556034482741
+        },
+        {
+          "omitted_seed": 19,
+          "remaining_workloads": 29,
+          "mean": -0.04871297413793106,
+          "change_from_full_mean": 0.02501565086206896
+        },
+        {
+          "omitted_seed": 20,
+          "remaining_workloads": 29,
+          "mean": -0.06657547413793105,
+          "change_from_full_mean": 0.007153150862068969
+        },
+        {
+          "omitted_seed": 21,
+          "remaining_workloads": 29,
+          "mean": -0.05540974137931036,
+          "change_from_full_mean": 0.01831888362068966
+        },
+        {
+          "omitted_seed": 22,
+          "remaining_workloads": 29,
+          "mean": -0.074425,
+          "change_from_full_mean": -0.0006963749999999852
+        },
+        {
+          "omitted_seed": 23,
+          "remaining_workloads": 29,
+          "mean": -0.06943737068965519,
+          "change_from_full_mean": 0.0042912543103448275
+        },
+        {
+          "omitted_seed": 24,
+          "remaining_workloads": 29,
+          "mean": -0.09088982758620694,
+          "change_from_full_mean": -0.017161202586206917
+        },
+        {
+          "omitted_seed": 25,
+          "remaining_workloads": 29,
+          "mean": -0.0588921551724138,
+          "change_from_full_mean": 0.01483646982758622
+        },
+        {
+          "omitted_seed": 26,
+          "remaining_workloads": 29,
+          "mean": -0.08216159482758623,
+          "change_from_full_mean": -0.008432969827586206
+        },
+        {
+          "omitted_seed": 27,
+          "remaining_workloads": 29,
+          "mean": -0.06733547413793106,
+          "change_from_full_mean": 0.006393150862068958
+        },
+        {
+          "omitted_seed": 28,
+          "remaining_workloads": 29,
+          "mean": -0.06985491379310343,
+          "change_from_full_mean": 0.003873711206896585
+        },
+        {
+          "omitted_seed": 29,
+          "remaining_workloads": 29,
+          "mean": -0.10283439655172415,
+          "change_from_full_mean": -0.029105771551724127
+        }
+      ]
+    }
+  },
+  "limit": "Descriptive leave-one-workload mean sensitivity, not a confidence interval, independent-stream estimate, convergence or draw-adequacy test. Ties use first configured workload."
+}
